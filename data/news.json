@@ -1,10 +1,52 @@
 {
-  "last_updated": "2026-11-28T14:46:42.263692+00:00",
+  "last_updated": "2026-11-28T22:18:01.564189+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-138082 - Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138082",
+      "summary": "CVE ID :CVE-2026-138082 Published : Nov. 28, 2026, 9:17 p.m. | 35 minutes ago Description :A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the...",
+      "source": "CVE Feed",
+      "published": "2026-11-28T21:17:06+00:00"
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account...",
+      "source": "BleepingComputer",
+      "published": "2026-11-28T17:45:59+00:00"
+    },
+    {
+      "title": "CVE-2026-138294 - GPAC before 26.07.0 Path Traversal via httpout Server Filter",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138294",
+      "summary": "CVE ID :CVE-2026-138294 Published : Nov. 28, 2026, 5:16 p.m. | 4 hours, 35 minutes ago Description :GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows...",
+      "source": "CVE Feed",
+      "published": "2026-11-28T17:16:44+00:00"
+    },
+    {
+      "title": "CVE-2026-138293 - emailjs 3.2.0 before 5.0.4 Recipient Injection via addressparser Tokenizer",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138293",
+      "summary": "CVE ID :CVE-2026-138293 Published : Nov. 28, 2026, 5:16 p.m. | 4 hours, 35 minutes ago Description :emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows...",
+      "source": "CVE Feed",
+      "published": "2026-11-28T17:16:44+00:00"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-11-28T15:32:49+00:00"
+    },
+    {
+      "title": "CVE-2026-138256 - Apprise before 1.12.0 Missing TLS Certificate Validation in mailtos:// SMTP",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138256",
+      "summary": "CVE ID :CVE-2026-138256 Published : Nov. 28, 2026, 2:17 p.m. | 7 hours, 34 minutes ago Description :Apprise before 1.12.0 contains an improper certificate validation vulnerability in NotifyEmail.send...",
+      "source": "CVE Feed",
+      "published": "2026-11-28T14:17:51+00:00"
+    },
     {
       "title": "CVE-2026-138005 - TRENDnet TEW-751DR UPnP Event gena.php GENA_notify_init os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138005",
-      "summary": "CVE ID :CVE-2026-138005 Published : Nov. 28, 2026, 10:17 a.m. | 2 hours, 59 minutes ago Description :A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the...",
+      "summary": "CVE ID :CVE-2026-138005 Published : Nov. 28, 2026, 10:17 a.m. | 11 hours, 35 minutes ago Description :A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the...",
       "source": "CVE Feed",
       "published": "2026-11-28T10:17:00+00:00"
     },
@@ -25,77 +67,77 @@
     {
       "title": "CVE-2026-138163 - Gammu before 1.45.2 Heap Buffer Overflow via ReadWAPSettingsEntry()",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138163",
-      "summary": "CVE ID :CVE-2026-138163 Published : Nov. 28, 2026, 3:17 a.m. | 9 hours, 59 minutes ago Description :Gammu before 1.45.2 contains a heap-based buffer overflow in ReadWAPSettingsEntry() that allows...",
+      "summary": "CVE ID :CVE-2026-138163 Published : Nov. 28, 2026, 3:17 a.m. | 18 hours, 35 minutes ago Description :Gammu before 1.45.2 contains a heap-based buffer overflow in ReadWAPSettingsEntry() that allows...",
       "source": "CVE Feed",
       "published": "2026-11-28T03:17:08+00:00"
     },
     {
       "title": "CVE-2026-138161 - Gammu before 1.45.2 Buffer Overflow via LoadBackup() MD5 Checksum",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138161",
-      "summary": "CVE ID :CVE-2026-138161 Published : Nov. 28, 2026, 3:17 a.m. | 9 hours, 59 minutes ago Description :Gammu before 1.45.2 contains a buffer overflow vulnerability in LoadBackup() that allows attackers...",
+      "summary": "CVE ID :CVE-2026-138161 Published : Nov. 28, 2026, 3:17 a.m. | 18 hours, 35 minutes ago Description :Gammu before 1.45.2 contains a buffer overflow vulnerability in LoadBackup() that allows attackers...",
       "source": "CVE Feed",
       "published": "2026-11-28T03:17:08+00:00"
     },
     {
       "title": "CVE-2026-138160 - Gammu before 1.45.2 Stack-Based Buffer Overflow via ReadBackupTextLen()",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138160",
-      "summary": "CVE ID :CVE-2026-138160 Published : Nov. 28, 2026, 3:17 a.m. | 9 hours, 59 minutes ago Description :Gammu before 1.45.2 contains a stack-based buffer overflow vulnerability in ReadBackupTextLen()...",
+      "summary": "CVE ID :CVE-2026-138160 Published : Nov. 28, 2026, 3:17 a.m. | 18 hours, 35 minutes ago Description :Gammu before 1.45.2 contains a stack-based buffer overflow vulnerability in ReadBackupTextLen()...",
       "source": "CVE Feed",
       "published": "2026-11-28T03:17:07+00:00"
     },
     {
       "title": "CVE-2026-138154 - POSTAL 2 before build 26810491 Workshop Mod Sandbox Escape Code Execution via ConsoleCommand",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138154",
-      "summary": "CVE ID :CVE-2026-138154 Published : Nov. 28, 2026, 3:17 a.m. | 9 hours, 59 minutes ago Description :POSTAL 2 before build 26810491 contains a sandbox escape vulnerability that allows malicious Steam...",
+      "summary": "CVE ID :CVE-2026-138154 Published : Nov. 28, 2026, 3:17 a.m. | 18 hours, 35 minutes ago Description :POSTAL 2 before build 26810491 contains a sandbox escape vulnerability that allows malicious Steam...",
       "source": "CVE Feed",
       "published": "2026-11-28T03:17:06+00:00"
     },
     {
       "title": "CVE-2026-138151 - bgpq4 before 1.17 Heap Buffer Overflow via IRRd A Reply Handling",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138151",
-      "summary": "CVE ID :CVE-2026-138151 Published : Nov. 28, 2026, 2:17 a.m. | 10 hours, 58 minutes ago Description :bgpq4 before 1.17 contains an integer overflow vulnerability in expander.c that allows malicious...",
+      "summary": "CVE ID :CVE-2026-138151 Published : Nov. 28, 2026, 2:17 a.m. | 19 hours, 34 minutes ago Description :bgpq4 before 1.17 contains an integer overflow vulnerability in expander.c that allows malicious...",
       "source": "CVE Feed",
       "published": "2026-11-28T02:17:34+00:00"
     },
     {
       "title": "CVE-2026-138119 - Kestra before 1.3.36 Reflected XSS via Executions Page Sort Parameter",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138119",
-      "summary": "CVE ID :CVE-2026-138119 Published : Nov. 28, 2026, 2:17 a.m. | 10 hours, 58 minutes ago Description :Kestra before 1.3.36 contains a reflected cross-site scripting vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-138119 Published : Nov. 28, 2026, 2:17 a.m. | 19 hours, 34 minutes ago Description :Kestra before 1.3.36 contains a reflected cross-site scripting vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2026-11-28T02:17:33+00:00"
     },
     {
       "title": "CVE-2026-138118 - HyperSpy 1.4.0 before 2.6.0 Insecure Deserialization RCE via Stored Model Restoration",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138118",
-      "summary": "CVE ID :CVE-2026-138118 Published : Nov. 28, 2026, 2:17 a.m. | 10 hours, 58 minutes ago Description :HyperSpy from 1.4.0 before 2.6.0 contains an insecure deserialization vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-138118 Published : Nov. 28, 2026, 2:17 a.m. | 19 hours, 34 minutes ago Description :HyperSpy from 1.4.0 before 2.6.0 contains an insecure deserialization vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2026-11-28T02:17:33+00:00"
     },
     {
       "title": "CVE-2026-138117 - HyperSpy before 2.6.0 Code Execution via sympy.sympify() in HSPY/ZSPY Files",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138117",
-      "summary": "CVE ID :CVE-2026-138117 Published : Nov. 28, 2026, 2:17 a.m. | 10 hours, 58 minutes ago Description :HyperSpy from 1.2.0 before 2.6.0 contains a code execution vulnerability that allows attackers to...",
+      "summary": "CVE ID :CVE-2026-138117 Published : Nov. 28, 2026, 2:17 a.m. | 19 hours, 34 minutes ago Description :HyperSpy from 1.2.0 before 2.6.0 contains a code execution vulnerability that allows attackers to...",
       "source": "CVE Feed",
       "published": "2026-11-28T02:17:33+00:00"
     },
     {
       "title": "CVE-2026-138004 - TRENDnet TEW-751DR/TEW-733GR UPnP Igd Control Endpoint soap.cgi soapcgi_main os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138004",
-      "summary": "CVE ID :CVE-2026-138004 Published : Nov. 27, 2026, 11:16 p.m. | 13 hours, 59 minutes ago Description :A security vulnerability has been detected in TRENDnet TEW-751DR and TEW-733GR 1.03B01. Affected...",
+      "summary": "CVE ID :CVE-2026-138004 Published : Nov. 27, 2026, 11:16 p.m. | 22 hours, 35 minutes ago Description :A security vulnerability has been detected in TRENDnet TEW-751DR and TEW-733GR 1.03B01. Affected...",
       "source": "CVE Feed",
       "published": "2026-11-27T23:16:36+00:00"
     },
     {
       "title": "CVE-2026-138003 - TRENDnet TEW-751DR UPnP/WFA wfadev.cgi FUN_0040ed90 stack-based overflow",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138003",
-      "summary": "CVE ID :CVE-2026-138003 Published : Nov. 27, 2026, 10:17 p.m. | 14 hours, 58 minutes ago Description :A weakness has been identified in TRENDnet TEW-751DR 1.03B01. This impacts the function...",
+      "summary": "CVE ID :CVE-2026-138003 Published : Nov. 27, 2026, 10:17 p.m. | 23 hours, 34 minutes ago Description :A weakness has been identified in TRENDnet TEW-751DR 1.03B01. This impacts the function...",
       "source": "CVE Feed",
       "published": "2026-11-27T22:17:54+00:00"
     },
     {
       "title": "CVE-2026-138034 - bigcommerce-api-mcp before 1.0.1 Missing Authentication via SSE Transport Routes",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138034",
-      "summary": "CVE ID :CVE-2026-138034 Published : Nov. 27, 2026, 8:18 p.m. | 16 hours, 58 minutes ago Description :bigcommerce-api-mcp before 1.0.1 contains a missing authentication vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-138034 Published : Nov. 27, 2026, 8:18 p.m. | 1 day, 1 hour ago Description :bigcommerce-api-mcp before 1.0.1 contains a missing authentication vulnerability that allows remote...",
       "source": "CVE Feed",
       "published": "2026-11-27T20:18:19+00:00"
     },
@@ -109,21 +151,21 @@
     {
       "title": "CVE-2026-136115 - WordPress MemberPress Discord Addon plugin <= 1.1.5 - Privilege Escalation vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-136115",
-      "summary": "CVE ID :CVE-2026-136115 Published : Nov. 27, 2026, 7:16 p.m. | 17 hours, 59 minutes ago Description :Incorrect Privilege Assignment vulnerability in expresstechsoftware MemberPress Discord Addon...",
+      "summary": "CVE ID :CVE-2026-136115 Published : Nov. 27, 2026, 7:16 p.m. | 1 day, 2 hours ago Description :Incorrect Privilege Assignment vulnerability in expresstechsoftware MemberPress Discord Addon...",
       "source": "CVE Feed",
       "published": "2026-11-27T19:16:59+00:00"
     },
     {
       "title": "CVE-2026-136113 - WordPress Hello Clever Gateway for WooCommerce plugin <= 1.8.4 - SQL Injection vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-136113",
-      "summary": "CVE ID :CVE-2026-136113 Published : Nov. 27, 2026, 7:16 p.m. | 17 hours, 59 minutes ago Description :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability...",
+      "summary": "CVE ID :CVE-2026-136113 Published : Nov. 27, 2026, 7:16 p.m. | 1 day, 2 hours ago Description :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in...",
       "source": "CVE Feed",
       "published": "2026-11-27T19:16:59+00:00"
     },
     {
       "title": "CVE-2026-134129 - smalot/pdfparser before 2.14.0 Quadratic-Time DoS via formatContent()",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-134129",
-      "summary": "CVE ID :CVE-2026-134129 Published : Nov. 27, 2026, 7:16 p.m. | 17 hours, 59 minutes ago Description :smalot/pdfparser before 2.14.0 contains an inefficient algorithmic complexity vulnerability that...",
+      "summary": "CVE ID :CVE-2026-134129 Published : Nov. 27, 2026, 7:16 p.m. | 1 day, 2 hours ago Description :smalot/pdfparser before 2.14.0 contains an inefficient algorithmic complexity vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2026-11-27T19:16:59+00:00"
     },
@@ -137,35 +179,35 @@
     {
       "title": "CVE-2026-137999 - JSONSchema2PoPo2 through 3.0.3 Code Injection via python_class.tmpl Template",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-137999",
-      "summary": "CVE ID :CVE-2026-137999 Published : Nov. 27, 2026, 5:17 p.m. | 19 hours, 58 minutes ago Description :JSONSchema2PoPo2 through 3.0.3 contains a code injection vulnerability that allows attackers to...",
+      "summary": "CVE ID :CVE-2026-137999 Published : Nov. 27, 2026, 5:17 p.m. | 1 day, 4 hours ago Description :JSONSchema2PoPo2 through 3.0.3 contains a code injection vulnerability that allows attackers to inject...",
       "source": "CVE Feed",
       "published": "2026-11-27T17:17:59+00:00"
     },
     {
       "title": "CVE-2026-137998 - Detoxify 0.5.3 through 0.5.4 Insecure Deserialization RCE via load_checkpoint",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-137998",
-      "summary": "CVE ID :CVE-2026-137998 Published : Nov. 27, 2026, 5:17 p.m. | 19 hours, 58 minutes ago Description :Detoxify 0.5.3 through 0.5.4 contains an insecure deserialization vulnerability in load_checkpoint...",
+      "summary": "CVE ID :CVE-2026-137998 Published : Nov. 27, 2026, 5:17 p.m. | 1 day, 4 hours ago Description :Detoxify 0.5.3 through 0.5.4 contains an insecure deserialization vulnerability in load_checkpoint that...",
       "source": "CVE Feed",
       "published": "2026-11-27T17:17:59+00:00"
     },
     {
       "title": "CVE-2026-137997 - HCIPy through 0.7.1 Insecure Deserialization via Pickle Files in io.py",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-137997",
-      "summary": "CVE ID :CVE-2026-137997 Published : Nov. 27, 2026, 5:17 p.m. | 19 hours, 58 minutes ago Description :HCIPy through 0.7.1 contains an insecure deserialization vulnerability that allows attackers to...",
+      "summary": "CVE ID :CVE-2026-137997 Published : Nov. 27, 2026, 5:17 p.m. | 1 day, 4 hours ago Description :HCIPy through 0.7.1 contains an insecure deserialization vulnerability that allows attackers to execute...",
       "source": "CVE Feed",
       "published": "2026-11-27T17:17:59+00:00"
     },
     {
       "title": "CVE-2026-137994 - Leo through 6.8.10 Insecure Deserialization RCE via .leo Outline Attributes",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-137994",
-      "summary": "CVE ID :CVE-2026-137994 Published : Nov. 27, 2026, 5:17 p.m. | 19 hours, 58 minutes ago Description :Leo through 6.8.10 contains an insecure deserialization vulnerability that allows attackers to...",
+      "summary": "CVE ID :CVE-2026-137994 Published : Nov. 27, 2026, 5:17 p.m. | 1 day, 4 hours ago Description :Leo through 6.8.10 contains an insecure deserialization vulnerability that allows attackers to execute...",
       "source": "CVE Feed",
       "published": "2026-11-27T17:17:58+00:00"
     },
     {
       "title": "CVE-2026-137992 - libexpat through 2.11.0 Denial of Service via defineAttribute Duplicate Declarations",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-137992",
-      "summary": "CVE ID :CVE-2026-137992 Published : Nov. 27, 2026, 5:17 p.m. | 19 hours, 58 minutes ago Description :libexpat through 2.11.0 contains a denial of service vulnerability in defineAttribute() of...",
+      "summary": "CVE ID :CVE-2026-137992 Published : Nov. 27, 2026, 5:17 p.m. | 1 day, 4 hours ago Description :libexpat through 2.11.0 contains a denial of service vulnerability in defineAttribute() of...",
       "source": "CVE Feed",
       "published": "2026-11-27T17:17:58+00:00"
     },
@@ -186,37 +228,9 @@
     {
       "title": "CVE-2026-137964 - ToolJet before 3.21.96-LTS Command Injection via Release Workflow Pull Request Title",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-137964",
-      "summary": "CVE ID :CVE-2026-137964 Published : Nov. 27, 2026, 4:18 p.m. | 20 hours, 58 minutes ago Description :ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions...",
+      "summary": "CVE ID :CVE-2026-137964 Published : Nov. 27, 2026, 4:18 p.m. | 1 day, 5 hours ago Description :ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release...",
       "source": "CVE Feed",
       "published": "2026-11-27T16:18:09+00:00"
-    },
-    {
-      "title": "CVE-2026-137963 - ToolJet before 3.21.96-LTS Hard-Coded JWT and Encryption Keys in Helm Chart",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137963",
-      "summary": "CVE ID :CVE-2026-137963 Published : Nov. 27, 2026, 4:18 p.m. | 20 hours, 58 minutes ago Description :ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart...",
-      "source": "CVE Feed",
-      "published": "2026-11-27T16:18:08+00:00"
-    },
-    {
-      "title": "CVE-2026-137959 - n8n before 1.123.96, 2.47.6, 2.48.3, and 3.2.2 Improper Authorization in Workflow Activation Trigger Credentials",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137959",
-      "summary": "CVE ID :CVE-2026-137959 Published : Nov. 27, 2026, 4:18 p.m. | 20 hours, 58 minutes ago Description :n8n before 1.123.96, 2.x before 2.47.6, 2.48.x before 2.48.3, and 3.x before 3.2.2 does not verify...",
-      "source": "CVE Feed",
-      "published": "2026-11-27T16:18:08+00:00"
-    },
-    {
-      "title": "CVE-2026-137957 - n8n before 1.123.96, 2.47.6, 2.48.3, and 3.2.2 Path Traversal in Integration Nodes",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137957",
-      "summary": "CVE ID :CVE-2026-137957 Published : Nov. 27, 2026, 4:18 p.m. | 20 hours, 58 minutes ago Description :n8n before 1.123.96, 2.47.6, 2.48.3, and 3.2.2 contains a path traversal vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-11-27T16:18:07+00:00"
-    },
-    {
-      "title": "CVE-2026-137954 - Pydantic Deep 0.2.18 before 0.4.0 SSRF and File Read via /export/pdf",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137954",
-      "summary": "CVE ID :CVE-2026-137954 Published : Nov. 27, 2026, 4:18 p.m. | 20 hours, 58 minutes ago Description :Pydantic Deep 0.2.18 before 0.4.0 contains a server-side request forgery and local file read...",
-      "source": "CVE Feed",
-      "published": "2026-11-27T16:18:07+00:00"
     },
     {
       "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
@@ -429,25 +443,11 @@
       "published": "2026-11-26T17:58:42+00:00"
     },
     {
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to...",
-      "source": "BleepingComputer",
-      "published": "2026-11-26T17:15:27+00:00"
-    },
-    {
       "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
       "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
       "summary": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’...",
       "source": "SecurityWeek",
       "published": "2026-11-26T17:06:55+00:00"
-    },
-    {
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-26T15:23:28+00:00"
     },
     {
       "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
@@ -590,6 +590,13 @@
       "published": "2026-11-25T14:15:00+00:00"
     },
     {
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+      "source": "Dark Reading",
+      "published": "2026-11-25T14:06:06+00:00"
+    },
+    {
       "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
       "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
@@ -679,6 +686,13 @@
       "summary": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a...",
       "source": "The Hacker News",
       "published": "2026-11-25T06:21:12+00:00"
+    },
+    {
+      "title": "What Chasing the Holy Grail of Hacking Was Like",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+      "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions...",
+      "source": "Dark Reading",
+      "published": "2026-11-24T23:30:19+00:00"
     },
     {
       "title": "Satellites Have a Ground-Level Cybersecurity Problem",
@@ -1372,20 +1386,6 @@
       "summary": "When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes.",
       "source": "Dark Reading",
       "published": "2026-11-12T11:00:00+00:00"
-    },
-    {
-      "title": "Chinese AI Project Scouts Spies in Taiwan Chip Industry",
-      "link": "https://www.darkreading.com/threat-intelligence/chinese-ai-project-scouts-spies-taiwan-chip-industry",
-      "summary": "The CCP built a Big Data system to scrape reams of information and learn about individuals abroad, to potentially target and exploit them. Think Alice Huang Lite.",
-      "source": "Dark Reading",
-      "published": "2026-11-12T01:00:00+00:00"
-    },
-    {
-      "title": "Japan Pushes Emergency Funding for Cybersecurity as AI-Assisted Breaches Rise",
-      "link": "https://www.darkreading.com/cybersecurity-operations/japan-emergency-funding-cybersecurity-ai-assisted-breaches",
-      "summary": "The package adds public-private cyber responders, an AI-focused team run by the economic ministry, and more leeway to use the government's new active cyber-defense powers.",
-      "source": "Dark Reading",
-      "published": "2026-11-12T00:00:00+00:00"
     },
     {
       "title": "Who Runs the Ransomware Group Qilin?",
