@@ -1,6 +1,104 @@
 {
-  "last_updated": "2026-11-29T14:47:02.260595+00:00",
+  "last_updated": "2026-11-29T22:22:15.771377+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-138311 - RT-Thread 9PFS Filesystem Driver dfs_9pfs.c get_rx_value64_of type conversion",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138311",
+      "summary": "CVE ID :CVE-2026-138311 Published : Nov. 29, 2026, 9:17 p.m. | 49 minutes ago Description :A weakness has been identified in RT-Thread 5.3.0. This impacts the function get_rx_value64_of of the file...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T21:17:02+00:00"
+    },
+    {
+      "title": "CVE-2026-130477 - Kernel user mode: dynamic thread and stack objects can be freed while their thread is still running or exiting (use-after-free)",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-130477",
+      "summary": "CVE ID :CVE-2026-130477 Published : Nov. 29, 2026, 9:17 p.m. | 49 minutes ago Description :In the kernel's user-mode object management, unref_check() in kernel/userspace/userspace.c frees a...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T21:17:02+00:00"
+    },
+    {
+      "title": "CVE-2026-104378 - Out-of-bounds write in DesignWare I3C driver direct CCC handling via unbounded target count",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-104378",
+      "summary": "CVE ID :CVE-2026-104378 Published : Nov. 29, 2026, 9:17 p.m. | 49 minutes ago Description :The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command descriptor per...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T21:17:01+00:00"
+    },
+    {
+      "title": "CVE-2026-138290 - D-Link DSL-2640B IP Filter scinflt os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138290",
+      "summary": "CVE ID :CVE-2026-138290 Published : Nov. 29, 2026, 6:17 p.m. | 3 hours, 49 minutes ago Description :A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T18:17:07+00:00"
+    },
+    {
+      "title": "CVE-2026-138289 - D-Link DSL-2640B DMZ Host setDmzHost os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138289",
+      "summary": "CVE ID :CVE-2026-138289 Published : Nov. 29, 2026, 5:17 p.m. | 4 hours, 49 minutes ago Description :A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T17:17:28+00:00"
+    },
+    {
+      "title": "CVE-2026-138288 - D-Link DSL-2640B wancfg.cmd cgiWanCfg os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138288",
+      "summary": "CVE ID :CVE-2026-138288 Published : Nov. 29, 2026, 5:17 p.m. | 4 hours, 49 minutes ago Description :A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T17:17:28+00:00"
+    },
+    {
+      "title": "CVE-2026-138287 - D-Link DSL-2640B Endpoint portmapcfg.cmd cgiPortMapQrySwitch os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138287",
+      "summary": "CVE ID :CVE-2026-138287 Published : Nov. 29, 2026, 5:17 p.m. | 4 hours, 49 minutes ago Description :A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T17:17:28+00:00"
+    },
+    {
+      "title": "CVE-2026-138286 - ComputerUseAgent AutoCua Telegram Remote-Control Service service.py _is_owner_chat improper authentication",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138286",
+      "summary": "CVE ID :CVE-2026-138286 Published : Nov. 29, 2026, 5:17 p.m. | 4 hours, 49 minutes ago Description :A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T17:17:27+00:00"
+    },
+    {
+      "title": "CVE-2017-20292 - Cerio DT-300N CenOS 3.0 firmware through 1.1.12 Default Operator Credentials",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2017-20292",
+      "summary": "CVE ID :CVE-2017-20292 Published : Nov. 29, 2026, 4:17 p.m. | 5 hours, 48 minutes ago Description :Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T16:17:51+00:00"
+    },
+    {
+      "title": "NFS2ROOT: A Decade Old Linux Vulnerability CVE-2026-99362",
+      "link": "https://thecyberthrone.in/2026/11/29/nfs2root-a-decade-old-linux-vulnerability-cve-2026-99362/",
+      "summary": "NFS2ROOT: A Decade Old Linux Vulnerability CVE-2026-99362 A critical vulnerability in the Linux kernel’s Network File System (NFS) server has drawn attention because the flaw reportedly remained in...",
+      "source": "CVE Newsroom",
+      "published": "2026-11-29T16:14:48+00:00"
+    },
+    {
+      "title": "CVE-2026-138280 - Tenda FH1201 login.asp authSecurityHandler improper authentication",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138280",
+      "summary": "CVE ID :CVE-2026-138280 Published : Nov. 29, 2026, 3:16 p.m. | 6 hours, 49 minutes ago Description :A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T15:16:58+00:00"
+    },
+    {
+      "title": "CVE-2026-138279 - D-Link DIR-X1860Z telnet os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138279",
+      "summary": "CVE ID :CVE-2026-138279 Published : Nov. 29, 2026, 3:16 p.m. | 6 hours, 49 minutes ago Description :A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T15:16:58+00:00"
+    },
+    {
+      "title": "CVE-2026-138278 - D-Link DIR-X1860Z routerd liblubus.so hexString2bin stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138278",
+      "summary": "CVE ID :CVE-2026-138278 Published : Nov. 29, 2026, 3:16 p.m. | 6 hours, 49 minutes ago Description :A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function...",
+      "source": "CVE Feed",
+      "published": "2026-11-29T15:16:56+00:00"
+    },
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-11-29T15:16:42+00:00"
+    },
     {
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
       "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
@@ -11,42 +109,42 @@
     {
       "title": "CVE-2026-138378 - react-native-pure-jwt before 3.1.1 JWT Signature Verification Bypass via alg none",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138378",
-      "summary": "CVE ID :CVE-2026-138378 Published : Nov. 29, 2026, 2:17 p.m. | 14 minutes ago Description :react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypass vulnerability that...",
+      "summary": "CVE ID :CVE-2026-138378 Published : Nov. 29, 2026, 2:17 p.m. | 7 hours, 49 minutes ago Description :react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypass...",
       "source": "CVE Feed",
       "published": "2026-11-29T14:17:04+00:00"
     },
     {
       "title": "CVE-2026-138274 - Tenda W12 Web Management httpd loginCheck improper authentication",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138274",
-      "summary": "CVE ID :CVE-2026-138274 Published : Nov. 29, 2026, 2:17 p.m. | 14 minutes ago Description :A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the...",
+      "summary": "CVE ID :CVE-2026-138274 Published : Nov. 29, 2026, 2:17 p.m. | 7 hours, 49 minutes ago Description :A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function...",
       "source": "CVE Feed",
       "published": "2026-11-29T14:17:02+00:00"
     },
     {
       "title": "CVE-2026-138227 - D-Link R95 DHMAPI ssi SetTimeSettings os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138227",
-      "summary": "CVE ID :CVE-2026-138227 Published : Nov. 29, 2026, 2:17 p.m. | 14 minutes ago Description :A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file...",
+      "summary": "CVE ID :CVE-2026-138227 Published : Nov. 29, 2026, 2:17 p.m. | 7 hours, 49 minutes ago Description :A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of...",
       "source": "CVE Feed",
       "published": "2026-11-29T14:17:01+00:00"
     },
     {
       "title": "CVE-2026-138226 - D-Link R95 DHMAPI SOAP interface ssi SetSecureDNSSettings os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138226",
-      "summary": "CVE ID :CVE-2026-138226 Published : Nov. 29, 2026, 1:17 p.m. | 1 hour, 14 minutes ago Description :A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function...",
+      "summary": "CVE ID :CVE-2026-138226 Published : Nov. 29, 2026, 1:17 p.m. | 8 hours, 49 minutes ago Description :A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function...",
       "source": "CVE Feed",
       "published": "2026-11-29T13:17:06+00:00"
     },
     {
       "title": "CVE-2026-138225 - D-Link R95 DHMAPI SOAP ssi SetQoSHostInfo os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138225",
-      "summary": "CVE ID :CVE-2026-138225 Published : Nov. 29, 2026, 1:17 p.m. | 1 hour, 14 minutes ago Description :A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function...",
+      "summary": "CVE ID :CVE-2026-138225 Published : Nov. 29, 2026, 1:17 p.m. | 8 hours, 49 minutes ago Description :A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function...",
       "source": "CVE Feed",
       "published": "2026-11-29T13:17:05+00:00"
     },
     {
       "title": "CVE-2026-138223 - David-Crty Databasement Toast Notification Helper Toast.php toast special elements in template engine",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138223",
-      "summary": "CVE ID :CVE-2026-138223 Published : Nov. 29, 2026, 1:17 p.m. | 1 hour, 14 minutes ago Description :A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the...",
+      "summary": "CVE ID :CVE-2026-138223 Published : Nov. 29, 2026, 1:17 p.m. | 8 hours, 49 minutes ago Description :A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts...",
       "source": "CVE Feed",
       "published": "2026-11-29T13:17:04+00:00"
     },
@@ -60,58 +158,51 @@
     {
       "title": "CVE-2026-138346 - Y Soft SAFEQ Cloud PC Client Unauthorized File Access Vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138346",
-      "summary": "CVE ID :CVE-2026-138346 Published : Nov. 29, 2026, 7:18 a.m. | 7 hours, 13 minutes ago Description :In Y Soft SAFEQ Cloud PC Client for Windows and macOS before 2026.09.03.4, under specific...",
+      "summary": "CVE ID :CVE-2026-138346 Published : Nov. 29, 2026, 7:18 a.m. | 14 hours, 48 minutes ago Description :In Y Soft SAFEQ Cloud PC Client for Windows and macOS before 2026.09.03.4, under specific...",
       "source": "CVE Feed",
       "published": "2026-11-29T07:18:00+00:00"
     },
     {
       "title": "CVE-2026-138201 - D-Link DIR-629 NTP Time Service DEVICE.TIME.php os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138201",
-      "summary": "CVE ID :CVE-2026-138201 Published : Nov. 29, 2026, 7:17 a.m. | 7 hours, 13 minutes ago Description :A vulnerability was identified in D-Link DIR-629 1.03.B01_CN. Affected is an unknown function of...",
+      "summary": "CVE ID :CVE-2026-138201 Published : Nov. 29, 2026, 7:17 a.m. | 14 hours, 48 minutes ago Description :A vulnerability was identified in D-Link DIR-629 1.03.B01_CN. Affected is an unknown function of...",
       "source": "CVE Feed",
       "published": "2026-11-29T07:17:59+00:00"
     },
     {
       "title": "CVE-2026-138199 - D-Link DIR-629 DHCP Server dhcpserver.php dhcps4start os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138199",
-      "summary": "CVE ID :CVE-2026-138199 Published : Nov. 29, 2026, 6:17 a.m. | 8 hours, 14 minutes ago Description :A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of...",
+      "summary": "CVE ID :CVE-2026-138199 Published : Nov. 29, 2026, 6:17 a.m. | 15 hours, 48 minutes ago Description :A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of...",
       "source": "CVE Feed",
       "published": "2026-11-29T06:17:52+00:00"
     },
     {
       "title": "CVE-2026-138165 - D-Link R15 Upload nodered os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138165",
-      "summary": "CVE ID :CVE-2026-138165 Published : Nov. 29, 2026, 5:18 a.m. | 9 hours, 13 minutes ago Description :A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file...",
+      "summary": "CVE ID :CVE-2026-138165 Published : Nov. 29, 2026, 5:18 a.m. | 16 hours, 48 minutes ago Description :A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file...",
       "source": "CVE Feed",
       "published": "2026-11-29T05:18:07+00:00"
     },
     {
       "title": "CVE-2026-138102 - D-Link DIR-620S Diagnostic anweb os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138102",
-      "summary": "CVE ID :CVE-2026-138102 Published : Nov. 29, 2026, 2:18 a.m. | 12 hours, 13 minutes ago Description :A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects...",
+      "summary": "CVE ID :CVE-2026-138102 Published : Nov. 29, 2026, 2:18 a.m. | 19 hours, 48 minutes ago Description :A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects...",
       "source": "CVE Feed",
       "published": "2026-11-29T02:18:08+00:00"
     },
     {
       "title": "CVE-2026-138091 - Tenda AC10U Web UI telnet TendaTelnet missing authentication",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138091",
-      "summary": "CVE ID :CVE-2026-138091 Published : Nov. 28, 2026, 11:16 p.m. | 15 hours, 14 minutes ago Description :A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet...",
+      "summary": "CVE ID :CVE-2026-138091 Published : Nov. 28, 2026, 11:16 p.m. | 22 hours, 49 minutes ago Description :A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet...",
       "source": "CVE Feed",
       "published": "2026-11-28T23:16:57+00:00"
     },
     {
       "title": "CVE-2026-138090 - Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-138090",
-      "summary": "CVE ID :CVE-2026-138090 Published : Nov. 28, 2026, 11:16 p.m. | 15 hours, 14 minutes ago Description :A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function...",
+      "summary": "CVE ID :CVE-2026-138090 Published : Nov. 28, 2026, 11:16 p.m. | 22 hours, 49 minutes ago Description :A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function...",
       "source": "CVE Feed",
       "published": "2026-11-28T23:16:57+00:00"
-    },
-    {
-      "title": "CVE-2026-138082 - Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138082",
-      "summary": "CVE ID :CVE-2026-138082 Published : Nov. 28, 2026, 9:17 p.m. | 17 hours, 14 minutes ago Description :A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T21:17:06+00:00"
     },
     {
       "title": "College Board confirms data breach after unauthorized password changes",
@@ -121,39 +212,11 @@
       "published": "2026-11-28T17:45:59+00:00"
     },
     {
-      "title": "CVE-2026-138294 - GPAC before 26.07.0 Path Traversal via httpout Server Filter",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138294",
-      "summary": "CVE ID :CVE-2026-138294 Published : Nov. 28, 2026, 5:16 p.m. | 21 hours, 15 minutes ago Description :GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T17:16:44+00:00"
-    },
-    {
-      "title": "CVE-2026-138293 - emailjs 3.2.0 before 5.0.4 Recipient Injection via addressparser Tokenizer",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138293",
-      "summary": "CVE ID :CVE-2026-138293 Published : Nov. 28, 2026, 5:16 p.m. | 21 hours, 15 minutes ago Description :emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T17:16:44+00:00"
-    },
-    {
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
       "source": "BleepingComputer",
       "published": "2026-11-28T15:32:49+00:00"
-    },
-    {
-      "title": "CVE-2026-138256 - Apprise before 1.12.0 Missing TLS Certificate Validation in mailtos:// SMTP",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138256",
-      "summary": "CVE ID :CVE-2026-138256 Published : Nov. 28, 2026, 2:17 p.m. | 1 day ago Description :Apprise before 1.12.0 contains an improper certificate validation vulnerability in NotifyEmail.send that ignores...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T14:17:51+00:00"
-    },
-    {
-      "title": "CVE-2026-138005 - TRENDnet TEW-751DR UPnP Event gena.php GENA_notify_init os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138005",
-      "summary": "CVE ID :CVE-2026-138005 Published : Nov. 28, 2026, 10:17 a.m. | 1 day, 4 hours ago Description :A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T10:17:00+00:00"
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -168,55 +231,6 @@
       "summary": "CISA KEV Weekly Briefing – Week 48 CISA’s Known Exploited Vulnerabilities (KEV) Catalog continues to serve as an important indicator of vulnerabilities that are no longer theoretical risks. Their...",
       "source": "CVE Newsroom",
       "published": "2026-11-28T06:44:19+00:00"
-    },
-    {
-      "title": "CVE-2026-138163 - Gammu before 1.45.2 Heap Buffer Overflow via ReadWAPSettingsEntry()",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138163",
-      "summary": "CVE ID :CVE-2026-138163 Published : Nov. 28, 2026, 3:17 a.m. | 1 day, 11 hours ago Description :Gammu before 1.45.2 contains a heap-based buffer overflow in ReadWAPSettingsEntry() that allows...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T03:17:08+00:00"
-    },
-    {
-      "title": "CVE-2026-138161 - Gammu before 1.45.2 Buffer Overflow via LoadBackup() MD5 Checksum",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138161",
-      "summary": "CVE ID :CVE-2026-138161 Published : Nov. 28, 2026, 3:17 a.m. | 1 day, 11 hours ago Description :Gammu before 1.45.2 contains a buffer overflow vulnerability in LoadBackup() that allows attackers to...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T03:17:08+00:00"
-    },
-    {
-      "title": "CVE-2026-138160 - Gammu before 1.45.2 Stack-Based Buffer Overflow via ReadBackupTextLen()",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138160",
-      "summary": "CVE ID :CVE-2026-138160 Published : Nov. 28, 2026, 3:17 a.m. | 1 day, 11 hours ago Description :Gammu before 1.45.2 contains a stack-based buffer overflow vulnerability in ReadBackupTextLen() that...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T03:17:07+00:00"
-    },
-    {
-      "title": "CVE-2026-138154 - POSTAL 2 before build 26810491 Workshop Mod Sandbox Escape Code Execution via ConsoleCommand",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138154",
-      "summary": "CVE ID :CVE-2026-138154 Published : Nov. 28, 2026, 3:17 a.m. | 1 day, 11 hours ago Description :POSTAL 2 before build 26810491 contains a sandbox escape vulnerability that allows malicious Steam...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T03:17:06+00:00"
-    },
-    {
-      "title": "CVE-2026-138151 - bgpq4 before 1.17 Heap Buffer Overflow via IRRd A Reply Handling",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138151",
-      "summary": "CVE ID :CVE-2026-138151 Published : Nov. 28, 2026, 2:17 a.m. | 1 day, 12 hours ago Description :bgpq4 before 1.17 contains an integer overflow vulnerability in expander.c that allows malicious IRR...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T02:17:34+00:00"
-    },
-    {
-      "title": "CVE-2026-138119 - Kestra before 1.3.36 Reflected XSS via Executions Page Sort Parameter",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138119",
-      "summary": "CVE ID :CVE-2026-138119 Published : Nov. 28, 2026, 2:17 a.m. | 1 day, 12 hours ago Description :Kestra before 1.3.36 contains a reflected cross-site scripting vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T02:17:33+00:00"
-    },
-    {
-      "title": "CVE-2026-138118 - HyperSpy 1.4.0 before 2.6.0 Insecure Deserialization RCE via Stored Model Restoration",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138118",
-      "summary": "CVE ID :CVE-2026-138118 Published : Nov. 28, 2026, 2:17 a.m. | 1 day, 12 hours ago Description :HyperSpy from 1.4.0 before 2.6.0 contains an insecure deserialization vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-11-28T02:17:33+00:00"
     },
     {
       "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -434,13 +448,6 @@
       "summary": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
       "source": "The Record",
       "published": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-26T21:06:22+00:00"
     },
     {
       "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
@@ -872,8 +879,8 @@
     {
       "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
       "link": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-      "summary": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker...",
-      "source": "CVE Newsroom",
+      "summary": "A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code. The vulnerability, tracked as...",
+      "source": "The Hacker News",
       "published": "2026-11-23T13:22:20+00:00"
     },
     {
@@ -1393,13 +1400,6 @@
       "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers...",
       "source": "Krebs on Security",
       "published": "2026-11-11T18:06:01+00:00"
-    },
-    {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday...",
-      "source": "Krebs on Security",
-      "published": "2026-11-10T21:55:03+00:00"
     }
   ]
 }
