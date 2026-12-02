@@ -1,6 +1,461 @@
 {
-  "last_updated": "2026-12-01T08:09:58.793097+00:00",
+  "last_updated": "2026-12-02T07:24:08.177623+00:00",
   "articles": [
+    {
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+      "source": "Dark Reading",
+      "published": "2026-12-02T07:00:00+00:00"
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing...",
+      "source": "The Hacker News",
+      "published": "2026-12-02T06:22:12+00:00"
+    },
+    {
+      "title": "CVE-2026-130319 - Velociraptor multiple VQL plugins missing permission enforcement",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-130319",
+      "summary": "CVE ID :CVE-2026-130319 Published : Dec. 2, 2026, 4:17 a.m. | 1 hour, 23 minutes ago Description :Velociraptor users usually need various permissions to call VQL plugins on the server from VQL...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T04:17:21+00:00"
+    },
+    {
+      "title": "CVE-2026-119067 - Uploadcare File Uploader and Adaptive Delivery (beta) <= 3.1.0 - Authenticated (Subscriber+) Arbitrary File Upload via Uploadcare Cloud-to-Local Transfer",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-119067",
+      "summary": "CVE ID :CVE-2026-119067 Published : Dec. 2, 2026, 3:16 a.m. | 2 hours, 23 minutes ago Description :The Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulnerable to Arbitrary...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T03:16:46+00:00"
+    },
+    {
+      "title": "CVE-2026-141600 - CyberPanel 2.4.2 before 3.0.12 OS Command Injection via AI Scanner File API",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141600",
+      "summary": "CVE ID :CVE-2026-141600 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:43+00:00"
+    },
+    {
+      "title": "CVE-2026-141599 - Trigger.dev 4.5.1 before 4.8.10 API Key Disclosure via Run Debug Endpoint",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141599",
+      "summary": "CVE ID :CVE-2026-141599 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :Trigger.dev 4.5.1 before 4.8.10 contains an improper authorization vulnerability in the...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:43+00:00"
+    },
+    {
+      "title": "CVE-2026-141598 - wcmatch before 13.0 ReDoS via multiple globstar segments in _handle_star()",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141598",
+      "summary": "CVE ID :CVE-2026-141598 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :wcmatch before 13.0 contains a regular expression denial of service vulnerability that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:43+00:00"
+    },
+    {
+      "title": "CVE-2026-141596 - libexpat through 2.11.0 NULL Pointer Dereference via Entity CDATA Suspension",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141596",
+      "summary": "CVE ID :CVE-2026-141596 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :libexpat through 2.11.0 contains a NULL pointer dereference vulnerability in doContent() in...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:42+00:00"
+    },
+    {
+      "title": "CVE-2026-141595 - libexpat through 2.11.0 Denial of Service via storeAtts Default Attributes",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141595",
+      "summary": "CVE ID :CVE-2026-141595 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :libexpat through 2.11.0 contains a denial of service vulnerability in storeAtts() in lib/xmlparse.c...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:42+00:00"
+    },
+    {
+      "title": "CVE-2026-141594 - kafe2 through 2.11.0 Code Execution via Unsafe YAML Loading",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141594",
+      "summary": "CVE ID :CVE-2026-141594 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :kafe2 through 2.11.0 contains an unsafe deserialization vulnerability in YamlReaderMixin that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:42+00:00"
+    },
+    {
+      "title": "CVE-2026-141593 - HENDRICS 6.0 through 8.5.1 Code Execution via read_from_netcdf() Eval Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141593",
+      "summary": "CVE ID :CVE-2026-141593 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :HENDRICS 6.0 through 8.5.1 contains an eval injection vulnerability in read_from_netcdf() in...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:42+00:00"
+    },
+    {
+      "title": "CVE-2026-141592 - Kangas before 2.4.12 Code Execution via DataGrid About Text Sandbox Escape",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141592",
+      "summary": "CVE ID :CVE-2026-141592 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :Kangas before 2.4.12 contains an eval injection vulnerability that allows attackers to execute...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:42+00:00"
+    },
+    {
+      "title": "CVE-2026-141591 - mcp-fetch-server 1.1.0 before 1.2.0 SSRF Protection Bypass via IPv4-Mapped IPv6",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141591",
+      "summary": "CVE ID :CVE-2026-141591 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:42+00:00"
+    },
+    {
+      "title": "CVE-2026-141590 - LimeSurvey 6.16.0 before 7.10.0 Authorization Bypass via Participant Table Restore oldtable",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141590",
+      "summary": "CVE ID :CVE-2026-141590 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :LimeSurvey 6.16.0 before 7.10.0 contains an authorization bypass vulnerability in the participant...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:41+00:00"
+    },
+    {
+      "title": "CVE-2026-122998 - ASUS System Control Interface Improper Verification of Source Leading to Privilege Escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-122998",
+      "summary": "CVE ID :CVE-2026-122998 Published : Dec. 2, 2026, 2:17 a.m. | 3 hours, 22 minutes ago Description :An improper verification of source of a communication channel vulnerability in ASUS System Control...",
+      "source": "CVE Feed",
+      "published": "2026-12-02T02:17:41+00:00"
+    },
+    {
+      "title": "CVE-2026-132799 - Weak Password Recovery Mechanism in JOVACO TEDI",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132799",
+      "summary": "CVE ID :CVE-2026-132799 Published : Dec. 1, 2026, 11:17 p.m. | 6 hours, 23 minutes ago Description :Weak password recovery mechanism for forgotten password in JOVACO Solutions TEDI versions before...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T23:17:39+00:00"
+    },
+    {
+      "title": "CVE-2026-118856 - AirLink OS trusts a compromised root certificate",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-118856",
+      "summary": "CVE ID :CVE-2026-118856 Published : Dec. 1, 2026, 11:17 p.m. | 6 hours, 23 minutes ago Description :Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certificate authority...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T23:17:38+00:00"
+    },
+    {
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent...",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T21:59:05+00:00"
+    },
+    {
+      "title": "Canada Spots AI Threats to Government Networks",
+      "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+      "source": "Dark Reading",
+      "published": "2026-12-01T21:33:10+00:00"
+    },
+    {
+      "title": "CVE-2026-85259 - Unauthenticated Remote Code Execution and Credential Exfiltration in Gemini CLI GitHub Actions Triage Workflows",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-85259",
+      "summary": "CVE ID :CVE-2026-85259 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:22+00:00"
+    },
+    {
+      "title": "CVE-2026-59041 - Android GrammaticalInflectionService Permission Bypass Privilege Escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59041",
+      "summary": "CVE ID :CVE-2026-59041 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In setRequestedApplicationGrammaticalGender of GrammaticalInflectionService.java, there is a possible...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:21+00:00"
+    },
+    {
+      "title": "CVE-2026-59040 - Android RemoteViews Permission Bypass Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59040",
+      "summary": "CVE ID :CVE-2026-59040 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In multiple functions of RemoteViews.java, there is a possible permission bypass due to a logic error...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:21+00:00"
+    },
+    {
+      "title": "CVE-2026-59039 - IP Multimedia Subsystem Memory Corruption Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59039",
+      "summary": "CVE ID :CVE-2026-59039 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In IP Multimedia Subsystem, there is a possible memory corruption due to a race condition. This could...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:21+00:00"
+    },
+    {
+      "title": "CVE-2026-59038 - Android RemoteViews Local Privilege Escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59038",
+      "summary": "CVE ID :CVE-2026-59038 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In setCompoundButtonChecked of RemoteViews.java, there is a possible permission bypass due to a logic...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:21+00:00"
+    },
+    {
+      "title": "CVE-2026-59037 - CallsManager Permission Bypass for Local Privilege Escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59037",
+      "summary": "CVE ID :CVE-2026-59037 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In onCallRedirectionComplete of CallsManager.java, there is a possible permission bypass due to a...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:20+00:00"
+    },
+    {
+      "title": "CVE-2026-59036 - Android ServiceRecord Permission Bypass Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59036",
+      "summary": "CVE ID :CVE-2026-59036 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In postNotification of ServiceRecord.java, there is a possible permission bypass due to a confused...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:20+00:00"
+    },
+    {
+      "title": "CVE-2026-59033 - Linux Kernel Race Condition Use-After-Free Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59033",
+      "summary": "CVE ID :CVE-2026-59033 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In multiple locations, there is a possible use-after-free due to a race condition. This could lead to...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:20+00:00"
+    },
+    {
+      "title": "CVE-2026-59026 - [Product/Vendor Name] Permission Bypass Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59026",
+      "summary": "CVE ID :CVE-2026-59026 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In multiple locations, there is a possible permission bypass due to a logic error in the code. This...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:19+00:00"
+    },
+    {
+      "title": "CVE-2026-59025 - ConnectionServiceWrapper Confused Deputy Privilege Escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59025",
+      "summary": "CVE ID :CVE-2026-59025 Published : Dec. 1, 2026, 9:17 p.m. | 8 hours, 23 minutes ago Description :In multiple functions of ConnectionServiceWrapper.java, there is a possible permission bypass due to...",
+      "source": "CVE Feed",
+      "published": "2026-12-01T21:17:19+00:00"
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "source": "Dark Reading",
+      "published": "2026-12-01T21:09:18+00:00"
+    },
+    {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T20:35:25+00:00"
+    },
+    {
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T19:59:41+00:00"
+    },
+    {
+      "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+      "link": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+      "summary": "VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the “biggest update yet.”",
+      "source": "The Record",
+      "published": "2026-12-01T19:30:00+00:00"
+    },
+    {
+      "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+      "link": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+      "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
+      "source": "The Record",
+      "published": "2026-12-01T19:25:00+00:00"
+    },
+    {
+      "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+      "link": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "summary": "Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.",
+      "source": "The Record",
+      "published": "2026-12-01T18:39:00+00:00"
+    },
+    {
+      "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+      "link": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+      "summary": "Cryptocurrency fraudsters are targeting tech startup founders by learning from public data about them, earning their trust and then finalizing with a meeting in-person, the FBI says.",
+      "source": "The Record",
+      "published": "2026-12-01T18:09:00+00:00"
+    },
+    {
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T18:07:57+00:00"
+    },
+    {
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T17:50:15+00:00"
+    },
+    {
+      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+      "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
+      "source": "The Record",
+      "published": "2026-12-01T16:59:00+00:00"
+    },
+    {
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of...",
+      "source": "The Hacker News",
+      "published": "2026-12-01T16:50:26+00:00"
+    },
+    {
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on...",
+      "source": "The Hacker News",
+      "published": "2026-12-01T16:31:45+00:00"
+    },
+    {
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T16:10:33+00:00"
+    },
+    {
+      "title": "Vulnerability in Mikrotik RouterOS software",
+      "link": "https://cert.pl/en/posts/2026/12/CVE-2026-67280/",
+      "summary": "Vulnerability in Mikrotik RouterOS software Vulnerability in Mikrotik RouterOS software CVE ID CVE-2026-67280 Publication date 01 December 2026 Vendor Mikrotik Product RouterOS Vulnerable versions...",
+      "source": "CVE Newsroom",
+      "published": "2026-12-01T15:55:00+00:00"
+    },
+    {
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
+      "source": "Dark Reading",
+      "published": "2026-12-01T15:42:30+00:00"
+    },
+    {
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's...",
+      "source": "The Hacker News",
+      "published": "2026-12-01T15:40:23+00:00"
+    },
+    {
+      "title": "Cyber Brief 26-12 - November 2026",
+      "link": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/",
+      "summary": "Cyber Brief 26-12 - November 2026 Cyber Brief (November 2026)December 1, 2026 - Version 1TLP:CLEARExecutive summaryWe analysed 389 open source reports for this Cyber Brief1.Relating to cyber policy...",
+      "source": "CVE Newsroom",
+      "published": "2026-12-01T15:10:00+00:00"
+    },
+    {
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification...",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T15:01:11+00:00"
+    },
+    {
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T14:18:36+00:00"
+    },
+    {
+      "title": "easyDNS Data Breach Impacts Customer Information",
+      "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on...",
+      "source": "SecurityWeek",
+      "published": "2026-12-01T13:37:38+00:00"
+    },
+    {
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on...",
+      "source": "SecurityWeek",
+      "published": "2026-12-01T13:27:50+00:00"
+    },
+    {
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC...",
+      "source": "SecurityWeek",
+      "published": "2026-12-01T13:17:08+00:00"
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild...",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T13:08:08+00:00"
+    },
+    {
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal...",
+      "source": "The Hacker News",
+      "published": "2026-12-01T12:36:27+00:00"
+    },
+    {
+      "title": "Nextgen Healthcare Mirth Connect",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a...",
+      "source": "CISA Alerts",
+      "published": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The...",
+      "source": "CISA Alerts",
+      "published": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "title": "WAGO OS Linux",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS...",
+      "source": "CISA Alerts",
+      "published": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T11:56:28+00:00"
+    },
+    {
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security...",
+      "source": "The Hacker News",
+      "published": "2026-12-01T11:33:30+00:00"
+    },
+    {
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared...",
+      "source": "SecurityWeek",
+      "published": "2026-12-01T11:22:16+00:00"
+    },
+    {
+      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May...",
+      "source": "SecurityWeek",
+      "published": "2026-12-01T11:11:46+00:00"
+    },
+    {
+      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+      "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited...",
+      "source": "SecurityWeek",
+      "published": "2026-12-01T10:59:57+00:00"
+    },
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-01T10:47:28+00:00"
+    },
+    {
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In...",
+      "source": "The Hacker News",
+      "published": "2026-12-01T10:23:27+00:00"
+    },
+    {
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by...",
+      "source": "The Hacker News",
+      "published": "2026-12-01T09:37:01+00:00"
+    },
+    {
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant...",
+      "source": "SecurityWeek",
+      "published": "2026-12-01T09:01:01+00:00"
+    },
     {
       "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
       "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
@@ -37,46 +492,11 @@
       "published": "2026-12-01T06:20:22+00:00"
     },
     {
-      "title": "CVE-2026-140448 - Improper Path Matching in Snowflake CLI Versions Allows Execution of Stage Files Outside the Requested Directory",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140448",
-      "summary": "CVE ID :CVE-2026-140448 Published : Dec. 1, 2026, 6:17 a.m. | 35 minutes ago Description :Improper path matching in Snowflake CLI & Snowflake CLI labs versions prior to 3.33.0 caused the snow stage...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T06:17:51+00:00"
-    },
-    {
-      "title": "CVE-2026-124997 - WP Remote Users Sync <= 2.3.0 - Unauthenticated Privilege Escalation via Account Takeover via Password Sync Action — cross-site user_login collision",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-124997",
-      "summary": "CVE ID :CVE-2026-124997 Published : Dec. 1, 2026, 6:17 a.m. | 36 minutes ago Description :The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T06:17:23+00:00"
-    },
-    {
-      "title": "CVE-2026-95792 - HPE IceWall MFA - Improper Authentication Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-95792",
-      "summary": "CVE ID :CVE-2026-95792 Published : Dec. 1, 2026, 6:14 a.m. | 39 minutes ago Description :A potential security vulnerability identified with HPE IceWall MFA products could be exploited allow improper...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T06:14:10+00:00"
-    },
-    {
-      "title": "CVE-2026-128115 - claw-code 0.1.11 through 0.1.16 - command execution through untrusted workspace MCP configuration",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128115",
-      "summary": "CVE ID :CVE-2026-128115 Published : Dec. 1, 2026, 6:13 a.m. | 40 minutes ago Description :claw-code versions 0.1.11 through 0.1.16 load stdio MCP server definitions from project-controlled...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T06:13:22+00:00"
-    },
-    {
       "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
       "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
       "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI)...",
       "source": "The Hacker News",
       "published": "2026-12-01T05:27:31+00:00"
-    },
-    {
-      "title": "CVE-2026-140042 - WAVLINK WL-WN530BE1-A ioos protocol.csp FUN_0001f94c stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140042",
-      "summary": "CVE ID :CVE-2026-140042 Published : Dec. 1, 2026, 5:18 a.m. | 1 hour, 34 minutes ago Description :A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T05:18:40+00:00"
     },
     {
       "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
@@ -86,116 +506,11 @@
       "published": "2026-12-01T05:10:24+00:00"
     },
     {
-      "title": "CVE-2026-140041 - WAVLINK WL-WN530BE1-A ioos protocol.csp FUN_0001f94c os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140041",
-      "summary": "CVE ID :CVE-2026-140041 Published : Dec. 1, 2026, 4:17 a.m. | 2 hours, 36 minutes ago Description :A flaw has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. The impacted element is the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T04:17:20+00:00"
-    },
-    {
-      "title": "CVE-2026-140040 - WAVLINK WL-WN530BE1-A ioos protocol.csp port_forward os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140040",
-      "summary": "CVE ID :CVE-2026-140040 Published : Dec. 1, 2026, 4:17 a.m. | 2 hours, 36 minutes ago Description :A vulnerability was detected in WAVLINK WL-WN530BE1-A M30BE1_V251117. The affected element is the...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T04:17:20+00:00"
-    },
-    {
-      "title": "CVE-2026-119002 - Image Processing Module Out-of-Bounds Read Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-119002",
-      "summary": "CVE ID :CVE-2026-119002 Published : Dec. 1, 2026, 4:17 a.m. | 2 hours, 36 minutes ago Description :OOB read vulnerability in the image processing module. Impact: Successful exploitation of this...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T04:17:18+00:00"
-    },
-    {
-      "title": "CVE-2026-119001 - Image Processing Module Out-of-Bounds Write Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-119001",
-      "summary": "CVE ID :CVE-2026-119001 Published : Dec. 1, 2026, 4:17 a.m. | 2 hours, 36 minutes ago Description :OOB write vulnerability in the image processing module. Impact: Successful exploitation of this...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T04:17:18+00:00"
-    },
-    {
-      "title": "CVE-2026-109102 - Zyxel GS1200-5v3 Buffer Overflow Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-109102",
-      "summary": "CVE ID :CVE-2026-109102 Published : Dec. 1, 2026, 3:17 a.m. | 3 hours, 36 minutes ago Description :A buffer overflow vulnerability in the logon CGI program of Zyxel GS1200-5v3 switch firmware...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T03:17:12+00:00"
-    },
-    {
       "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
       "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
       "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow...",
       "source": "The Hacker News",
       "published": "2026-12-01T02:29:47+00:00"
-    },
-    {
-      "title": "CVE-2026-140094 - Openshift-apiserver: openshift: unauthorized templateinstance spec.requester.groups privilege escalation",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140094",
-      "summary": "CVE ID :CVE-2026-140094 Published : Dec. 1, 2026, 2:18 a.m. | 4 hours, 35 minutes ago Description :A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T02:18:04+00:00"
-    },
-    {
-      "title": "CVE-2026-103657 - Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-103657",
-      "summary": "CVE ID :CVE-2026-103657 Published : Dec. 1, 2026, 2:18 a.m. | 4 hours, 35 minutes ago Description :A flaw was found in cloud-provider-kubevirt. This vulnerability allows an authenticated tenant...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T02:18:02+00:00"
-    },
-    {
-      "title": "CVE-2026-140281 - GPT-SoVITS through 20250606v2pro Unsafe Deserialization via api.py /set_model",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140281",
-      "summary": "CVE ID :CVE-2026-140281 Published : Dec. 1, 2026, 12:17 a.m. | 6 hours, 36 minutes ago Description :GPT-SoVITS through 20250606v2pro contains an unsafe deserialization vulnerability in the api.py...",
-      "source": "CVE Feed",
-      "published": "2026-12-01T00:17:15+00:00"
-    },
-    {
-      "title": "CVE-2026-90958 - Freeipa: freeipa: smb/ntlm authentication bypasses account lockout (krbloginfailedcount not incremented)",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-90958",
-      "summary": "CVE ID :CVE-2026-90958 Published : Nov. 30, 2026, 11:17 p.m. | 7 hours, 35 minutes ago Description :A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T23:17:27+00:00"
-    },
-    {
-      "title": "CVE-2026-140097 - Vite: Remote code execution using `__vite-browser-external` virtual module",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140097",
-      "summary": "CVE ID :CVE-2026-140097 Published : Nov. 30, 2026, 11:17 p.m. | 7 hours, 36 minutes ago Description :Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T23:17:24+00:00"
-    },
-    {
-      "title": "CVE-2026-140095 - python-semver: super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140095",
-      "summary": "CVE ID :CVE-2026-140095 Published : Nov. 30, 2026, 11:17 p.m. | 7 hours, 36 minutes ago Description :python-semver is a Python package for working with Semantic Versioning. Prior to 3.1.3...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T23:17:24+00:00"
-    },
-    {
-      "title": "CVE-2026-115422 - 389-ds-base: 389-ds-base: vlv response metadata exposes protected ldap attribute values",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-115422",
-      "summary": "CVE ID :CVE-2026-115422 Published : Nov. 30, 2026, 11:17 p.m. | 7 hours, 36 minutes ago Description :A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T23:17:22+00:00"
-    },
-    {
-      "title": "CVE-2026-109159 - Freeipa: freeipa: targattrfilters restriction on service creation does not prevent unconstrained-delegation principals from working regardless of directory location",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-109159",
-      "summary": "CVE ID :CVE-2026-109159 Published : Nov. 30, 2026, 11:17 p.m. | 7 hours, 36 minutes ago Description :A flaw was found in FreeIPA. A directory principal holding only the right to add new entries in...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T23:17:22+00:00"
-    },
-    {
-      "title": "CVE-2026-108122 - Freeipa: freeipa: predictable all-zero nt hash accepted for samba pass-the-hash authentication when nthash generation is disabled",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-108122",
-      "summary": "CVE ID :CVE-2026-108122 Published : Nov. 30, 2026, 11:17 p.m. | 7 hours, 36 minutes ago Description :A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T23:17:22+00:00"
-    },
-    {
-      "title": "CVE-2026-107934 - Freeipa: idm: freeipa: krbprincipalmatch uniqueness bypass via whitespace-padded kerberos principal names (incomplete fix of cve-2025-4404 / cve-2025-7493)",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-107934",
-      "summary": "CVE ID :CVE-2026-107934 Published : Nov. 30, 2026, 11:17 p.m. | 7 hours, 36 minutes ago Description :A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T23:17:22+00:00"
     },
     {
       "title": "New Google Authenticator update locks iOS 27 users out of accounts",
@@ -212,41 +527,6 @@
       "published": "2026-11-30T23:02:20+00:00"
     },
     {
-      "title": "CVE-2026-75938 - Openshift/cluster-api-provider-ibmcloud: cluster-api-provider-ibmcloud: management-plane iam bearer token embedded in powervs instance user-data",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-75938",
-      "summary": "CVE ID :CVE-2026-75938 Published : Nov. 30, 2026, 10:17 p.m. | 8 hours, 35 minutes ago Description :A flaw was found in openshift/cluster-api-provider-ibmcloud. When the...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T22:17:31+00:00"
-    },
-    {
-      "title": "CVE-2026-140016 - websocket-driver: Message corruption and denial of service triggered by crafted client message",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140016",
-      "summary": "CVE ID :CVE-2026-140016 Published : Nov. 30, 2026, 10:17 p.m. | 8 hours, 35 minutes ago Description :websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.0...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T22:17:31+00:00"
-    },
-    {
-      "title": "CVE-2026-140010 - HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140010",
-      "summary": "CVE ID :CVE-2026-140010 Published : Nov. 30, 2026, 10:17 p.m. | 8 hours, 35 minutes ago Description :HTML Minifier Next is a configurable HTML minifier and the enhanced successor to HTML Minifier...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T22:17:30+00:00"
-    },
-    {
-      "title": "CVE-2026-140008 - minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140008",
-      "summary": "CVE ID :CVE-2026-140008 Published : Nov. 30, 2026, 10:17 p.m. | 8 hours, 35 minutes ago Description :minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T22:17:30+00:00"
-    },
-    {
-      "title": "CVE-2026-140004 - websocket-driver: Message corruption and denial of service triggered by crafted client message",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140004",
-      "summary": "CVE ID :CVE-2026-140004 Published : Nov. 30, 2026, 10:17 p.m. | 8 hours, 35 minutes ago Description :websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0...",
-      "source": "CVE Feed",
-      "published": "2026-11-30T22:17:29+00:00"
-    },
-    {
       "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
       "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
       "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
@@ -254,25 +534,11 @@
       "published": "2026-11-30T22:09:52+00:00"
     },
     {
-      "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-      "link": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
-      "summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
-      "source": "The Record",
-      "published": "2026-11-30T21:30:00+00:00"
-    },
-    {
       "title": "Turnitin confirms student data exposed in education platform breach",
       "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
       "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23...",
       "source": "BleepingComputer",
       "published": "2026-11-30T21:26:26+00:00"
-    },
-    {
-      "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
-      "link": "https://therecord.media/ghana-cyberattack-financial-system",
-      "summary": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
-      "source": "The Record",
-      "published": "2026-11-30T21:15:00+00:00"
     },
     {
       "title": "The CISO's Evolving Role: From Risk to Resilience",
@@ -317,25 +583,11 @@
       "published": "2026-11-30T18:38:45+00:00"
     },
     {
-      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-      "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-      "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in...",
-      "source": "SecurityWeek",
-      "published": "2026-11-30T18:27:07+00:00"
-    },
-    {
       "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
       "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
       "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to...",
       "source": "The Hacker News",
       "published": "2026-11-30T17:53:41+00:00"
-    },
-    {
-      "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
-      "link": "https://therecord.media/cyberattack-college-board-ai",
-      "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
-      "source": "The Record",
-      "published": "2026-11-30T16:45:00+00:00"
     },
     {
       "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
@@ -345,25 +597,11 @@
       "published": "2026-11-30T16:38:52+00:00"
     },
     {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-30T16:20:14+00:00"
-    },
-    {
       "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
       "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
       "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The...",
       "source": "The Hacker News",
       "published": "2026-11-30T16:02:56+00:00"
-    },
-    {
-      "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-      "link": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-      "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
-      "source": "The Record",
-      "published": "2026-11-30T15:55:00+00:00"
     },
     {
       "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
@@ -378,34 +616,6 @@
       "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted...",
       "source": "The Hacker News",
       "published": "2026-11-30T15:16:38+00:00"
-    },
-    {
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains...",
-      "source": "BleepingComputer",
-      "published": "2026-11-30T15:01:11+00:00"
-    },
-    {
-      "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-      "link": "https://therecord.media/russia-post-cyberattack-sentencing",
-      "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
-      "source": "The Record",
-      "published": "2026-11-30T15:00:00+00:00"
-    },
-    {
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-30T13:08:08+00:00"
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-30T12:39:54+00:00"
     },
     {
       "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
@@ -436,20 +646,6 @@
       "published": "2026-11-30T12:00:00+00:00"
     },
     {
-      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-      "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know...",
-      "source": "SecurityWeek",
-      "published": "2026-11-30T12:00:00+00:00"
-    },
-    {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of...",
-      "source": "BleepingComputer",
-      "published": "2026-11-30T11:24:10+00:00"
-    },
-    {
       "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
       "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
       "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the...",
@@ -457,39 +653,11 @@
       "published": "2026-11-30T10:43:14+00:00"
     },
     {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-30T10:10:14+00:00"
-    },
-    {
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "published": "2026-11-30T10:02:45+00:00"
-    },
-    {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-30T08:53:56+00:00"
-    },
-    {
       "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
       "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
       "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and...",
       "source": "The Hacker News",
       "published": "2026-11-30T08:51:11+00:00"
-    },
-    {
-      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a...",
-      "source": "SecurityWeek",
-      "published": "2026-11-30T08:22:53+00:00"
     },
     {
       "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
@@ -504,41 +672,6 @@
       "summary": "NFS2ROOT: A Decade Old Linux Vulnerability CVE-2026-99362 A critical vulnerability in the Linux kernel’s Network File System (NFS) server has drawn attention because the flaw reportedly remained in...",
       "source": "CVE Newsroom",
       "published": "2026-11-29T16:14:48+00:00"
-    },
-    {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-29T15:16:42+00:00"
-    },
-    {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations...",
-      "source": "BleepingComputer",
-      "published": "2026-11-29T14:20:29+00:00"
-    },
-    {
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts...",
-      "source": "SecurityWeek",
-      "published": "2026-11-29T08:30:58+00:00"
-    },
-    {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account...",
-      "source": "BleepingComputer",
-      "published": "2026-11-28T17:45:59+00:00"
-    },
-    {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-11-28T15:32:49+00:00"
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -590,13 +723,6 @@
       "published": "2026-11-27T11:49:34+00:00"
     },
     {
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other...",
-      "source": "SecurityWeek",
-      "published": "2026-11-27T11:00:00+00:00"
-    },
-    {
       "title": "Vulnerability in SMSEagle RCDevs OpenOTP SMS integration connector software",
       "link": "https://cert.pl/en/posts/2026/11/CVE-2026-127118/",
       "summary": "Vulnerability in SMSEagle RCDevs OpenOTP SMS integration connector software Vulnerability in SMSEagle RCDevs OpenOTP SMS integration connector software CVE ID CVE-2026-127118 Publication date 27...",
@@ -609,13 +735,6 @@
       "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in...",
       "source": "The Hacker News",
       "published": "2026-11-27T10:32:18+00:00"
-    },
-    {
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-      "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first...",
-      "source": "SecurityWeek",
-      "published": "2026-11-27T09:30:54+00:00"
     },
     {
       "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
@@ -786,13 +905,6 @@
       "published": "2026-11-25T12:00:00+00:00"
     },
     {
-      "title": "Vulnerability in LiteSpeed Cache Plugin for Prestashop software",
-      "link": "https://cert.pl/en/posts/2026/11/CVE-2026-129968/",
-      "summary": "Vulnerability in LiteSpeed Cache Plugin for Prestashop software Vulnerability in LiteSpeed Cache Plugin for Prestashop software CVE ID CVE-2026-129968 Publication date 25 November 2026 Vendor...",
-      "source": "CVE Newsroom",
-      "published": "2026-11-25T11:55:00+00:00"
-    },
-    {
       "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
       "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
       "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what...",
@@ -805,13 +917,6 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to...",
       "source": "The Hacker News",
       "published": "2026-11-25T11:23:26+00:00"
-    },
-    {
-      "title": "Vulnerability in ASSA ABLOY Seawing SC-1000 WebConfig",
-      "link": "https://cert.pl/en/posts/2026/11/CVE-2026-97180/",
-      "summary": "Vulnerability in ASSA ABLOY Seawing SC-1000 WebConfig Vulnerability in ASSA ABLOY Seawing SC-1000 WebConfig CVE ID CVE-2026-97180 Publication date 25 November 2026 Vendor ASSA ABLOY Seawing Product...",
-      "source": "CVE Newsroom",
-      "published": "2026-11-25T10:55:00+00:00"
     },
     {
       "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
@@ -912,20 +1017,6 @@
       "published": "2026-11-24T12:42:09+00:00"
     },
     {
-      "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
-      "link": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-      "summary": "A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero researcher James Forshaw...",
-      "source": "The Hacker News",
-      "published": "2026-11-24T12:02:00+00:00"
-    },
-    {
-      "title": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-      "link": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-      "summary": "What if your biggest SOC budget problem isn't how much you spend, but how much analyst time you lose? According to ANY.RUN's estimates, SOC teams could recover 450 analyst hours per 1,000...",
-      "source": "The Hacker News",
-      "published": "2026-11-24T12:01:54+00:00"
-    },
-    {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted...",
@@ -952,34 +1043,6 @@
       "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line...",
       "source": "CISA Alerts",
       "published": "2026-11-24T12:00:00+00:00"
-    },
-    {
-      "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-      "link": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-      "summary": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the...",
-      "source": "The Hacker News",
-      "published": "2026-11-24T10:44:49+00:00"
-    },
-    {
-      "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-      "link": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-      "summary": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and...",
-      "source": "The Hacker News",
-      "published": "2026-11-24T08:34:20+00:00"
-    },
-    {
-      "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-      "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-      "summary": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It...",
-      "source": "The Hacker News",
-      "published": "2026-11-24T06:02:57+00:00"
-    },
-    {
-      "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-      "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing...",
-      "source": "The Hacker News",
-      "published": "2026-11-24T06:02:45+00:00"
     },
     {
       "title": "Industrial Serial Gateways Broadcast That They're Insecure",
@@ -1010,25 +1073,11 @@
       "published": "2026-11-23T17:45:52+00:00"
     },
     {
-      "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-      "link": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-      "summary": "The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints...",
-      "source": "The Hacker News",
-      "published": "2026-11-23T17:45:15+00:00"
-    },
-    {
       "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
       "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
       "source": "Dark Reading",
       "published": "2026-11-23T16:17:21+00:00"
-    },
-    {
-      "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-      "summary": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door...",
-      "source": "The Hacker News",
-      "published": "2026-11-23T15:10:48+00:00"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -1234,41 +1283,6 @@
       "published": "2026-11-17T13:12:56+00:00"
     },
     {
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938. This critical memory-corruption vulnerability, known as “Java4Shell,”...",
-      "source": "CISA Alerts",
-      "published": "2026-11-17T12:00:00+00:00"
-    },
-    {
-      "title": "Dorsett Controls InfoScan",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored...",
-      "source": "CISA Alerts",
-      "published": "2026-11-17T12:00:00+00:00"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of...",
-      "source": "CISA Alerts",
-      "published": "2026-11-17T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens Mendix Studio Pro",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's...",
-      "source": "CISA Alerts",
-      "published": "2026-11-17T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-      "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the...",
-      "source": "CISA Alerts",
-      "published": "2026-11-17T12:00:00+00:00"
-    },
-    {
       "title": "Siemens RUGGEDCOM APE1808",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
       "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate...",
@@ -1283,9 +1297,23 @@
       "published": "2026-11-17T12:00:00+00:00"
     },
     {
-      "title": "Siemens meta-iot2050",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-      "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is...",
+      "title": "Siemens Industrial Automation Software Products",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as...",
+      "source": "CISA Alerts",
+      "published": "2026-11-17T12:00:00+00:00"
+    },
+    {
+      "title": "Critical Java Vulnerability Requires Immediate Patching",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938. This critical memory-corruption vulnerability, known as “Java4Shell,”...",
+      "source": "CISA Alerts",
+      "published": "2026-11-17T12:00:00+00:00"
+    },
+    {
+      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
+      "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the...",
       "source": "CISA Alerts",
       "published": "2026-11-17T12:00:00+00:00"
     },
@@ -1297,9 +1325,37 @@
       "published": "2026-11-17T12:00:00+00:00"
     },
     {
+      "title": "Siemens Mendix Studio Pro",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+      "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's...",
+      "source": "CISA Alerts",
+      "published": "2026-11-17T12:00:00+00:00"
+    },
+    {
+      "title": "Siemens meta-iot2050",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+      "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is...",
+      "source": "CISA Alerts",
+      "published": "2026-11-17T12:00:00+00:00"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of...",
+      "source": "CISA Alerts",
+      "published": "2026-11-17T12:00:00+00:00"
+    },
+    {
       "title": "Siemens Simcenter Femap",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
       "summary": "View CSAF Summary Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the...",
+      "source": "CISA Alerts",
+      "published": "2026-11-17T12:00:00+00:00"
+    },
+    {
+      "title": "Dorsett Controls InfoScan",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored...",
       "source": "CISA Alerts",
       "published": "2026-11-17T12:00:00+00:00"
     },
@@ -1318,13 +1374,6 @@
       "published": "2026-11-17T12:00:00+00:00"
     },
     {
-      "title": "Siemens Industrial Automation Software Products",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as...",
-      "source": "CISA Alerts",
-      "published": "2026-11-17T12:00:00+00:00"
-    },
-    {
       "title": "Google Project Zero Slashes Bug Disclosure Deadlines, Splitting Experts",
       "link": "https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines",
       "summary": "One of the oldest running bug disclosure programs announced it would shorten public disclosure timelines to vendors from 120 days to 30 over the next 14 months.",
@@ -1337,55 +1386,6 @@
       "summary": "Large language models and other AI systems allow a growing number of ransomware groups to create convincing phishing emails and identify sensitive data quickly.",
       "source": "Dark Reading",
       "published": "2026-11-16T19:56:05+00:00"
-    },
-    {
-      "title": "'Sleeper Agent' Tactic Hides Payloads in Open-Weight AI Models",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models",
-      "summary": "Malware can lurk inside just 0.00001% of a neural network. How, then, can any user tell it's there?",
-      "source": "Dark Reading",
-      "published": "2026-11-16T19:10:03+00:00"
-    },
-    {
-      "title": "China-Nexus Actors Breach 10 Organizations in AI-Driven Attacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks",
-      "summary": "Attackers used Cairn once again in autonomous attacks that targeted advanced manufacturing and defense sectors, as well as civil and human rights organizations.",
-      "source": "Dark Reading",
-      "published": "2026-11-16T16:36:55+00:00"
-    },
-    {
-      "title": "NIST Finalizes Post-Quantum Cryptography Guidance, GAO Offers a Reality Check",
-      "link": "https://www.darkreading.com/cyber-risk/nist-finalizes-post-quantum-cryptography-guidance-gao-offers-a-reality-check",
-      "summary": "The emerging technology will soon break the \"lock and key\" encryption currently protecting sensitive data. A new GAO report shows agencies are behind on building their defenses.",
-      "source": "Dark Reading",
-      "published": "2026-11-16T14:22:15+00:00"
-    },
-    {
-      "title": "As Test Takers Turn to AI, Exam Security Plays Catch-Up",
-      "link": "https://www.darkreading.com/cybersecurity-operations/test-takers-ai-exam-security-catch-up",
-      "summary": "It's hard to detect whether someone is using artificial intelligence to cheat on IT certification exams, but new tools and processes are emerging to boost trust.",
-      "source": "Dark Reading",
-      "published": "2026-11-13T22:27:00+00:00"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-114713 UnrealIRCd Improper Neutralization of Delimiters...",
-      "source": "CISA Alerts",
-      "published": "2026-11-13T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens RUGGEDCOM APE1808",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
-      "summary": "View CSAF Summary Palo Alto Networks has published information on a vulnerability in PAN-OS related to the Node2Shell vulnerability. This advisory lists the related Siemens Industrial products...",
-      "source": "CISA Alerts",
-      "published": "2026-11-12T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens Desigo, Gridscale",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as...",
-      "source": "CISA Alerts",
-      "published": "2026-11-12T12:00:00+00:00"
     },
     {
       "title": "Who Runs the Ransomware Group Qilin?",
