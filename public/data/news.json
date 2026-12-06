@@ -1,180 +1,194 @@
 {
-  "last_updated": "2026-12-06T09:40:37.347680+00:00",
+  "last_updated": "2026-12-06T18:23:35.810528+00:00",
   "articles": [
+    {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate...",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T17:23:14+00:00"
+    },
+    {
+      "title": "CVE-2026-145801 - gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 Heap Memory Disclosure via mux",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145801",
+      "summary": "CVE ID :CVE-2026-145801 Published : Dec. 6, 2026, 3:16 p.m. | 2 hours, 53 minutes ago Description :gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contains an integer underflow vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T15:16:45+00:00"
+    },
+    {
+      "title": "CVE-2026-145800 - gensio 2.8.15 and 3.0.0 through 3.0.4 Heap Buffer Overflow via msgdelim Filter",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145800",
+      "summary": "CVE ID :CVE-2026-145800 Published : Dec. 6, 2026, 3:16 p.m. | 2 hours, 53 minutes ago Description :gensio 2.8.15 and 3.0.0 through 3.0.4 contain a heap buffer overflow vulnerability in the msgdelim...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T15:16:45+00:00"
+    },
+    {
+      "title": "CVE-2026-145797 - Pi-hole FTL 6.8 with Pi-hole Core before 6.6 OS Command Execution via SQL Injection in files.gravity",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145797",
+      "summary": "CVE ID :CVE-2026-145797 Published : Dec. 6, 2026, 3:16 p.m. | 2 hours, 53 minutes ago Description :Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T15:16:44+00:00"
+    },
+    {
+      "title": "CVE-2026-145796 - Lcapy through 1.26 Code Injection via Netlist Component Values",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145796",
+      "summary": "CVE ID :CVE-2026-145796 Published : Dec. 6, 2026, 3:16 p.m. | 2 hours, 53 minutes ago Description :Lcapy through 1.26 contains a code injection vulnerability that allows attackers to execute Python...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T15:16:44+00:00"
+    },
+    {
+      "title": "CVE-2026-145669 - JeecgBoot before 3.9.6 Missing Authorization via Online Form /online/api Endpoints",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145669",
+      "summary": "CVE ID :CVE-2026-145669 Published : Dec. 6, 2026, 3:16 p.m. | 2 hours, 53 minutes ago Description :JeecgBoot before 3.9.6 contains a missing authorization vulnerability in OnlineBaseExtAPIController...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T15:16:43+00:00"
+    },
+    {
+      "title": "CVE-2026-145649 - JeecgBoot before 3.9.6 Password Reset SMS Code Brute Force via passwordChange",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145649",
+      "summary": "CVE ID :CVE-2026-145649 Published : Dec. 6, 2026, 3:16 p.m. | 2 hours, 53 minutes ago Description :JeecgBoot before 3.9.6 fails to limit verification attempts for the 6-digit SMS code in the...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T15:16:42+00:00"
+    },
+    {
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T15:13:25+00:00"
+    },
+    {
+      "title": "CVE-2026-144026 - WordPress WP Travel Engine plugin < 6.9.2 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144026",
+      "summary": "CVE ID :CVE-2026-144026 Published : Dec. 6, 2026, 1:17 p.m. | 4 hours, 52 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in WP Travel Engine WP Travel Engine...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T13:17:17+00:00"
+    },
+    {
+      "title": "CVE-2026-144009 - WordPress Chat Help plugin < 3.8.4 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144009",
+      "summary": "CVE ID :CVE-2026-144009 Published : Dec. 6, 2026, 1:17 p.m. | 4 hours, 52 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in ThemeAtelier Chat Help chat-help allows Cross...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T13:17:16+00:00"
+    },
+    {
+      "title": "CVE-2026-144008 - WordPress WPCafe plugin < 3.1.1 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144008",
+      "summary": "CVE ID :CVE-2026-144008 Published : Dec. 6, 2026, 1:17 p.m. | 4 hours, 52 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Arraytics WPCafe wp-cafe allows Cross Site...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T13:17:16+00:00"
+    },
+    {
+      "title": "CVE-2026-144007 - WordPress EventPrime plugin < 4.4.1.0 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144007",
+      "summary": "CVE ID :CVE-2026-144007 Published : Dec. 6, 2026, 1:17 p.m. | 4 hours, 52 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in EventPrime EventPrime...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T13:17:16+00:00"
+    },
+    {
+      "title": "CVE-2026-145755 - OpenSAML C++ SAML Assertion Authentication Bypass",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145755",
+      "summary": "CVE ID :CVE-2026-145755 Published : Dec. 6, 2026, 9:18 a.m. | 8 hours, 51 minutes ago Description :The OpenSAML C++ library before 3.3.2, as used by the Shibboleth Service Provider (e.g., before...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T09:18:37+00:00"
+    },
+    {
+      "title": "CVE-2026-136104 - WordPress All-in-One WP Migration plugin < 7.114 - PHP Object Injection vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136104",
+      "summary": "CVE ID :CVE-2026-136104 Published : Dec. 6, 2026, 9:18 a.m. | 8 hours, 51 minutes ago Description :Deserialization of Untrusted Data vulnerability in ServMask, Inc All-in-One WP Migration...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T09:18:36+00:00"
+    },
     {
       "title": "CVE-2026-145676 - LiteLLM before 1.83.0 Authentication Bypass via Password Hash Exposure and Pass-the-Hash",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145676",
-      "summary": "CVE ID :CVE-2026-145676 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated...",
+      "summary": "CVE ID :CVE-2026-145676 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:31+00:00"
     },
     {
       "title": "CVE-2026-145673 - BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145673",
-      "summary": "CVE ID :CVE-2026-145673 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5...",
+      "summary": "CVE ID :CVE-2026-145673 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:31+00:00"
     },
     {
       "title": "CVE-2026-145672 - BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145672",
-      "summary": "CVE ID :CVE-2026-145672 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before...",
+      "summary": "CVE ID :CVE-2026-145672 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:30+00:00"
     },
     {
       "title": "CVE-2026-145671 - LiteLLM before 1.106.9 Secret Exfiltration via Azure Entra Credential Parameters",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145671",
-      "summary": "CVE ID :CVE-2026-145671 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an...",
+      "summary": "CVE ID :CVE-2026-145671 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:30+00:00"
     },
     {
       "title": "CVE-2026-145668 - pyLoad 0.5.0b3.dev1 before 0.5.0b3.dev102 Admin Password Brute-Force via getUserData",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145668",
-      "summary": "CVE ID :CVE-2026-145668 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :pyLoad from 0.5.0b3.dev1 before 0.5.0b3.dev102 contains an improper authorization vulnerability that...",
+      "summary": "CVE ID :CVE-2026-145668 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :pyLoad from 0.5.0b3.dev1 before 0.5.0b3.dev102 contains an improper authorization vulnerability...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:30+00:00"
     },
     {
       "title": "CVE-2026-145661 - ARTEX before 0.7.0 MITM CA Private Key Exposure via Workspace File API",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145661",
-      "summary": "CVE ID :CVE-2026-145661 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :ARTEX before 0.7.0 exposes the capture-proxy MITM CA private key because the workspace file API...",
+      "summary": "CVE ID :CVE-2026-145661 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :ARTEX before 0.7.0 exposes the capture-proxy MITM CA private key because the workspace file API...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:29+00:00"
     },
     {
       "title": "CVE-2026-145659 - ARTEX from 0.6.0 before 0.7.0 Target-Gate IP Pinning Bypass via Proxies",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145659",
-      "summary": "CVE ID :CVE-2026-145659 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed...",
+      "summary": "CVE ID :CVE-2026-145659 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:28+00:00"
     },
     {
       "title": "CVE-2026-145654 - Obot 0.21.1 before 0.28.2 Authorization Bypass via Anonymous Username Rename",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145654",
-      "summary": "CVE ID :CVE-2026-145654 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-145654 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:27+00:00"
     },
     {
       "title": "CVE-2026-145653 - Obot 0.8.0 before 0.28.2 OAuth Account Linking via MCP Server Sign-in Callback",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145653",
-      "summary": "CVE ID :CVE-2026-145653 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP...",
+      "summary": "CVE ID :CVE-2026-145653 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:27+00:00"
     },
     {
       "title": "CVE-2026-145650 - pnpm from 12.0.0 before 12.10.0 Path Traversal via Global Virtual Store Version",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145650",
-      "summary": "CVE ID :CVE-2026-145650 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious...",
+      "summary": "CVE ID :CVE-2026-145650 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:27+00:00"
     },
     {
       "title": "CVE-2026-145637 - Snipe-IT before 8.8.0 Cross-Tenant Company Re-Parenting via parent_id",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145637",
-      "summary": "CVE ID :CVE-2026-145637 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT before 8.8.0 contains an authorization bypass vulnerability that allows non-superusers with...",
+      "summary": "CVE ID :CVE-2026-145637 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :Snipe-IT before 8.8.0 contains an authorization bypass vulnerability that allows non-superusers...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:24+00:00"
     },
     {
       "title": "CVE-2026-145635 - Snipe-IT before 8.8.0 Authorization Bypass via Maintenance API item_id",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145635",
-      "summary": "CVE ID :CVE-2026-145635 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT before 8.8.0 contains an authorization bypass vulnerability that allows authenticated users...",
+      "summary": "CVE ID :CVE-2026-145635 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :Snipe-IT before 8.8.0 contains an authorization bypass vulnerability that allows authenticated...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:23+00:00"
     },
     {
       "title": "CVE-2026-145630 - Snipe-IT 8.7.0 before 8.8.0 Custom CSS Sanitizer Bypass via Hex Escapes",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145630",
-      "summary": "CVE ID :CVE-2026-145630 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT from 8.7.0 before 8.8.0 contains a custom CSS sanitizer bypass vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-145630 Published : Dec. 6, 2026, 1:18 a.m. | 16 hours, 51 minutes ago Description :Snipe-IT from 8.7.0 before 8.8.0 contains a custom CSS sanitizer bypass vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2026-12-06T01:18:19+00:00"
-    },
-    {
-      "title": "CVE-2026-145627 - Snipe-IT 8.7.0 before 8.8.0 Custom CSS Sanitizer Bypass via Escaped @import",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145627",
-      "summary": "CVE ID :CVE-2026-145627 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:19+00:00"
-    },
-    {
-      "title": "CVE-2026-145620 - Snipe-IT before 8.8.0 Stored XSS via Uploaded File Note in Gallery Lightbox",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145620",
-      "summary": "CVE ID :CVE-2026-145620 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT before 8.8.0 contains a stored cross-site scripting vulnerability because uploaded-file...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:17+00:00"
-    },
-    {
-      "title": "CVE-2026-145617 - Snipe-IT before 8.8.0 Cross-Tenant Unauthorized Delete via Bulk User Checkin",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145617",
-      "summary": "CVE ID :CVE-2026-145617 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT before 8.8.0 contains an incorrect authorization vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:17+00:00"
-    },
-    {
-      "title": "CVE-2026-145614 - MONAI before 1.6.2 Code Execution via load_from_mmar Checkpoint Config",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145614",
-      "summary": "CVE ID :CVE-2026-145614 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains an arbitrary code execution vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:16+00:00"
-    },
-    {
-      "title": "CVE-2026-145611 - MONAI before 1.6.2 Path Traversal via BundleAlgo.export_to_disk() algo_name",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145611",
-      "summary": "CVE ID :CVE-2026-145611 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains a path traversal vulnerability in BundleAlgo.export_to_disk() that fails...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:16+00:00"
-    },
-    {
-      "title": "CVE-2026-145610 - MONAI before 1.6.2 Code Execution via algo_from_json State Expressions",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145610",
-      "summary": "CVE ID :CVE-2026-145610 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains a code injection vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:15+00:00"
-    },
-    {
-      "title": "CVE-2026-145609 - MONAI before 1.6.2 Code Execution via Untrusted nnUNet Bundle plans.json",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145609",
-      "summary": "CVE ID :CVE-2026-145609 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains an unsafe class loading vulnerability in nnunet_bundle.py that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:15+00:00"
-    },
-    {
-      "title": "CVE-2026-145608 - MONAI 1.0.0 before 1.6.2 Code Injection via Auto3DSeg BundleGen algos",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145608",
-      "summary": "CVE ID :CVE-2026-145608 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI from 1.0.0 before 1.6.2 contains a code injection vulnerability in Auto3DSeg BundleGen that...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:15+00:00"
-    },
-    {
-      "title": "CVE-2026-145607 - MONAI before 1.6.2 Code Execution via Auto3DSeg ckpt_path Evaluation",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145607",
-      "summary": "CVE ID :CVE-2026-145607 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains a code injection vulnerability in Auto3DSeg BundleAlgo.get_score() that...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:15+00:00"
-    },
-    {
-      "title": "CVE-2026-145606 - Contrast before 1.26.2 Guest Memory Disclosure via systemd-gpt-auto-generator",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145606",
-      "summary": "CVE ID :CVE-2026-145606 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Contrast before 1.26.2 ships guest images with systemd-gpt-auto-generator enabled, which at boot...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:15+00:00"
-    },
-    {
-      "title": "CVE-2026-145603 - Guzzle before 7.16.5 and 8.5.4 Proxy Bypass via Malformed Proxy URL",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145603",
-      "summary": "CVE ID :CVE-2026-145603 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Guzzle before 7.16.5 and 8.5.4 contains a proxy bypass vulnerability in its built-in cURL handlers...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:14+00:00"
-    },
-    {
-      "title": "CVE-2026-145600 - SiYuan before 3.8.12 MCP OAuth Mix-Up via Issuer-less Authorization Responses",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145600",
-      "summary": "CVE ID :CVE-2026-145600 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :SiYuan before 3.8.12 contains an OAuth mix-up vulnerability in the MCP OAuth callback route that...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T01:18:14+00:00"
     },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
@@ -249,8 +263,8 @@
     {
       "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "summary": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider...",
-      "source": "CVE Newsroom",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities...",
+      "source": "The Hacker News",
       "published": "2026-12-05T11:04:59+00:00"
     },
     {
@@ -263,8 +277,8 @@
     {
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping...",
-      "source": "CVE Newsroom",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API...",
+      "source": "The Hacker News",
       "published": "2026-12-05T05:51:09+00:00"
     },
     {
@@ -340,8 +354,8 @@
     {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "summary": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called...",
-      "source": "CVE Newsroom",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities...",
+      "source": "The Hacker News",
       "published": "2026-12-04T16:16:11+00:00"
     },
     {
@@ -410,8 +424,8 @@
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
       "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "summary": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a...",
-      "source": "CVE Newsroom",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an...",
+      "source": "The Hacker News",
       "published": "2026-12-04T12:02:04+00:00"
     },
     {
@@ -506,17 +520,10 @@
       "published": "2026-12-04T08:02:45+00:00"
     },
     {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T07:37:14+00:00"
-    },
-    {
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
       "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "summary": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform...",
-      "source": "CVE Newsroom",
+      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company...",
+      "source": "The Hacker News",
       "published": "2026-12-04T07:26:58+00:00"
     },
     {
@@ -529,8 +536,8 @@
     {
       "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
       "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "summary": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security...",
-      "source": "CVE Newsroom",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the...",
+      "source": "The Hacker News",
       "published": "2026-12-04T04:19:14+00:00"
     },
     {
@@ -539,13 +546,6 @@
       "summary": "CVE-2026-139281: A 21-Year-Old Linux Kernel Flaw A vulnerability that remained hidden in the Linux kernel for nearly two decades has come to light, raising concerns for organizations relying on...",
       "source": "CVE Newsroom",
       "published": "2026-12-04T02:12:06+00:00"
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T01:08:48+00:00"
     },
     {
       "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -585,22 +585,22 @@
     {
       "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
       "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "summary": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send...",
-      "source": "CVE Newsroom",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The...",
+      "source": "The Hacker News",
       "published": "2026-12-03T18:23:43+00:00"
     },
     {
       "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
       "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "summary": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable...",
-      "source": "CVE Newsroom",
+      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how...",
+      "source": "The Hacker News",
       "published": "2026-12-03T17:45:35+00:00"
     },
     {
       "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
       "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "summary": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many...",
-      "source": "CVE Newsroom",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and...",
+      "source": "The Hacker News",
       "published": "2026-12-03T17:43:10+00:00"
     },
     {
@@ -655,8 +655,8 @@
     {
       "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
       "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "summary": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account...",
-      "source": "CVE Newsroom",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as...",
+      "source": "The Hacker News",
       "published": "2026-12-03T09:33:45+00:00"
     },
     {
@@ -683,8 +683,8 @@
     {
       "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
       "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "summary": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that...",
-      "source": "CVE Newsroom",
+      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The...",
+      "source": "The Hacker News",
       "published": "2026-12-03T06:44:42+00:00"
     },
     {
@@ -718,8 +718,8 @@
     {
       "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
       "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "summary": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any...",
-      "source": "CVE Newsroom",
+      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
+      "source": "The Hacker News",
       "published": "2026-12-02T15:30:43+00:00"
     },
     {
@@ -732,8 +732,8 @@
     {
       "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
       "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "summary": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in...",
-      "source": "CVE Newsroom",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker...",
+      "source": "The Hacker News",
       "published": "2026-12-02T14:57:04+00:00"
     },
     {
@@ -746,8 +746,8 @@
     {
       "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
       "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "summary": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities...",
-      "source": "CVE Newsroom",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code...",
+      "source": "The Hacker News",
       "published": "2026-12-02T13:30:23+00:00"
     },
     {
@@ -802,15 +802,15 @@
     {
       "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
       "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "summary": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the...",
-      "source": "CVE Newsroom",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of...",
+      "source": "The Hacker News",
       "published": "2026-12-01T16:50:26+00:00"
     },
     {
       "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
       "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "summary": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before...",
-      "source": "CVE Newsroom",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on...",
+      "source": "The Hacker News",
       "published": "2026-12-01T16:31:45+00:00"
     },
     {
@@ -830,8 +830,8 @@
     {
       "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
       "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "summary": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party...",
-      "source": "CVE Newsroom",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's...",
+      "source": "The Hacker News",
       "published": "2026-12-01T15:40:23+00:00"
     },
     {
@@ -893,8 +893,8 @@
     {
       "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
       "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "summary": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone...",
-      "source": "CVE Newsroom",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed...",
+      "source": "The Hacker News",
       "published": "2026-12-01T07:38:25+00:00"
     },
     {
