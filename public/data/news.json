@@ -1,6 +1,181 @@
 {
-  "last_updated": "2026-12-06T01:21:16.338086+00:00",
+  "last_updated": "2026-12-06T09:40:37.347680+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-145676 - LiteLLM before 1.83.0 Authentication Bypass via Password Hash Exposure and Pass-the-Hash",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145676",
+      "summary": "CVE ID :CVE-2026-145676 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:31+00:00"
+    },
+    {
+      "title": "CVE-2026-145673 - BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145673",
+      "summary": "CVE ID :CVE-2026-145673 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:31+00:00"
+    },
+    {
+      "title": "CVE-2026-145672 - BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145672",
+      "summary": "CVE ID :CVE-2026-145672 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:30+00:00"
+    },
+    {
+      "title": "CVE-2026-145671 - LiteLLM before 1.106.9 Secret Exfiltration via Azure Entra Credential Parameters",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145671",
+      "summary": "CVE ID :CVE-2026-145671 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:30+00:00"
+    },
+    {
+      "title": "CVE-2026-145668 - pyLoad 0.5.0b3.dev1 before 0.5.0b3.dev102 Admin Password Brute-Force via getUserData",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145668",
+      "summary": "CVE ID :CVE-2026-145668 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :pyLoad from 0.5.0b3.dev1 before 0.5.0b3.dev102 contains an improper authorization vulnerability that...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:30+00:00"
+    },
+    {
+      "title": "CVE-2026-145661 - ARTEX before 0.7.0 MITM CA Private Key Exposure via Workspace File API",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145661",
+      "summary": "CVE ID :CVE-2026-145661 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :ARTEX before 0.7.0 exposes the capture-proxy MITM CA private key because the workspace file API...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:29+00:00"
+    },
+    {
+      "title": "CVE-2026-145659 - ARTEX from 0.6.0 before 0.7.0 Target-Gate IP Pinning Bypass via Proxies",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145659",
+      "summary": "CVE ID :CVE-2026-145659 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:28+00:00"
+    },
+    {
+      "title": "CVE-2026-145654 - Obot 0.21.1 before 0.28.2 Authorization Bypass via Anonymous Username Rename",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145654",
+      "summary": "CVE ID :CVE-2026-145654 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:27+00:00"
+    },
+    {
+      "title": "CVE-2026-145653 - Obot 0.8.0 before 0.28.2 OAuth Account Linking via MCP Server Sign-in Callback",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145653",
+      "summary": "CVE ID :CVE-2026-145653 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:27+00:00"
+    },
+    {
+      "title": "CVE-2026-145650 - pnpm from 12.0.0 before 12.10.0 Path Traversal via Global Virtual Store Version",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145650",
+      "summary": "CVE ID :CVE-2026-145650 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:27+00:00"
+    },
+    {
+      "title": "CVE-2026-145637 - Snipe-IT before 8.8.0 Cross-Tenant Company Re-Parenting via parent_id",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145637",
+      "summary": "CVE ID :CVE-2026-145637 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT before 8.8.0 contains an authorization bypass vulnerability that allows non-superusers with...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:24+00:00"
+    },
+    {
+      "title": "CVE-2026-145635 - Snipe-IT before 8.8.0 Authorization Bypass via Maintenance API item_id",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145635",
+      "summary": "CVE ID :CVE-2026-145635 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT before 8.8.0 contains an authorization bypass vulnerability that allows authenticated users...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:23+00:00"
+    },
+    {
+      "title": "CVE-2026-145630 - Snipe-IT 8.7.0 before 8.8.0 Custom CSS Sanitizer Bypass via Hex Escapes",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145630",
+      "summary": "CVE ID :CVE-2026-145630 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT from 8.7.0 before 8.8.0 contains a custom CSS sanitizer bypass vulnerability that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:19+00:00"
+    },
+    {
+      "title": "CVE-2026-145627 - Snipe-IT 8.7.0 before 8.8.0 Custom CSS Sanitizer Bypass via Escaped @import",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145627",
+      "summary": "CVE ID :CVE-2026-145627 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:19+00:00"
+    },
+    {
+      "title": "CVE-2026-145620 - Snipe-IT before 8.8.0 Stored XSS via Uploaded File Note in Gallery Lightbox",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145620",
+      "summary": "CVE ID :CVE-2026-145620 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT before 8.8.0 contains a stored cross-site scripting vulnerability because uploaded-file...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:17+00:00"
+    },
+    {
+      "title": "CVE-2026-145617 - Snipe-IT before 8.8.0 Cross-Tenant Unauthorized Delete via Bulk User Checkin",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145617",
+      "summary": "CVE ID :CVE-2026-145617 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Snipe-IT before 8.8.0 contains an incorrect authorization vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:17+00:00"
+    },
+    {
+      "title": "CVE-2026-145614 - MONAI before 1.6.2 Code Execution via load_from_mmar Checkpoint Config",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145614",
+      "summary": "CVE ID :CVE-2026-145614 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains an arbitrary code execution vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:16+00:00"
+    },
+    {
+      "title": "CVE-2026-145611 - MONAI before 1.6.2 Path Traversal via BundleAlgo.export_to_disk() algo_name",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145611",
+      "summary": "CVE ID :CVE-2026-145611 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains a path traversal vulnerability in BundleAlgo.export_to_disk() that fails...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:16+00:00"
+    },
+    {
+      "title": "CVE-2026-145610 - MONAI before 1.6.2 Code Execution via algo_from_json State Expressions",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145610",
+      "summary": "CVE ID :CVE-2026-145610 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains a code injection vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:15+00:00"
+    },
+    {
+      "title": "CVE-2026-145609 - MONAI before 1.6.2 Code Execution via Untrusted nnUNet Bundle plans.json",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145609",
+      "summary": "CVE ID :CVE-2026-145609 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains an unsafe class loading vulnerability in nnunet_bundle.py that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:15+00:00"
+    },
+    {
+      "title": "CVE-2026-145608 - MONAI 1.0.0 before 1.6.2 Code Injection via Auto3DSeg BundleGen algos",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145608",
+      "summary": "CVE ID :CVE-2026-145608 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI from 1.0.0 before 1.6.2 contains a code injection vulnerability in Auto3DSeg BundleGen that...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:15+00:00"
+    },
+    {
+      "title": "CVE-2026-145607 - MONAI before 1.6.2 Code Execution via Auto3DSeg ckpt_path Evaluation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145607",
+      "summary": "CVE ID :CVE-2026-145607 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :MONAI before 1.6.2 contains a code injection vulnerability in Auto3DSeg BundleAlgo.get_score() that...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:15+00:00"
+    },
+    {
+      "title": "CVE-2026-145606 - Contrast before 1.26.2 Guest Memory Disclosure via systemd-gpt-auto-generator",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145606",
+      "summary": "CVE ID :CVE-2026-145606 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Contrast before 1.26.2 ships guest images with systemd-gpt-auto-generator enabled, which at boot...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:15+00:00"
+    },
+    {
+      "title": "CVE-2026-145603 - Guzzle before 7.16.5 and 8.5.4 Proxy Bypass via Malformed Proxy URL",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145603",
+      "summary": "CVE ID :CVE-2026-145603 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :Guzzle before 7.16.5 and 8.5.4 contains a proxy bypass vulnerability in its built-in cURL handlers...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:14+00:00"
+    },
+    {
+      "title": "CVE-2026-145600 - SiYuan before 3.8.12 MCP OAuth Mix-Up via Issuer-less Authorization Responses",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145600",
+      "summary": "CVE ID :CVE-2026-145600 Published : Dec. 6, 2026, 1:18 a.m. | 6 hours, 50 minutes ago Description :SiYuan before 3.8.12 contains an OAuth mix-up vulnerability in the MCP OAuth callback route that...",
+      "source": "CVE Feed",
+      "published": "2026-12-06T01:18:14+00:00"
+    },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
       "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -23,13 +198,6 @@
       "published": "2026-12-05T18:48:22+00:00"
     },
     {
-      "title": "CVE-2026-144994 - TOTOLINK CA1200-PoE downloadFlile.cgi os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144994",
-      "summary": "CVE ID :CVE-2026-144994 Published : Dec. 5, 2026, 6:17 p.m. | 5 hours, 38 minutes ago Description :A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T18:17:13+00:00"
-    },
-    {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
       "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
       "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during...",
@@ -44,179 +212,11 @@
       "published": "2026-12-05T17:28:53+00:00"
     },
     {
-      "title": "CVE-2026-144993 - TOTOLINK CA1200-PoE Web Management upgrade.so setUpgradeFW os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144993",
-      "summary": "CVE ID :CVE-2026-144993 Published : Dec. 5, 2026, 5:17 p.m. | 6 hours, 38 minutes ago Description :A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T17:17:25+00:00"
-    },
-    {
-      "title": "CVE-2026-144991 - TOTOLINK CA1200-PoE ap.so recvUpgradeNewFw os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144991",
-      "summary": "CVE ID :CVE-2026-144991 Published : Dec. 5, 2026, 5:17 p.m. | 6 hours, 38 minutes ago Description :A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T17:17:25+00:00"
-    },
-    {
-      "title": "CVE-2026-144990 - TOTOLINK CA1200-PoE system.so NTPSyncWithHost os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144990",
-      "summary": "CVE ID :CVE-2026-144990 Published : Dec. 5, 2026, 4:18 p.m. | 7 hours, 37 minutes ago Description :A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T16:18:28+00:00"
-    },
-    {
-      "title": "CVE-2026-144988 - TOTOLINK CA1200-PoE lighttpd Form_Login improper authentication",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144988",
-      "summary": "CVE ID :CVE-2026-144988 Published : Dec. 5, 2026, 4:18 p.m. | 7 hours, 37 minutes ago Description :A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T16:18:27+00:00"
-    },
-    {
-      "title": "CVE-2026-141087 - WordPress Mail Mint plugin < 1.32.2 - Cross Site Request Forgery (CSRF) vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141087",
-      "summary": "CVE ID :CVE-2026-141087 Published : Dec. 5, 2026, 4:18 p.m. | 7 hours, 37 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint mail-mint allows Cross...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T16:18:25+00:00"
-    },
-    {
-      "title": "CVE-2026-141056 - WordPress Quiz And Survey Master plugin < 11.3.3 - PHP Object Injection vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141056",
-      "summary": "CVE ID :CVE-2026-141056 Published : Dec. 5, 2026, 4:18 p.m. | 7 hours, 37 minutes ago Description :Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey Master...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T16:18:24+00:00"
-    },
-    {
-      "title": "CVE-2026-145572 - Formie 1.4.22 before 1.7.0, 2.2.34, and 3.1.37 SSTI via Redirect URL",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145572",
-      "summary": "CVE ID :CVE-2026-145572 Published : Dec. 5, 2026, 3:17 p.m. | 8 hours, 38 minutes ago Description :Verbb Formie for Craft CMS 1.4.22 before 1.7.0, 2.x before 2.2.34, and 3.x before 3.1.37 contains a...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T15:17:35+00:00"
-    },
-    {
-      "title": "CVE-2026-145571 - Mesop before 1.3.5 Class Attribute Pollution via UserEvent State Restore",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145571",
-      "summary": "CVE ID :CVE-2026-145571 Published : Dec. 5, 2026, 3:17 p.m. | 8 hours, 38 minutes ago Description :Mesop before 1.3.5 contains a class-level attribute pollution vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T15:17:35+00:00"
-    },
-    {
-      "title": "CVE-2026-145564 - ClassGraph before 4.8.201, 5.0.3, and 6.0.3 DoS via Resource.load() Decompression",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145564",
-      "summary": "CVE ID :CVE-2026-145564 Published : Dec. 5, 2026, 3:17 p.m. | 8 hours, 38 minutes ago Description :ClassGraph before 4.8.201, 5.x before 5.0.3, and 6.x before 6.0.3 contains a denial of service...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T15:17:33+00:00"
-    },
-    {
-      "title": "CVE-2026-145563 - JaVers javers-persistence-sql 5.13.0 before 7.13.1 SQL Injection via withChangedProperty()",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145563",
-      "summary": "CVE ID :CVE-2026-145563 Published : Dec. 5, 2026, 3:17 p.m. | 8 hours, 38 minutes ago Description :JaVers javers-persistence-sql 5.13.0 before 7.13.1 contains an sql injection vulnerability that...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T15:17:33+00:00"
-    },
-    {
-      "title": "CVE-2026-144939 - Tenda AC5 ucloud app_set_ucloud_info_clear_account stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144939",
-      "summary": "CVE ID :CVE-2026-144939 Published : Dec. 5, 2026, 3:17 p.m. | 8 hours, 38 minutes ago Description :A vulnerability was found in Tenda AC5 03.03.14.11. Affected by this vulnerability is the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T15:17:33+00:00"
-    },
-    {
-      "title": "CVE-2026-144937 - Tenda AC5 ucloud app_set_ucloud_info_manage_en stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144937",
-      "summary": "CVE ID :CVE-2026-144937 Published : Dec. 5, 2026, 3:17 p.m. | 8 hours, 38 minutes ago Description :A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T15:17:33+00:00"
-    },
-    {
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
       "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as...",
       "source": "BleepingComputer",
       "published": "2026-12-05T15:05:15+00:00"
-    },
-    {
-      "title": "CVE-2026-145558 - WuKongIM 2.0.8-20241129 through 2.2.5-20260422 Manager API Authentication Bypass via Default JWT Secret",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145558",
-      "summary": "CVE ID :CVE-2026-145558 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 38 minutes ago Description :WuKongIM 2.0.8-20241129 through 2.2.5-20260422 contains an authentication bypass vulnerability that...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:18+00:00"
-    },
-    {
-      "title": "CVE-2026-145556 - SiYuan before 3.9.0-alpha.14 Stored XSS via Web Clipper Metadata in Inbox",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145556",
-      "summary": "CVE ID :CVE-2026-145556 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 38 minutes ago Description :SiYuan before 3.9.0-alpha.14 contains a stored cross-site scripting vulnerability in the Inbox dock...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:18+00:00"
-    },
-    {
-      "title": "CVE-2026-144489 - Teleport 15.4.0 before 17.7.30 and 18.x before 18.11.3 Unauthenticated Proxy Crash via Oversized WebSocket Frame",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144489",
-      "summary": "CVE ID :CVE-2026-144489 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 38 minutes ago Description :Teleport 15.4.0 before 17.7.30 and 18.x before 18.11.3 contain an uncontrolled memory allocation...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:16+00:00"
-    },
-    {
-      "title": "CVE-2026-144181 - WordPress VibeBP plugin <= 1.9.9.7.8 - PHP Object Injection vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144181",
-      "summary": "CVE ID :CVE-2026-144181 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 38 minutes ago Description :Deserialization of Untrusted Data vulnerability in VibeThemes Inc. VibeBP vibebp allows Object...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:16+00:00"
-    },
-    {
-      "title": "CVE-2026-138459 - WordPress Everest Forms plugin < 3.6.6 - Arbitrary File Deletion vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138459",
-      "summary": "CVE ID :CVE-2026-138459 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 38 minutes ago Description :Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:14+00:00"
-    },
-    {
-      "title": "CVE-2026-136107 - WordPress Dokan plugin < 5.3.8 - Cross Site Request Forgery (CSRF) vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136107",
-      "summary": "CVE ID :CVE-2026-136107 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 38 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in weDevs Dokan dokan-lite allows Cross Site Request...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:13+00:00"
-    },
-    {
-      "title": "CVE-2026-136071 - WordPress Tim’s Nextcloud SSO OAuth2 plugin < 2.1.0 - Privilege Escalation vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136071",
-      "summary": "CVE ID :CVE-2026-136071 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 39 minutes ago Description :Incorrect Privilege Assignment vulnerability in Tim's Solutions Tim’s Nextcloud SSO OAuth2...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:13+00:00"
-    },
-    {
-      "title": "CVE-2026-136049 - WordPress Mobile App for WooCommerce plugin < 0.5.2 - Broken Authentication vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136049",
-      "summary": "CVE ID :CVE-2026-136049 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 39 minutes ago Description :Weak Authentication vulnerability in ShopApper Mobile App for WooCommerce mobile-app-for-woocommerce...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:12+00:00"
-    },
-    {
-      "title": "CVE-2026-136047 - WordPress Code Snippets plugin < 4.1.1 - Cross Site Request Forgery (CSRF) vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136047",
-      "summary": "CVE ID :CVE-2026-136047 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 39 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Code Snippets Pro Code Snippets code-snippets...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:12+00:00"
-    },
-    {
-      "title": "CVE-2026-136028 - WordPress GiveWP plugin < 4.20.0 - Privilege Escalation vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136028",
-      "summary": "CVE ID :CVE-2026-136028 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 39 minutes ago Description :Incorrect Privilege Assignment vulnerability in Liquid Web / StellarWP GiveWP give allows Privilege...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:12+00:00"
-    },
-    {
-      "title": "CVE-2026-135997 - WordPress Enable Media Replace plugin < 5.0.0 - PHP Object Injection vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-135997",
-      "summary": "CVE ID :CVE-2026-135997 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 39 minutes ago Description :Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:11+00:00"
-    },
-    {
-      "title": "CVE-2026-135996 - WordPress Simply Schedule Appointments plugin < 1.6.13.11 - Cross Site Request Forgery (CSRF) vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-135996",
-      "summary": "CVE ID :CVE-2026-135996 Published : Dec. 5, 2026, 2:17 p.m. | 9 hours, 39 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in NSquared Simply Schedule Appointments...",
-      "source": "CVE Feed",
-      "published": "2026-12-05T14:17:11+00:00"
     },
     {
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
