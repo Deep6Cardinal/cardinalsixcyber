@@ -1,45 +1,206 @@
 {
-  "last_updated": "2026-12-07T01:37:27.206108+00:00",
+  "last_updated": "2026-12-07T10:46:34.501683+00:00",
   "articles": [
+    {
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers...",
+      "source": "SecurityWeek",
+      "published": "2026-12-07T09:35:00+00:00"
+    },
+    {
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been...",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T09:34:17+00:00"
+    },
+    {
+      "title": "CVE-2026-146463 - Excellent Infotek｜Electronic Bulletin Board System - Arbitrary File Upload",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146463",
+      "summary": "CVE ID :CVE-2026-146463 Published : Dec. 7, 2026, 9:18 a.m. | 39 minutes ago Description :The Electronic Bulletin Board System developed by Excellent Infotek has an Arbitrary File Upload...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T09:18:53+00:00"
+    },
+    {
+      "title": "CVE-2026-146441 - Lookyloo Server-Side Request Forgery via Unrestricted Remote Lookyloo Push Endpoint",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146441",
+      "summary": "CVE ID :CVE-2026-146441 Published : Dec. 7, 2026, 9:18 a.m. | 39 minutes ago Description :A Server-Side Request Forgery (SSRF) vulnerability exists in Lookyloo's web interface in the...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T09:18:52+00:00"
+    },
+    {
+      "title": "CVE-2026-146432 - Pandora Missing Authorization Checks Allow Unauthenticated Access to Submission Data via Task UUID",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146432",
+      "summary": "CVE ID :CVE-2026-146432 Published : Dec. 7, 2026, 9:18 a.m. | 39 minutes ago Description :Pandora's web application fails to enforce authorization checks on several routes that serve submission data...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T09:18:52+00:00"
+    },
+    {
+      "title": "CVE-2026-146430 - Lookyloo CapturePrivate endpoint re-issues access seeds for already-private captures without authorization",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146430",
+      "summary": "CVE ID :CVE-2026-146430 Published : Dec. 7, 2026, 9:18 a.m. | 39 minutes ago Description :The CapturePrivate resource in website/web/genericapi.py handles POST requests to make a capture private and...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T09:18:52+00:00"
+    },
+    {
+      "title": "CVE-2026-145875 - TOTOLINK LR350 cstecgi.cgi setModemImei os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145875",
+      "summary": "CVE ID :CVE-2026-145875 Published : Dec. 7, 2026, 9:18 a.m. | 39 minutes ago Description :A vulnerability was detected in TOTOLINK LR350 9.3.5u. The impacted element is the function setModemImei of...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T09:18:51+00:00"
+    },
+    {
+      "title": "CVE-2026-142121 - Privilege Escalation from the ONLYOFFICE Service Account to Container Root",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-142121",
+      "summary": "CVE ID :CVE-2026-142121 Published : Dec. 7, 2026, 9:18 a.m. | 39 minutes ago Description :ONLYOFFICE Workspace Docker deployments version 12.8 and earlier allow the onlyoffice service account to...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T09:18:45+00:00"
+    },
+    {
+      "title": "CVE-2026-142119 - Unauthenticated Remote Code Execution Through ASP.NET ViewState",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-142119",
+      "summary": "CVE ID :CVE-2026-142119 Published : Dec. 7, 2026, 9:18 a.m. | 39 minutes ago Description :ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T09:18:45+00:00"
+    },
+    {
+      "title": "CVE-2026-142118 - Authentication Token Forgery Due to a Shared Default Signing Key",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-142118",
+      "summary": "CVE ID :CVE-2026-142118 Published : Dec. 7, 2026, 9:18 a.m. | 39 minutes ago Description :ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authentication tokens. An...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T09:18:44+00:00"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T08:30:41+00:00"
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation...",
+      "source": "The Hacker News",
+      "published": "2026-12-07T08:28:10+00:00"
+    },
+    {
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "published": "2026-12-07T07:48:45+00:00"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "summary": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of...",
+      "source": "CVE Newsroom",
+      "published": "2026-12-07T06:16:21+00:00"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "summary": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that...",
+      "source": "CVE Newsroom",
+      "published": "2026-12-07T05:42:14+00:00"
+    },
+    {
+      "title": "CVE-2026-145861 - Edimax BR-6288ACL formWlSiteSurvey5G buffer overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145861",
+      "summary": "CVE ID :CVE-2026-145861 Published : Dec. 7, 2026, 5:19 a.m. | 4 hours, 38 minutes ago Description :A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some unknown processing...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T05:19:03+00:00"
+    },
+    {
+      "title": "CVE-2026-145860 - Edimax BR-6288ACL formWlSiteSurvey buffer overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145860",
+      "summary": "CVE ID :CVE-2026-145860 Published : Dec. 7, 2026, 5:19 a.m. | 4 hours, 38 minutes ago Description :A vulnerability was found in Edimax BR-6288ACL 1.12. This vulnerability affects the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T05:19:02+00:00"
+    },
+    {
+      "title": "CVE-2026-130415 - absinthe_relay: unbounded after cursor in Absinthe.Relay.Connection allows CPU exhaustion",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-130415",
+      "summary": "CVE ID :CVE-2026-130415 Published : Dec. 7, 2026, 5:19 a.m. | 4 hours, 38 minutes ago Description :Inefficient Algorithmic Complexity vulnerability in Absinthe.Relay.Connection in absinthe-graphql...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T05:19:01+00:00"
+    },
+    {
+      "title": "CVE-2026-125657 - Depth-limit bypass via the relay node query in AshGraphql enables denial of service",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-125657",
+      "summary": "CVE ID :CVE-2026-125657 Published : Dec. 7, 2026, 5:19 a.m. | 4 hours, 39 minutes ago Description :Allocation of Resources Without Limits or Throttling vulnerability in ash-project ash_graphql allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T05:19:00+00:00"
+    },
+    {
+      "title": "CVE-2026-145858 - Edimax BR-6288ACL mp os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145858",
+      "summary": "CVE ID :CVE-2026-145858 Published : Dec. 7, 2026, 4:17 a.m. | 5 hours, 40 minutes ago Description :A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T04:17:15+00:00"
+    },
+    {
+      "title": "CVE-2026-145835 - Tenda AC5 Firmware Upgrade upgrade code download",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145835",
+      "summary": "CVE ID :CVE-2026-145835 Published : Dec. 7, 2026, 3:18 a.m. | 6 hours, 39 minutes ago Description :A security flaw has been discovered in Tenda AC5 03.03.14.11. This vulnerability affects unknown...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T03:18:25+00:00"
+    },
+    {
+      "title": "CVE-2026-146396 - Chaterm 0.9.0 before 0.12.5 Path Traversal via SFTP Directory Download",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146396",
+      "summary": "CVE ID :CVE-2026-146396 Published : Dec. 7, 2026, 2:18 a.m. | 7 hours, 39 minutes ago Description :Chaterm 0.9.0 before 0.12.5 contains a path traversal vulnerability in handleDirectoryDownload that...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T02:18:57+00:00"
+    },
+    {
+      "title": "CVE-2026-103639 - Genians Genian ZTNA Authentication Bypass and Privilege Escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-103639",
+      "summary": "CVE ID :CVE-2026-103639 Published : Dec. 7, 2026, 2:18 a.m. | 7 hours, 39 minutes ago Description :Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows Authentication Bypass and...",
+      "source": "CVE Feed",
+      "published": "2026-12-07T02:18:13+00:00"
+    },
     {
       "title": "CVE-2026-145771 - Edimax BR-6288ACL formWlbasic5G wlgetHiddenSSIDinfo5g os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145771",
-      "summary": "CVE ID :CVE-2026-145771 Published : Dec. 7, 2026, 1:17 a.m. | 19 minutes ago Description :A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function...",
+      "summary": "CVE ID :CVE-2026-145771 Published : Dec. 7, 2026, 1:17 a.m. | 8 hours, 40 minutes ago Description :A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function...",
       "source": "CVE Feed",
       "published": "2026-12-07T01:17:31+00:00"
     },
     {
       "title": "CVE-2026-145770 - Edimax BR-6288ACL POST Request formWlbasic command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145770",
-      "summary": "CVE ID :CVE-2026-145770 Published : Dec. 7, 2026, 1:17 a.m. | 19 minutes ago Description :A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file...",
+      "summary": "CVE ID :CVE-2026-145770 Published : Dec. 7, 2026, 1:17 a.m. | 8 hours, 40 minutes ago Description :A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of...",
       "source": "CVE Feed",
       "published": "2026-12-07T01:17:31+00:00"
     },
     {
       "title": "CVE-2026-145769 - Edimax BR-6288ACL formWlanMP os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145769",
-      "summary": "CVE ID :CVE-2026-145769 Published : Dec. 7, 2026, 1:17 a.m. | 19 minutes ago Description :A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function...",
+      "summary": "CVE ID :CVE-2026-145769 Published : Dec. 7, 2026, 1:17 a.m. | 8 hours, 40 minutes ago Description :A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown...",
       "source": "CVE Feed",
       "published": "2026-12-07T01:17:31+00:00"
     },
     {
       "title": "CVE-2026-145768 - Edimax BR-6288ACL formAutoFWupgrade os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145768",
-      "summary": "CVE ID :CVE-2026-145768 Published : Dec. 7, 2026, 12:18 a.m. | 1 hour, 18 minutes ago Description :A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of...",
+      "summary": "CVE ID :CVE-2026-145768 Published : Dec. 7, 2026, 12:18 a.m. | 9 hours, 39 minutes ago Description :A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of...",
       "source": "CVE Feed",
       "published": "2026-12-07T00:18:34+00:00"
     },
     {
       "title": "CVE-2026-145767 - Edimax BR-6288ACL formAccept command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145767",
-      "summary": "CVE ID :CVE-2026-145767 Published : Dec. 7, 2026, 12:18 a.m. | 1 hour, 18 minutes ago Description :A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the...",
+      "summary": "CVE ID :CVE-2026-145767 Published : Dec. 7, 2026, 12:18 a.m. | 9 hours, 39 minutes ago Description :A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of...",
       "source": "CVE Feed",
       "published": "2026-12-07T00:18:34+00:00"
     },
     {
       "title": "CVE-2026-144700 - Octopus Server Active Directory Authentication Improper Input Validation",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-144700",
-      "summary": "CVE ID :CVE-2026-144700 Published : Dec. 7, 2026, 12:18 a.m. | 1 hour, 18 minutes ago Description :In affected versions of Octopus Server, insufficient validation of login usernames when Active...",
+      "summary": "CVE ID :CVE-2026-144700 Published : Dec. 7, 2026, 12:18 a.m. | 9 hours, 39 minutes ago Description :In affected versions of Octopus Server, insufficient validation of login usernames when Active...",
       "source": "CVE Feed",
       "published": "2026-12-07T00:18:33+00:00"
     },
@@ -60,114 +221,23 @@
     {
       "title": "CVE-2026-145832 - Team Fortress 2 before build 26876676 Heap Overflow via VScript NetProps.SetPropString",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145832",
-      "summary": "CVE ID :CVE-2026-145832 Published : Dec. 6, 2026, 7:17 p.m. | 6 hours, 20 minutes ago Description :Team Fortress 2 before build 26876676 contains a heap buffer overflow vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-145832 Published : Dec. 6, 2026, 7:17 p.m. | 14 hours, 40 minutes ago Description :Team Fortress 2 before build 26876676 contains a heap buffer overflow vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2026-12-06T19:17:01+00:00"
     },
     {
       "title": "CVE-2026-145831 - Tbed through 20240319 Path Traversal File Deletion via Upload Filename",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145831",
-      "summary": "CVE ID :CVE-2026-145831 Published : Dec. 6, 2026, 7:17 p.m. | 6 hours, 20 minutes ago Description :Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows...",
+      "summary": "CVE ID :CVE-2026-145831 Published : Dec. 6, 2026, 7:17 p.m. | 14 hours, 40 minutes ago Description :Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that...",
       "source": "CVE Feed",
       "published": "2026-12-06T19:17:01+00:00"
     },
     {
       "title": "CVE-2026-145829 - Contrast through 1.28.1 Attestation Evidence Not Bound to TLS Handshake",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-145829",
-      "summary": "CVE ID :CVE-2026-145829 Published : Dec. 6, 2026, 7:17 p.m. | 6 hours, 20 minutes ago Description :Edgeless Systems Contrast through 1.28.1 contains an attestation binding weakness in attested TLS...",
+      "summary": "CVE ID :CVE-2026-145829 Published : Dec. 6, 2026, 7:17 p.m. | 14 hours, 41 minutes ago Description :Edgeless Systems Contrast through 1.28.1 contains an attestation binding weakness in attested TLS...",
       "source": "CVE Feed",
       "published": "2026-12-06T19:17:00+00:00"
-    },
-    {
-      "title": "CVE-2026-145826 - Assinador Serpro before 4.6.0 Improper TLS Certificate Validation Enabling MITM",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145826",
-      "summary": "CVE ID :CVE-2026-145826 Published : Dec. 6, 2026, 7:17 p.m. | 6 hours, 20 minutes ago Description :Assinador Serpro before 4.6.0 contains an improper certificate validation vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:17:00+00:00"
-    },
-    {
-      "title": "CVE-2026-145825 - Memphis through 1.4.4 Default Root Password Authentication Bypass",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145825",
-      "summary": "CVE ID :CVE-2026-145825 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:59+00:00"
-    },
-    {
-      "title": "CVE-2026-145824 - Red Star OS 3.0 Local Privilege Escalation via securityd Socket",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145824",
-      "summary": "CVE ID :CVE-2026-145824 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:59+00:00"
-    },
-    {
-      "title": "CVE-2026-145823 - Red Star OS 3.0 OS Command Injection via duid Shared Memory",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145823",
-      "summary": "CVE ID :CVE-2026-145823 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Red Star OS 3.0 contains an os command injection vulnerability in the duid root daemon via a...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:59+00:00"
-    },
-    {
-      "title": "CVE-2026-145822 - Red Star OS 3.0 OS Command Injection via imagemount Privilege Escalation",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145822",
-      "summary": "CVE ID :CVE-2026-145822 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Red Star OS 3.0 contains an os command injection vulnerability in the imagemount binary that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:59+00:00"
-    },
-    {
-      "title": "CVE-2026-145821 - Sim before 0.9.65 Path Traversal via /api/files/serve Public Prefix Check",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145821",
-      "summary": "CVE ID :CVE-2026-145821 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Sim before 0.9.65 contains a path traversal vulnerability that allows unauthenticated attackers to...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:59+00:00"
-    },
-    {
-      "title": "CVE-2026-145820 - Dragonfly through 2.1.0 Pre-Authentication Memory Exhaustion via RESP Bulk Length Header",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145820",
-      "summary": "CVE ID :CVE-2026-145820 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Dragonfly through 2.1.0 contains a memory exhaustion vulnerability in RespSrvParser::ParseArg that...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:58+00:00"
-    },
-    {
-      "title": "CVE-2026-145814 - MeterSphere 3.6.4-lts through 3.6.10-lts Authentication Bypass via ApiKeyHandler.getUser",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145814",
-      "summary": "CVE ID :CVE-2026-145814 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :MeterSphere 3.6.4-lts through 3.6.10-lts contains an authentication bypass vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:57+00:00"
-    },
-    {
-      "title": "CVE-2026-145813 - Aptos Go SDK through 1.14.0 and 2.3.0 MultiKey BCS Deserialization Memory Exhaustion",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145813",
-      "summary": "CVE ID :CVE-2026-145813 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Aptos Go SDK through 1.14.0 and 2.0.0 through 2.3.0 contains an unbounded allocation vulnerability...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:57+00:00"
-    },
-    {
-      "title": "CVE-2026-145811 - Mycodo before 8.18.0 Missing Authentication on Pyro5 Daemon RPC Service",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145811",
-      "summary": "CVE ID :CVE-2026-145811 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:57+00:00"
-    },
-    {
-      "title": "CVE-2026-145810 - NebulaGraph through 3.8.0 Missing Authentication in metad User Management RPCs",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145810",
-      "summary": "CVE ID :CVE-2026-145810 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:56+00:00"
-    },
-    {
-      "title": "CVE-2026-145808 - Hugging Face Transformers before 5.25.0 Model Pin Bypass via /load_model",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145808",
-      "summary": "CVE ID :CVE-2026-145808 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:56+00:00"
-    },
-    {
-      "title": "CVE-2026-145805 - FiftyOne through 1.22.1 CSRF RCE via /operators/execute Endpoint",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145805",
-      "summary": "CVE ID :CVE-2026-145805 Published : Dec. 6, 2026, 7:16 p.m. | 6 hours, 20 minutes ago Description :FiftyOne through 1.22.1 contains a cross-site request forgery vulnerability in the POST...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T19:16:56+00:00"
     },
     {
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -182,27 +252,6 @@
       "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate...",
       "source": "BleepingComputer",
       "published": "2026-12-06T17:23:14+00:00"
-    },
-    {
-      "title": "CVE-2026-145801 - gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 Heap Memory Disclosure via mux",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145801",
-      "summary": "CVE ID :CVE-2026-145801 Published : Dec. 6, 2026, 3:16 p.m. | 10 hours, 20 minutes ago Description :gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contains an integer underflow vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T15:16:45+00:00"
-    },
-    {
-      "title": "CVE-2026-145800 - gensio 2.8.15 and 3.0.0 through 3.0.4 Heap Buffer Overflow via msgdelim Filter",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145800",
-      "summary": "CVE ID :CVE-2026-145800 Published : Dec. 6, 2026, 3:16 p.m. | 10 hours, 20 minutes ago Description :gensio 2.8.15 and 3.0.0 through 3.0.4 contain a heap buffer overflow vulnerability in the msgdelim...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T15:16:45+00:00"
-    },
-    {
-      "title": "CVE-2026-145797 - Pi-hole FTL 6.8 with Pi-hole Core before 6.6 OS Command Execution via SQL Injection in files.gravity",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145797",
-      "summary": "CVE ID :CVE-2026-145797 Published : Dec. 6, 2026, 3:16 p.m. | 10 hours, 20 minutes ago Description :Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-06T15:16:44+00:00"
     },
     {
       "title": "Monash IVF data breach exposes fertility, patient data",
@@ -408,13 +457,6 @@
       "published": "2026-12-04T15:00:00+00:00"
     },
     {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T14:15:23+00:00"
-    },
-    {
       "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
       "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
       "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
@@ -434,13 +476,6 @@
       "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday...",
       "source": "SecurityWeek",
       "published": "2026-12-04T13:18:36+00:00"
-    },
-    {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T13:05:24+00:00"
     },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -511,13 +546,6 @@
       "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With...",
       "source": "SecurityWeek",
       "published": "2026-12-04T08:54:17+00:00"
-    },
-    {
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on...",
-      "source": "SecurityWeek",
-      "published": "2026-12-04T08:02:45+00:00"
     },
     {
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
@@ -616,13 +644,6 @@
       "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose...",
       "source": "The Hacker News",
       "published": "2026-12-03T17:04:49+00:00"
-    },
-    {
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt...",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T16:51:28+00:00"
     },
     {
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
@@ -835,13 +856,6 @@
       "published": "2026-12-01T15:40:23+00:00"
     },
     {
-      "title": "Cyber Brief 26-12 - November 2026",
-      "link": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/",
-      "summary": "Cyber Brief 26-12 - November 2026 Cyber Brief (November 2026)December 1, 2026 - Version 1TLP:CLEARExecutive summaryWe analysed 389 open source reports for this Cyber Brief1.Relating to cyber policy...",
-      "source": "CVE Newsroom",
-      "published": "2026-12-01T15:10:00+00:00"
-    },
-    {
       "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
       "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
       "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal...",
@@ -893,8 +907,8 @@
     {
       "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
       "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "summary": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone...",
-      "source": "CVE Newsroom",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed...",
+      "source": "The Hacker News",
       "published": "2026-12-01T07:38:25+00:00"
     },
     {
@@ -975,32 +989,11 @@
       "published": "2026-11-30T17:53:41+00:00"
     },
     {
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said...",
-      "source": "The Hacker News",
-      "published": "2026-11-30T16:38:52+00:00"
-    },
-    {
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The...",
-      "source": "The Hacker News",
-      "published": "2026-11-30T16:02:56+00:00"
-    },
-    {
       "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
       "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
       "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
       "source": "Dark Reading",
       "published": "2026-11-30T15:48:50+00:00"
-    },
-    {
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted...",
-      "source": "The Hacker News",
-      "published": "2026-11-30T15:16:38+00:00"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -1400,6 +1393,13 @@
       "summary": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who...",
       "source": "Krebs on Security",
       "published": "2026-10-19T13:48:56+00:00"
+    },
+    {
+      "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
+      "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
+      "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics...",
+      "source": "Krebs on Security",
+      "published": "2026-10-14T14:22:49+00:00"
     }
   ]
 }
