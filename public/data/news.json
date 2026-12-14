@@ -1,33 +1,187 @@
 {
-  "last_updated": "2026-12-13T09:21:43.715962+00:00",
+  "last_updated": "2026-12-14T01:28:29.808981+00:00",
   "articles": [
     {
-      "title": "CVE-2026-148761 - WordPress WP Posts Carousel plugin < 2.3.1 - Cross Site Request Forgery (CSRF) vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148761",
-      "summary": "CVE ID :CVE-2026-148761 Published : Dec. 13, 2026, 8 a.m. | 44 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in teastudio.pl WP Posts Carousel wp-posts-carousel allows...",
+      "title": "CVE-2026-151097 - MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 Missing Authorization in DID Destination Context Enables Dialplan Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151097",
+      "summary": "CVE ID :CVE-2026-151097 Published : Dec. 13, 2026, 7:17 p.m. | 5 hours, 43 minutes ago Description :MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 contains a missing authorization...",
       "source": "CVE Feed",
-      "published": "2026-12-13T08:00:14+00:00"
+      "published": "2026-12-13T19:17:53+00:00"
+    },
+    {
+      "title": "CVE-2026-151096 - MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 OS Command Injection via Voicemail CRLF",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151096",
+      "summary": "CVE ID :CVE-2026-151096 Published : Dec. 13, 2026, 7:17 p.m. | 5 hours, 43 minutes ago Description :MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 contains a CRLF injection vulnerability that...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T19:17:53+00:00"
+    },
+    {
+      "title": "CVE-2026-150737 - Tenda AC8 setWifi stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150737",
+      "summary": "CVE ID :CVE-2026-150737 Published : Dec. 13, 2026, 6:17 p.m. | 6 hours, 43 minutes ago Description :A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T18:17:35+00:00"
+    },
+    {
+      "title": "CVE-2026-150725 - D-Link E15 DHMAPI Login Action httpd null pointer dereference",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150725",
+      "summary": "CVE ID :CVE-2026-150725 Published : Dec. 13, 2026, 5:18 p.m. | 7 hours, 42 minutes ago Description :A vulnerability was identified in D-Link E15 1.20.01. This issue affects some unknown processing of...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T17:18:12+00:00"
+    },
+    {
+      "title": "CVE-2026-126603 - Authorization Bypass Through User-Controlled Key in Crafty Controller",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-126603",
+      "summary": "CVE ID :CVE-2026-126603 Published : Dec. 13, 2026, 5:18 p.m. | 7 hours, 42 minutes ago Description :An insecure direct object reference vulnerability in the Webhook API component of Crafty Controller...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T17:18:11+00:00"
+    },
+    {
+      "title": "CVE-2026-114465 - Authorization Bypass Through User-Controlled Key in Crafty Controller",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-114465",
+      "summary": "CVE ID :CVE-2026-114465 Published : Dec. 13, 2026, 5:18 p.m. | 7 hours, 42 minutes ago Description :An insecure direct object reference vulnerability in the Server Tasks API component of Crafty...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T17:18:11+00:00"
+    },
+    {
+      "title": "CVE-2026-151073 - D-Link DIR-820LW through 1.01ALB12 OS Command Injection via api_page",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151073",
+      "summary": "CVE ID :CVE-2026-151073 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:49+00:00"
+    },
+    {
+      "title": "CVE-2026-151068 - Celery through 5.7.0 Cleartext Credential Transmission via CouchDB Result Backend",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151068",
+      "summary": "CVE ID :CVE-2026-151068 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :Celery through 5.7.0 contains a cleartext transmission vulnerability in CouchBackend.__init__() in...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:49+00:00"
+    },
+    {
+      "title": "CVE-2026-151067 - pypiserver through 2.4.3 Denial of Service via Unbounded XML-RPC Request in /RPC2",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151067",
+      "summary": "CVE ID :CVE-2026-151067 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :pypiserver through 2.4.3 contains an allocation of resources without limits vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:48+00:00"
+    },
+    {
+      "title": "CVE-2026-151066 - D-Link DIR-820L 2.02B04 through 2.03B01 Path Traversal via jjhttpd cfg_op.ccp",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151066",
+      "summary": "CVE ID :CVE-2026-151066 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:48+00:00"
+    },
+    {
+      "title": "CVE-2026-151064 - Question2Answer through 1.8.8 Weak Password Recovery via Reusable Unsubscribe emailcode",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151064",
+      "summary": "CVE ID :CVE-2026-151064 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:48+00:00"
+    },
+    {
+      "title": "CVE-2026-151063 - SD.Next through 2026-12-01 CSRF to Code Execution via /sdapi/v1/upload",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151063",
+      "summary": "CVE ID :CVE-2026-151063 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :SD.Next through 2026-12-01 contains a cross-site request forgery vulnerability that allows a...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:48+00:00"
+    },
+    {
+      "title": "CVE-2026-151061 - OpenIDEA 0.1.57 before 0.1.58 Command Execution via Agent Plugin LSP Server",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151061",
+      "summary": "CVE ID :CVE-2026-151061 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :OpenIDEA 0.1.57 before 0.1.58 contains a missing consent vulnerability in the Agent Plugins hub...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:47+00:00"
+    },
+    {
+      "title": "CVE-2026-151059 - SiYuan 3.9.0 before 3.9.1 Stored XSS via Anki Flashcard Template Rendering",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151059",
+      "summary": "CVE ID :CVE-2026-151059 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :SiYuan 3.9.0 before 3.9.1 contains a stored cross-site scripting vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:47+00:00"
+    },
+    {
+      "title": "CVE-2026-150724 - D-Link E15 DHMAPI httpd nf_handle_time os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150724",
+      "summary": "CVE ID :CVE-2026-150724 Published : Dec. 13, 2026, 4:17 p.m. | 8 hours, 43 minutes ago Description :A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T16:17:47+00:00"
+    },
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-13T15:26:13+00:00"
+    },
+    {
+      "title": "CVE-2026-150717 - PureVPN com.purevpn.macapp.HelperTool connectWithPaths:withArguments:WithReply: missing authentication",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150717",
+      "summary": "CVE ID :CVE-2026-150717 Published : Dec. 13, 2026, 3:17 p.m. | 9 hours, 43 minutes ago Description :A security flaw has been discovered in PureVPN up to 7.2.1 on macOS. The impacted element is the...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T15:17:41+00:00"
     },
     {
       "title": "CVE-2026-148819 - WordPress Web3 Cryptocurrency Payments by DePay for WooCommerce plugin <= 3.0.7 - Cross Site Request Forgery (CSRF) vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-148819",
-      "summary": "CVE ID :CVE-2026-148819 Published : Dec. 13, 2026, 8 a.m. | 44 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in DePay AG Web3 Cryptocurrency Payments by DePay for...",
+      "summary": "CVE ID :CVE-2026-148819 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in DePay AG Web3 Cryptocurrency Payments by DePay...",
       "source": "CVE Feed",
-      "published": "2026-12-13T08:00:14+00:00"
+      "published": "2026-12-13T10:19:02+00:00"
     },
     {
       "title": "CVE-2026-148818 - WordPress iConvert Promoter plugin <= 1.3.0 - Cross Site Request Forgery (CSRF) vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-148818",
-      "summary": "CVE ID :CVE-2026-148818 Published : Dec. 13, 2026, 7:01 a.m. | 1 hour, 43 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in iConvert iConvert Promoter iconvert-promoter...",
+      "summary": "CVE ID :CVE-2026-148818 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in iConvert iConvert Promoter iconvert-promoter...",
       "source": "CVE Feed",
-      "published": "2026-12-13T07:01:32+00:00"
+      "published": "2026-12-13T10:19:02+00:00"
+    },
+    {
+      "title": "CVE-2026-148803 - WordPress Hippoo Mobile App for WooCommerce plugin < 1.13.3 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148803",
+      "summary": "CVE ID :CVE-2026-148803 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in hippooo Hippoo Mobile App for WooCommerce...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T10:19:01+00:00"
+    },
+    {
+      "title": "CVE-2026-148799 - WordPress King Addons for Elementor plugin < 51.1.91 - PHP Object Injection vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148799",
+      "summary": "CVE ID :CVE-2026-148799 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Deserialization of Untrusted Data vulnerability in King Addons King Addons for Elementor...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T10:19:01+00:00"
+    },
+    {
+      "title": "CVE-2026-148797 - WordPress TrackShip for WooCommerce plugin < 2.1.1 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148797",
+      "summary": "CVE ID :CVE-2026-148797 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in TrackShip TrackShip for WooCommerce...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T10:19:01+00:00"
+    },
+    {
+      "title": "CVE-2026-148796 - WordPress Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents plugin < 1.5.13 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148796",
+      "summary": "CVE ID :CVE-2026-148796 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T10:19:01+00:00"
+    },
+    {
+      "title": "CVE-2026-148795 - WordPress Uncanny Automator plugin < 8.2.0 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148795",
+      "summary": "CVE ID :CVE-2026-148795 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Uncanny Owl Uncanny Automator...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T10:19:01+00:00"
+    },
+    {
+      "title": "CVE-2026-148761 - WordPress WP Posts Carousel plugin < 2.3.1 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148761",
+      "summary": "CVE ID :CVE-2026-148761 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in teastudio.pl WP Posts Carousel...",
+      "source": "CVE Feed",
+      "published": "2026-12-13T10:19:00+00:00"
     },
     {
       "title": "CVE-2026-148749 - WordPress NotificationX plugin < 3.4.1 - Cross Site Request Forgery (CSRF) vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-148749",
-      "summary": "CVE ID :CVE-2026-148749 Published : Dec. 13, 2026, 7:01 a.m. | 1 hour, 43 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in WPDeveloper NotificationX notificationx allows...",
+      "summary": "CVE ID :CVE-2026-148749 Published : Dec. 13, 2026, 10:19 a.m. | 14 hours, 41 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in WPDeveloper NotificationX notificationx allows...",
       "source": "CVE Feed",
-      "published": "2026-12-13T07:01:32+00:00"
+      "published": "2026-12-13T10:19:00+00:00"
     },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -37,158 +191,11 @@
       "published": "2026-12-13T06:14:43+00:00"
     },
     {
-      "title": "CVE-2026-111176 - Attacker-controlled pointer write in PTP management TLV forwarding (tlv_mgmt_pre_send)",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-111176",
-      "summary": "CVE ID :CVE-2026-111176 Published : Dec. 13, 2026, 5:19 a.m. | 3 hours, 25 minutes ago Description :The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container for a...",
-      "source": "CVE Feed",
-      "published": "2026-12-13T05:19:08+00:00"
-    },
-    {
-      "title": "CVE-2026-150458 - BlackVue K970X Plus blackvue_gps.cgi main stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150458",
-      "summary": "CVE ID :CVE-2026-150458 Published : Dec. 13, 2026, 2:18 a.m. | 6 hours, 26 minutes ago Description :A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of...",
-      "source": "CVE Feed",
-      "published": "2026-12-13T02:18:03+00:00"
-    },
-    {
-      "title": "CVE-2026-150457 - BlackVue DR590X-2CH main_app os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150457",
-      "summary": "CVE ID :CVE-2026-150457 Published : Dec. 13, 2026, 2:18 a.m. | 6 hours, 26 minutes ago Description :A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects some unknown...",
-      "source": "CVE Feed",
-      "published": "2026-12-13T02:18:03+00:00"
-    },
-    {
-      "title": "CVE-2026-150454 - NASA Core Flight System to_lab_dispatch.c TO_LAB_ProcessGroundCommand input validation",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150454",
-      "summary": "CVE ID :CVE-2026-150454 Published : Dec. 13, 2026, 2:18 a.m. | 6 hours, 26 minutes ago Description :A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this...",
-      "source": "CVE Feed",
-      "published": "2026-12-13T02:18:02+00:00"
-    },
-    {
-      "title": "CVE-2026-150730 - Missing role check on billing dashboard sections lets operators run administrator-only Stripe actions",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150730",
-      "summary": "CVE ID :CVE-2026-150730 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :The Postiz support bot includes a billing dashboard for staff, with an administrator role and an...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:49+00:00"
-    },
-    {
-      "title": "CVE-2026-150712 - GNU a2ps through 4.15.8 OS Command Injection via Delegated Input File Name",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150712",
-      "summary": "CVE ID :CVE-2026-150712 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :GNU a2ps through 4.15.8 contains an OS command injection vulnerability that allows attackers to...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:49+00:00"
-    },
-    {
-      "title": "CVE-2026-150711 - D-Link DIR-865L 1.08B01 through 1.20B01 beta01 OS Command Injection via wand.php",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150711",
-      "summary": "CVE ID :CVE-2026-150711 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :D-Link DIR-865L rev A1 firmware 1.08B01 through 1.20B01 beta01 contains an OS command injection...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:48+00:00"
-    },
-    {
-      "title": "CVE-2026-150705 - goshs 2.1.1 through 2.1.9 Authorization Bypass via ?bulk Download",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150705",
-      "summary": "CVE ID :CVE-2026-150705 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :goshs 2.1.1 through 2.1.9 contains an authorization bypass vulnerability in the bulkDownload...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:48+00:00"
-    },
-    {
-      "title": "CVE-2026-150703 - Missing server check lets an administrator of any Discord server control the support bot and its billing actions",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150703",
-      "summary": "CVE ID :CVE-2026-150703 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :The Postiz support bot serves the Postiz community server on Discord. Its administrator commands...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:47+00:00"
-    },
-    {
-      "title": "CVE-2026-150428 - ADSLR HV MB4P Firmware Upload webserver os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150428",
-      "summary": "CVE ID :CVE-2026-150428 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:46+00:00"
-    },
-    {
-      "title": "CVE-2026-144982 - Default partial_chain handler skips the hostname check when the trust store holds an end-entity certificate",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144982",
-      "summary": "CVE ID :CVE-2026-144982 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:46+00:00"
-    },
-    {
-      "title": "CVE-2026-140329 - HTTP/2 CONTINUATION fragments keep whole socket reads alive past the header-list limit, exhausting client memory",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140329",
-      "summary": "CVE ID :CVE-2026-140329 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :Allocation of resources without limits vulnerability in elixir-mint mint allows a malicious HTTP/2...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:45+00:00"
-    },
-    {
-      "title": "CVE-2026-130877 - External-secrets: bug in external secrets operator for red hat openshift",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-130877",
-      "summary": "CVE ID :CVE-2026-130877 Published : Dec. 12, 2026, 7:19 p.m. | 13 hours, 25 minutes ago Description :A flaw was found in external-secrets-operator. This issue allows privilege escalation when an...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T19:19:44+00:00"
-    },
-    {
       "title": "EVE Online data breach exposes players' real-world identities",
       "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world...",
       "source": "BleepingComputer",
       "published": "2026-12-12T17:50:56+00:00"
-    },
-    {
-      "title": "CVE-2026-150684 - Incus before 7.7.0 Privilege Escalation via core.trust_ca_certificates CA Mode",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150684",
-      "summary": "CVE ID :CVE-2026-150684 Published : Dec. 12, 2026, 5:19 p.m. | 15 hours, 25 minutes ago Description :Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T17:19:30+00:00"
-    },
-    {
-      "title": "CVE-2026-150683 - Incus before 7.7.0 Authentication Bypass via Cluster Forwarded Requestor Headers",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150683",
-      "summary": "CVE ID :CVE-2026-150683 Published : Dec. 12, 2026, 5:19 p.m. | 15 hours, 25 minutes ago Description :Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T17:19:30+00:00"
-    },
-    {
-      "title": "CVE-2026-150682 - Incus 7.3.0 before 7.7.0 Authorization Bypass via Certificate Renewal Race",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150682",
-      "summary": "CVE ID :CVE-2026-150682 Published : Dec. 12, 2026, 5:19 p.m. | 15 hours, 25 minutes ago Description :Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T17:19:29+00:00"
-    },
-    {
-      "title": "CVE-2026-150681 - Incus before 7.7.0 Project Restriction Bypass via Profile Rename Race",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150681",
-      "summary": "CVE ID :CVE-2026-150681 Published : Dec. 12, 2026, 5:19 p.m. | 15 hours, 25 minutes ago Description :Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T17:19:29+00:00"
-    },
-    {
-      "title": "CVE-2026-150680 - OpenEMR before 8.6.0 Missing Authorization in Comlink Telehealth moduleConfig.php",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150680",
-      "summary": "CVE ID :CVE-2026-150680 Published : Dec. 12, 2026, 5:19 p.m. | 15 hours, 25 minutes ago Description :OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Comlink Telehealth...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T17:19:29+00:00"
-    },
-    {
-      "title": "CVE-2026-150677 - PdfPig through 0.1.16 Uncontrolled Recursion via GetOptionalContentsRecursively",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150677",
-      "summary": "CVE ID :CVE-2026-150677 Published : Dec. 12, 2026, 5:19 p.m. | 15 hours, 25 minutes ago Description :PdfPig through 0.1.16 contains an uncontrolled recursion vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T17:19:28+00:00"
-    },
-    {
-      "title": "CVE-2026-150675 - Better Auth Electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 2FA Bypass",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150675",
-      "summary": "CVE ID :CVE-2026-150675 Published : Dec. 12, 2026, 5:19 p.m. | 15 hours, 25 minutes ago Description :@better-auth/electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T17:19:28+00:00"
-    },
-    {
-      "title": "CVE-2026-150674 - better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 Account Takeover via emailOTP",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150674",
-      "summary": "CVE ID :CVE-2026-150674 Published : Dec. 12, 2026, 5:19 p.m. | 15 hours, 25 minutes ago Description :better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication...",
-      "source": "CVE Feed",
-      "published": "2026-12-12T17:19:28+00:00"
     },
     {
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
@@ -305,7 +312,7 @@
     {
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
       "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
       "source": "Dark Reading",
       "published": "2026-12-11T18:24:17+00:00"
     },
@@ -546,13 +553,6 @@
       "summary": "Microsoft Releases Emergency Out-of-Band Update for CVE-2026-105519 Microsoft has released an emergency Out-of-Band (OOB) security update for a newly identified vulnerability in Internet Information...",
       "source": "CVE Newsroom",
       "published": "2026-12-11T01:30:08+00:00"
-    },
-    {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate...",
-      "source": "BleepingComputer",
-      "published": "2026-12-10T23:15:51+00:00"
     },
     {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
@@ -1117,7 +1117,7 @@
     {
       "title": "A Security Skeptic's Guide to Frontier Model Speculation",
       "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
       "source": "Dark Reading",
       "published": "2026-12-04T18:15:04+00:00"
     },
@@ -1248,9 +1248,9 @@
       "published": "2026-12-01T21:33:10+00:00"
     },
     {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
       "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
       "source": "Dark Reading",
       "published": "2026-12-01T21:09:18+00:00"
     },
