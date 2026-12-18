@@ -1,6 +1,209 @@
 {
-  "last_updated": "2026-12-17T20:10:13.294329+00:00",
+  "last_updated": "2026-12-18T01:06:11.446094+00:00",
   "articles": [
+    {
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "source": "Dark Reading",
+      "published": "2026-12-17T22:35:32+00:00"
+    },
+    {
+      "title": "CVE-2026-93417 - Dragonball: missing length validation in virtio-blk allows guest-to-host VM escape",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-93417",
+      "summary": "CVE ID :CVE-2026-93417 Published : Dec. 17, 2026, 10:18 p.m. | 58 minutes ago Description :Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:18:16+00:00"
+    },
+    {
+      "title": "CVE-2026-154294 - XStream `collectionUpdateLimit` Guard Bypass Leading to Denial of Service (DoS)",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-154294",
+      "summary": "CVE ID :CVE-2026-154294 Published : Dec. 17, 2026, 10:18 p.m. | 58 minutes ago Description :A flaw in XStream’s collectionUpdateLimit defense mechanism allows attackers to bypass the Denial of...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:18:13+00:00"
+    },
+    {
+      "title": "CVE-2026-154293 - XStream RecordConverter Security Whitelist Bypass Leading to Remote Code Execution",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-154293",
+      "summary": "CVE ID :CVE-2026-154293 Published : Dec. 17, 2026, 10:18 p.m. | 58 minutes ago Description :XStream's RecordConverter incorrectly bypasses the configured type-permission whitelist when deserializing...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:18:13+00:00"
+    },
+    {
+      "title": "CVE-2026-147761 - Tozed Kangwei ZLT X300 5G CPE Router OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147761",
+      "summary": "CVE ID :CVE-2026-147761 Published : Dec. 17, 2026, 10:18 p.m. | 58 minutes ago Description :The Tozed ZLT X300 5G CPE router contains an OS command injection vulnerability in the TR-069/CWMP client...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:18:07+00:00"
+    },
+    {
+      "title": "CVE-2026-147701 - Lantronix EDS5000 Missing Authentication for Critical Function",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147701",
+      "summary": "CVE ID :CVE-2026-147701 Published : Dec. 17, 2026, 10:18 p.m. | 58 minutes ago Description :The dsrcts_server service listens on TCP port 8887 and exposes critical file creation functionality without...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:18:07+00:00"
+    },
+    {
+      "title": "CVE-2026-147700 - Lantronix EDS5000 Unauthenticated root privileged file write",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147700",
+      "summary": "CVE ID :CVE-2026-147700 Published : Dec. 17, 2026, 10:18 p.m. | 58 minutes ago Description :The dsrcts_server service listens on TCP port 8887 without authentication. It accepts a port number and...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:18:07+00:00"
+    },
+    {
+      "title": "CVE-2026-147536 - Weak Password recovery Mechanism for Forgotten Password",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147536",
+      "summary": "CVE ID :CVE-2026-147536 Published : Dec. 17, 2026, 10:18 p.m. | 58 minutes ago Description :In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:18:06+00:00"
+    },
+    {
+      "title": "CVE-2026-123793 - Exposed Dangerous Method or Function in LPD-MAX LPD-503",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-123793",
+      "summary": "CVE ID :CVE-2026-123793 Published : Dec. 17, 2026, 10:17 p.m. | 58 minutes ago Description :An unauthenticated attacker can fully view and modify the device's network and Modbus configuration through...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:17:56+00:00"
+    },
+    {
+      "title": "CVE-2026-155310 - Oxford Instruments Imaris Viewer Access of Uninitialized Pointer",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155310",
+      "summary": "CVE ID :CVE-2026-155310 Published : Dec. 17, 2026, 10:10 p.m. | 1 hour, 6 minutes ago Description :A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:10:33+00:00"
+    },
+    {
+      "title": "CVE-2026-155311 - Oxford Instruments Imaris Viewer Out-of-bounds Read",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155311",
+      "summary": "CVE ID :CVE-2026-155311 Published : Dec. 17, 2026, 10:10 p.m. | 1 hour, 6 minutes ago Description :A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T22:10:08+00:00"
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "source": "Dark Reading",
+      "published": "2026-12-17T21:30:07+00:00"
+    },
+    {
+      "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-154223",
+      "summary": "CVE ID :CVE-2026-154223 Published : Dec. 17, 2026, 9:18 p.m. | 1 hour, 58 minutes ago Description :Access of resource using incompatible type in the MQTT5 client in AWS aws-c-mqtt before 1.1.2 might...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T21:18:06+00:00"
+    },
+    {
+      "title": "CVE-2026-152996 - Cross-site scripting in the OAuth authorization endpoint handling in Loom for AWS",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152996",
+      "summary": "CVE ID :CVE-2026-152996 Published : Dec. 17, 2026, 9:18 p.m. | 1 hour, 58 minutes ago Description :Cross-site scripting in the OAuth authorization endpoint handling of Loom for AWS before version...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T21:18:04+00:00"
+    },
+    {
+      "title": "CVE-2026-152994 - Incorrect authorization in the group isolation and tool-call approval enforcement in Loom for AWS",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152994",
+      "summary": "CVE ID :CVE-2026-152994 Published : Dec. 17, 2026, 9:18 p.m. | 1 hour, 58 minutes ago Description :Incorrect authorization in multiple features of Loom for AWS before version 1.10.6 might allow an...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T21:18:03+00:00"
+    },
+    {
+      "title": "CVE-2026-152993 - Authorization bypass through user-controlled key in the tool server credential storage in Loom for AWS",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152993",
+      "summary": "CVE ID :CVE-2026-152993 Published : Dec. 17, 2026, 9:18 p.m. | 1 hour, 58 minutes ago Description :Authorization bypass through a user-controlled key in the tool server credential storage feature of...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T21:18:03+00:00"
+    },
+    {
+      "title": "CVE-2026-152992 - Authorization bypass through user-controlled key in the resource group isolation in Loom for AWS",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152992",
+      "summary": "CVE ID :CVE-2026-152992 Published : Dec. 17, 2026, 9:18 p.m. | 1 hour, 58 minutes ago Description :Authorization bypass through a user-controlled key in the resource group isolation feature of Loom...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T21:18:03+00:00"
+    },
+    {
+      "title": "CVE-2026-152674 - Incorrect authorization in the identity provider group mapping management in Loom for AWS",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152674",
+      "summary": "CVE ID :CVE-2026-152674 Published : Dec. 17, 2026, 9:18 p.m. | 1 hour, 58 minutes ago Description :Incorrect authorization in the identity provider group mapping feature of Loom for AWS before...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T21:18:03+00:00"
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data...",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T20:19:23+00:00"
+    },
+    {
+      "title": "CVE-2026-82831 - IBM Guardium Data Protection 12.2 could allow a re",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-82831",
+      "summary": "CVE ID :CVE-2026-82831 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :IBM Guardium Data Protection 12.2 could allow a remote attacker to execute arbitrary commands due to...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:40+00:00"
+    },
+    {
+      "title": "CVE-2026-155254 - Use after free in Layout in Google Chrome prior to",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155254",
+      "summary": "CVE ID :CVE-2026-155254 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :Use after free in Layout in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:36+00:00"
+    },
+    {
+      "title": "CVE-2026-155253 - Use after free in Browser in Google Chrome prior t",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155253",
+      "summary": "CVE ID :CVE-2026-155253 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:36+00:00"
+    },
+    {
+      "title": "CVE-2026-155249 - Buffer overflow in Media in Google Chrome prior to",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155249",
+      "summary": "CVE ID :CVE-2026-155249 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:35+00:00"
+    },
+    {
+      "title": "CVE-2026-155248 - Use after free in FileSystem in Google Chrome prio",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155248",
+      "summary": "CVE ID :CVE-2026-155248 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:35+00:00"
+    },
+    {
+      "title": "CVE-2026-155247 - Use after free in Prerender in Google Chrome prior",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155247",
+      "summary": "CVE ID :CVE-2026-155247 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:35+00:00"
+    },
+    {
+      "title": "CVE-2026-155243 - Use after free in XML in Google Chrome prior to 15",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155243",
+      "summary": "CVE ID :CVE-2026-155243 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:35+00:00"
+    },
+    {
+      "title": "CVE-2026-155242 - Use after free in FileAPI in Google Chrome prior t",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155242",
+      "summary": "CVE ID :CVE-2026-155242 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:34+00:00"
+    },
+    {
+      "title": "CVE-2026-150292 - Use of non-canonical URL paths in the credential scope check in Strands Shell",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150292",
+      "summary": "CVE ID :CVE-2026-150292 Published : Dec. 17, 2026, 8:18 p.m. | 2 hours, 58 minutes ago Description :Use of non-canonical URL paths in the credential scope check in Strands Shell before 0.7.2 might...",
+      "source": "CVE Feed",
+      "published": "2026-12-17T20:18:16+00:00"
+    },
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by...",
+      "source": "The Hacker News",
+      "published": "2026-12-17T19:48:21+00:00"
+    },
     {
       "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
       "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
@@ -28,181 +231,6 @@
       "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution...",
       "source": "SecurityWeek",
       "published": "2026-12-17T18:35:51+00:00"
-    },
-    {
-      "title": "CVE-2026-132160 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132160",
-      "summary": "CVE ID :CVE-2026-132160 Published : Dec. 17, 2026, 6:10 p.m. | 6 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:10:51+00:00"
-    },
-    {
-      "title": "CVE-2026-140345 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140345",
-      "summary": "CVE ID :CVE-2026-140345 Published : Dec. 17, 2026, 6:08 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:08:00+00:00"
-    },
-    {
-      "title": "CVE-2026-137608 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137608",
-      "summary": "CVE ID :CVE-2026-137608 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:59+00:00"
-    },
-    {
-      "title": "CVE-2026-136664 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136664",
-      "summary": "CVE ID :CVE-2026-136664 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:56+00:00"
-    },
-    {
-      "title": "CVE-2026-136662 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136662",
-      "summary": "CVE ID :CVE-2026-136662 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:55+00:00"
-    },
-    {
-      "title": "CVE-2026-136636 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136636",
-      "summary": "CVE ID :CVE-2026-136636 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:49+00:00"
-    },
-    {
-      "title": "CVE-2026-136634 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136634",
-      "summary": "CVE ID :CVE-2026-136634 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:48+00:00"
-    },
-    {
-      "title": "CVE-2026-136239 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136239",
-      "summary": "CVE ID :CVE-2026-136239 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to bypass security...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:47+00:00"
-    },
-    {
-      "title": "CVE-2026-136205 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136205",
-      "summary": "CVE ID :CVE-2026-136205 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:45+00:00"
-    },
-    {
-      "title": "CVE-2026-134532 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-134532",
-      "summary": "CVE ID :CVE-2026-134532 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:40+00:00"
-    },
-    {
-      "title": "CVE-2026-132193 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132193",
-      "summary": "CVE ID :CVE-2026-132193 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:37+00:00"
-    },
-    {
-      "title": "CVE-2026-132171 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132171",
-      "summary": "CVE ID :CVE-2026-132171 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:32+00:00"
-    },
-    {
-      "title": "CVE-2026-132170 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132170",
-      "summary": "CVE ID :CVE-2026-132170 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:31+00:00"
-    },
-    {
-      "title": "CVE-2026-132168 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132168",
-      "summary": "CVE ID :CVE-2026-132168 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:30+00:00"
-    },
-    {
-      "title": "CVE-2026-132167 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132167",
-      "summary": "CVE ID :CVE-2026-132167 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:28+00:00"
-    },
-    {
-      "title": "CVE-2026-132164 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132164",
-      "summary": "CVE ID :CVE-2026-132164 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:27+00:00"
-    },
-    {
-      "title": "CVE-2026-132163 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132163",
-      "summary": "CVE ID :CVE-2026-132163 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:26+00:00"
-    },
-    {
-      "title": "CVE-2026-132162 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132162",
-      "summary": "CVE ID :CVE-2026-132162 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to place hostile instructions in the...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:25+00:00"
-    },
-    {
-      "title": "CVE-2026-132158 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132158",
-      "summary": "CVE ID :CVE-2026-132158 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:21+00:00"
-    },
-    {
-      "title": "CVE-2026-129791 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-129791",
-      "summary": "CVE ID :CVE-2026-129791 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:19+00:00"
-    },
-    {
-      "title": "CVE-2026-128873 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128873",
-      "summary": "CVE ID :CVE-2026-128873 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:18+00:00"
-    },
-    {
-      "title": "CVE-2026-128863 - Langflow OSS is affected by multiple vulnerabilities",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128863",
-      "summary": "CVE ID :CVE-2026-128863 Published : Dec. 17, 2026, 6:07 p.m. | 9 minutes ago Description :IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:07:16+00:00"
-    },
-    {
-      "title": "CVE-2026-150117 - Nexus Repository 3 - Missing Authorization for Anonymous Docker Pulls on Proxy Repositories",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150117",
-      "summary": "CVE ID :CVE-2026-150117 Published : Dec. 17, 2026, 6:01 p.m. | 15 minutes ago Description :Sonatype Nexus Repository 3 does not enforce the \"Allow Anonymous Docker Pulls\" setting on Docker proxy...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:01:30+00:00"
-    },
-    {
-      "title": "CVE-2021-48030 - http-server-spa 1.0.0 through 1.3.0 Unauthenticated Path Traversal via server.js",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2021-48030",
-      "summary": "CVE ID :CVE-2021-48030 Published : Dec. 17, 2026, 6 p.m. | 16 minutes ago Description :http-server-spa 1.0.0 through 1.3.0 contains a path traversal vulnerability in the server.js request handler...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:00:16+00:00"
-    },
-    {
-      "title": "CVE-2026-155153 - Pebble Templates through 4.2.1 Path Traversal via ClasspathLoader Template Name",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155153",
-      "summary": "CVE ID :CVE-2026-155153 Published : Dec. 17, 2026, 6 p.m. | 17 minutes ago Description :Pebble Templates through 4.2.1 contains a path traversal vulnerability in ClasspathLoader that allows attackers...",
-      "source": "CVE Feed",
-      "published": "2026-12-17T18:00:13+00:00"
     },
     {
       "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
@@ -310,6 +338,13 @@
       "published": "2026-12-17T13:24:48+00:00"
     },
     {
+      "title": "CISA Adds Whooping 22 Vulnerabilities to KEV Catalog",
+      "link": "https://thecyberthrone.in/2026/12/17/cisa-adds-whooping-22-vulnerabilities-to-kev-catalog/",
+      "summary": "CISA Adds Whooping 22 Vulnerabilities to KEV Catalog Below is a vulnerability-by-vulnerability technical breakdown, covering the affected technology, nature of the weakness and potential impact.The...",
+      "source": "CVE Newsroom",
+      "published": "2026-12-17T13:18:49+00:00"
+    },
+    {
       "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
       "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
       "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the...",
@@ -369,6 +404,13 @@
       "title": "Tenda Technology Co. HG15",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet...",
+      "source": "CISA Alerts",
+      "published": "2026-12-17T12:00:00+00:00"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of...",
       "source": "CISA Alerts",
       "published": "2026-12-17T12:00:00+00:00"
     },
@@ -546,13 +588,6 @@
       "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
       "source": "BleepingComputer",
       "published": "2026-12-16T20:46:03+00:00"
-    },
-    {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal...",
-      "source": "BleepingComputer",
-      "published": "2026-12-16T20:42:34+00:00"
     },
     {
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -800,6 +835,13 @@
       "published": "2026-12-15T12:35:00+00:00"
     },
     {
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens...",
+      "source": "CISA Alerts",
+      "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
       "title": "Mitsubishi Electric GX Works3",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
       "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block...",
@@ -807,9 +849,9 @@
       "published": "2026-12-15T12:00:00+00:00"
     },
     {
-      "title": "CISA Malcolm",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The...",
+      "title": "Siemens Polarion",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a...",
       "source": "CISA Alerts",
       "published": "2026-12-15T12:00:00+00:00"
     },
@@ -842,9 +884,16 @@
       "published": "2026-12-15T12:00:00+00:00"
     },
     {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens...",
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request...",
+      "source": "CISA Alerts",
+      "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "Siemens debsbom",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection...",
       "source": "CISA Alerts",
       "published": "2026-12-15T12:00:00+00:00"
     },
@@ -856,9 +905,9 @@
       "published": "2026-12-15T12:00:00+00:00"
     },
     {
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request...",
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into...",
       "source": "CISA Alerts",
       "published": "2026-12-15T12:00:00+00:00"
     },
@@ -866,6 +915,13 @@
       "title": "Advance Care IP Nurse Call System",
       "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call...",
+      "source": "CISA Alerts",
+      "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "Siemens Building X Access for Android/iOS",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+      "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and...",
       "source": "CISA Alerts",
       "published": "2026-12-15T12:00:00+00:00"
     },
@@ -894,34 +950,6 @@
       "title": "Siemens SCALANCE LPE9403 and LPE9423",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
       "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a...",
-      "source": "CISA Alerts",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens debsbom",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection...",
-      "source": "CISA Alerts",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens Polarion",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a...",
-      "source": "CISA Alerts",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens Building X Access for Android/iOS",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-      "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and...",
-      "source": "CISA Alerts",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens Tecnomatix Plant Simulation",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into...",
       "source": "CISA Alerts",
       "published": "2026-12-15T12:00:00+00:00"
     },
@@ -973,13 +1001,6 @@
       "summary": "US Government Agencies Hit by AI-Driven NemesIIS Attacks 5 Min ReadSource: vectorfusionart via ShutterstockA threat actor exploited the recently disclosed NemesIIS vulnerability to compromise Web...",
       "source": "CVE Newsroom",
       "published": "2026-12-14T22:32:08+00:00"
-    },
-    {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "summary": "One of the most critical Windows vulnerabilities ever keeps getting hammered New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful...",
-      "source": "CVE Newsroom",
-      "published": "2026-12-14T21:38:06+00:00"
     },
     {
       "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
@@ -1099,13 +1120,6 @@
       "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on...",
       "source": "The Hacker News",
       "published": "2026-12-12T10:10:06+00:00"
-    },
-    {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an...",
-      "source": "The Hacker News",
-      "published": "2026-12-12T09:44:28+00:00"
     },
     {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
@@ -1358,20 +1372,6 @@
       "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
       "source": "Dark Reading",
       "published": "2026-12-03T09:00:00+00:00"
-    },
-    {
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-      "source": "Dark Reading",
-      "published": "2026-12-02T21:57:23+00:00"
-    },
-    {
-      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-      "source": "Dark Reading",
-      "published": "2026-12-02T20:53:15+00:00"
     },
     {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
