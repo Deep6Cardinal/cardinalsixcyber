@@ -1,52 +1,59 @@
 {
-  "last_updated": "2026-12-19T17:58:54.395144+00:00",
+  "last_updated": "2026-12-19T20:57:32.158223+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-152407 - WordPress XStore theme < 9.7.12 - SQL Injection vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152407",
+      "summary": "CVE ID :CVE-2026-152407 Published : Dec. 19, 2026, 6:14 p.m. | 1 hour, 36 minutes ago Description :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability...",
+      "source": "CVE Feed",
+      "published": "2026-12-19T18:14:05+00:00"
+    },
     {
       "title": "CVE-2026-155441 - MIT Kerberos 5 kadmind Invalid Pointer Free Vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-155441",
-      "summary": "CVE ID :CVE-2026-155441 Published : Dec. 19, 2026, 4:48 p.m. | 51 minutes ago Description :In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer...",
+      "summary": "CVE ID :CVE-2026-155441 Published : Dec. 19, 2026, 4:48 p.m. | 3 hours, 2 minutes ago Description :In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid...",
       "source": "CVE Feed",
       "published": "2026-12-19T16:48:22+00:00"
     },
     {
       "title": "CVE-2026-125930 - Quay: red hat quay: scoped credentials gain full account rights over /v1 through a signed grant",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-125930",
-      "summary": "CVE ID :CVE-2026-125930 Published : Dec. 19, 2026, 4:43 p.m. | 57 minutes ago Description :A flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API carries the full...",
+      "summary": "CVE ID :CVE-2026-125930 Published : Dec. 19, 2026, 4:43 p.m. | 3 hours, 7 minutes ago Description :A flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API carries...",
       "source": "CVE Feed",
       "published": "2026-12-19T16:43:12+00:00"
     },
     {
       "title": "CVE-2026-85472 - Quay: quay: second-order ssrf and credential disclosure via www-authenticate realm follow",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-85472",
-      "summary": "CVE ID :CVE-2026-85472 Published : Dec. 19, 2026, 4:43 p.m. | 57 minutes ago Description :A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the...",
+      "summary": "CVE ID :CVE-2026-85472 Published : Dec. 19, 2026, 4:43 p.m. | 3 hours, 7 minutes ago Description :A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly...",
       "source": "CVE Feed",
       "published": "2026-12-19T16:43:10+00:00"
     },
     {
       "title": "CVE-2026-125931 - Quay: red hat quay: scoped credentials can authorise an oauth application for any scope",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-125931",
-      "summary": "CVE ID :CVE-2026-125931 Published : Dec. 19, 2026, 4:42 p.m. | 57 minutes ago Description :A flaw was found in Red Hat Quay. The OAuth application authorization endpoint does not compare the scope...",
+      "summary": "CVE ID :CVE-2026-125931 Published : Dec. 19, 2026, 4:42 p.m. | 3 hours, 7 minutes ago Description :A flaw was found in Red Hat Quay. The OAuth application authorization endpoint does not compare the...",
       "source": "CVE Feed",
       "published": "2026-12-19T16:42:52+00:00"
     },
     {
       "title": "CVE-2026-85462 - Quay-operator: quay-operator: cluster-wide wildcard verbs on secrets, pods, serviceaccounts, roles/rolebindings via olm allnamespaces install",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-85462",
-      "summary": "CVE ID :CVE-2026-85462 Published : Dec. 19, 2026, 4:38 p.m. | 1 hour, 2 minutes ago Description :A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its...",
+      "summary": "CVE ID :CVE-2026-85462 Published : Dec. 19, 2026, 4:38 p.m. | 3 hours, 12 minutes ago Description :A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its...",
       "source": "CVE Feed",
       "published": "2026-12-19T16:38:12+00:00"
     },
     {
       "title": "CVE-2026-156210 - ProSpamFilter DirectAdmin add-on SUID helper local privilege escalation",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156210",
-      "summary": "CVE ID :CVE-2026-156210 Published : Dec. 19, 2026, 3:46 p.m. | 1 hour, 53 minutes ago Description :The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the...",
+      "summary": "CVE ID :CVE-2026-156210 Published : Dec. 19, 2026, 3:46 p.m. | 4 hours, 3 minutes ago Description :The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:46:48+00:00"
     },
     {
       "title": "CVE-2026-156209 - ProSpamFilter cPanel add-on SUID helper local privilege escalation",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156209",
-      "summary": "CVE ID :CVE-2026-156209 Published : Dec. 19, 2026, 3:46 p.m. | 1 hour, 53 minutes ago Description :The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the...",
+      "summary": "CVE ID :CVE-2026-156209 Published : Dec. 19, 2026, 3:46 p.m. | 4 hours, 3 minutes ago Description :The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:46:44+00:00"
     },
@@ -60,135 +67,135 @@
     {
       "title": "CVE-2026-91974 - Xen Orchestra before 0.53.0 Unauthenticated RCE via /api/updater WebSocket",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-91974",
-      "summary": "CVE ID :CVE-2026-91974 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 17 minutes ago Description :xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the...",
+      "summary": "CVE ID :CVE-2026-91974 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 27 minutes ago Description :xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:58+00:00"
     },
     {
       "title": "CVE-2026-91975 - Xen Orchestra before 0.53.0 Cleartext xoa SSH Password Exposure via XenStore",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-91975",
-      "summary": "CVE ID :CVE-2026-91975 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 17 minutes ago Description :xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password...",
+      "summary": "CVE ID :CVE-2026-91975 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 27 minutes ago Description :xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:57+00:00"
     },
     {
       "title": "CVE-2026-91976 - Xen Orchestra xo-server-auth-ldap before 0.10.14 LDAP Authentication Bypass via session.signIn",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-91976",
-      "summary": "CVE ID :CVE-2026-91976 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 17 minutes ago Description :Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability...",
+      "summary": "CVE ID :CVE-2026-91976 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 27 minutes ago Description :Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:56+00:00"
     },
     {
       "title": "CVE-2026-156035 - FreeRDP before 3.34.0 Proxy Use-After-Free Race in rdpdr Channel Handling",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156035",
-      "summary": "CVE ID :CVE-2026-156035 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 17 minutes ago Description :FreeRDP before 3.34.0 contains a heap use-after-free race condition in freerdp-proxy's...",
+      "summary": "CVE ID :CVE-2026-156035 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 27 minutes ago Description :FreeRDP before 3.34.0 contains a heap use-after-free race condition in freerdp-proxy's...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:38+00:00"
     },
     {
       "title": "CVE-2026-156038 - FreeRDP before 3.34.0 Use-After-Free in TSMF Channel Close",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156038",
-      "summary": "CVE ID :CVE-2026-156038 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 17 minutes ago Description :The TSMF dynamic virtual channel in the FreeRDP client before 3.34.0 has a use-after-free because...",
+      "summary": "CVE ID :CVE-2026-156038 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 27 minutes ago Description :The TSMF dynamic virtual channel in the FreeRDP client before 3.34.0 has a use-after-free because...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:35+00:00"
     },
     {
       "title": "CVE-2026-156043 - AVideo before 29.11.0 Unauthenticated XSS via forged socket callbacks",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156043",
-      "summary": "CVE ID :CVE-2026-156043 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 17 minutes ago Description :AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping...",
+      "summary": "CVE ID :CVE-2026-156043 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 28 minutes ago Description :AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:29+00:00"
     },
     {
       "title": "CVE-2026-156044 - AVideo before 29.11.0 Cross-Site Scripting via forged YPTSocket live callbacks",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156044",
-      "summary": "CVE ID :CVE-2026-156044 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 17 minutes ago Description :AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients...",
+      "summary": "CVE ID :CVE-2026-156044 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 28 minutes ago Description :AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:28+00:00"
     },
     {
       "title": "CVE-2026-156054 - WWBN AVideo before 29.11.0 Stored XSS via Live Restream Logs logFile",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156054",
-      "summary": "CVE ID :CVE-2026-156054 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 18 minutes ago Description :WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin...",
+      "summary": "CVE ID :CVE-2026-156054 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 28 minutes ago Description :WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:17+00:00"
     },
     {
       "title": "CVE-2026-156059 - Parse Server 9.12.0-alpha.9 Denial of Service via Large Query Conditions",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156059",
-      "summary": "CVE ID :CVE-2026-156059 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 18 minutes ago Description :Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic...",
+      "summary": "CVE ID :CVE-2026-156059 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 28 minutes ago Description :Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:11+00:00"
     },
     {
       "title": "CVE-2026-156062 - Craft CMS 5.0.0 before 5.12.0 Inactive Account Manipulation via users/save-user",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156062",
-      "summary": "CVE ID :CVE-2026-156062 Published : Dec. 19, 2026, 3:22 p.m. | 2 hours, 18 minutes ago Description :Craft CMS from 5.0.0 before 5.12.0 contains an improper authorization vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-156062 Published : Dec. 19, 2026, 3:22 p.m. | 4 hours, 28 minutes ago Description :Craft CMS from 5.0.0 before 5.12.0 contains an improper authorization vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:22:09+00:00"
     },
     {
       "title": "CVE-2026-156078 - SiYuan before 3.9.0 Stored XSS via Database Date Rollups",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156078",
-      "summary": "CVE ID :CVE-2026-156078 Published : Dec. 19, 2026, 3:21 p.m. | 2 hours, 18 minutes ago Description :SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to...",
+      "summary": "CVE ID :CVE-2026-156078 Published : Dec. 19, 2026, 3:21 p.m. | 4 hours, 28 minutes ago Description :SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:21:52+00:00"
     },
     {
       "title": "CVE-2026-156079 - SiYuan before 3.9.0 Stored XSS via Database Calculation Footers",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156079",
-      "summary": "CVE ID :CVE-2026-156079 Published : Dec. 19, 2026, 3:21 p.m. | 2 hours, 18 minutes ago Description :SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to...",
+      "summary": "CVE ID :CVE-2026-156079 Published : Dec. 19, 2026, 3:21 p.m. | 4 hours, 28 minutes ago Description :SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:21:50+00:00"
     },
     {
       "title": "CVE-2026-156080 - SiYuan before 3.9.0 Stored XSS via Database Number Fields",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156080",
-      "summary": "CVE ID :CVE-2026-156080 Published : Dec. 19, 2026, 3:21 p.m. | 2 hours, 18 minutes ago Description :SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to...",
+      "summary": "CVE ID :CVE-2026-156080 Published : Dec. 19, 2026, 3:21 p.m. | 4 hours, 28 minutes ago Description :SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:21:49+00:00"
     },
     {
       "title": "CVE-2026-156091 - Grav API Plugin before 1.1.31 Privilege Escalation via Invitation Token Disclosure",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156091",
-      "summary": "CVE ID :CVE-2026-156091 Published : Dec. 19, 2026, 3:21 p.m. | 2 hours, 18 minutes ago Description :Grav API plugin before 1.1.31 contains a privilege escalation vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-156091 Published : Dec. 19, 2026, 3:21 p.m. | 4 hours, 28 minutes ago Description :Grav API plugin before 1.1.31 contains a privilege escalation vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:21:37+00:00"
     },
     {
       "title": "CVE-2026-156092 - OpenRemote or-dashboard-builder before 1.35.1 Stored XSS via screen preset displayName",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156092",
-      "summary": "CVE ID :CVE-2026-156092 Published : Dec. 19, 2026, 3:21 p.m. | 2 hours, 18 minutes ago Description :OpenRemote or-dashboard-builder before 1.35.1, as used in OpenRemote Manager, renders the dashboard...",
+      "summary": "CVE ID :CVE-2026-156092 Published : Dec. 19, 2026, 3:21 p.m. | 4 hours, 28 minutes ago Description :OpenRemote or-dashboard-builder before 1.35.1, as used in OpenRemote Manager, renders the dashboard...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:21:36+00:00"
     },
     {
       "title": "CVE-2026-156094 - JupyterLab 3.0.0 before 4.6.7 XSS via Settings Prefix or Translations",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156094",
-      "summary": "CVE ID :CVE-2026-156094 Published : Dec. 19, 2026, 3:21 p.m. | 2 hours, 18 minutes ago Description :JupyterLab 3.0.0 before 4.6.7 and 4.7.0 pre-releases before 4.7.0rc0, and Jupyter Notebook 7.0.0...",
+      "summary": "CVE ID :CVE-2026-156094 Published : Dec. 19, 2026, 3:21 p.m. | 4 hours, 28 minutes ago Description :JupyterLab 3.0.0 before 4.6.7 and 4.7.0 pre-releases before 4.7.0rc0, and Jupyter Notebook 7.0.0...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:21:34+00:00"
     },
     {
       "title": "CVE-2026-156098 - JupyterLab from 4.0.0a25 before 4.6.7 XSS via Table of Contents base_numbering",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156098",
-      "summary": "CVE ID :CVE-2026-156098 Published : Dec. 19, 2026, 3:21 p.m. | 2 hours, 18 minutes ago Description :JupyterLab 4.0.0a25 before 4.6.7 and 4.7.0a0 before 4.7.0b3, and Jupyter Notebook 7.0.0 before...",
+      "summary": "CVE ID :CVE-2026-156098 Published : Dec. 19, 2026, 3:21 p.m. | 4 hours, 29 minutes ago Description :JupyterLab 4.0.0a25 before 4.6.7 and 4.7.0a0 before 4.7.0b3, and Jupyter Notebook 7.0.0 before...",
       "source": "CVE Feed",
       "published": "2026-12-19T15:21:29+00:00"
     },
     {
-      "title": "CVE-2026-156100 - JupyterLab 4.4.0 before 4.6.7 Settings Import Hides Code-Running Key Bindings",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156100",
-      "summary": "CVE ID :CVE-2026-156100 Published : Dec. 19, 2026, 3:21 p.m. | 2 hours, 18 minutes ago Description :The Settings Editor import in JupyterLab 4.4.0 before 4.6.7 and 4.7.0 pre-releases before 4.7.0rc0...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:21:27+00:00"
-    },
-    {
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "source": "BleepingComputer",
       "published": "2026-12-19T15:17:34+00:00"
+    },
+    {
+      "title": "CISA KEV Weekly Briefing 2026: Week 51",
+      "link": "https://thecyberthrone.in/2026/12/19/cisa-kev-weekly-briefing-2026-week-51/",
+      "summary": "CISA KEV Weekly Briefing 2026: Week 51 The exploitation landscape continues to expandDecember is turning out to be anything but a quiet month for vulnerability management teams.Vulnerability...",
+      "source": "CVE Newsroom",
+      "published": "2026-12-19T14:34:13+00:00"
     },
     {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -207,8 +214,8 @@
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result...",
-      "source": "The Hacker News",
+      "summary": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test...",
+      "source": "CVE Newsroom",
       "published": "2026-12-19T07:23:54+00:00"
     },
     {
@@ -221,8 +228,8 @@
     {
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager...",
-      "source": "The Hacker News",
+      "summary": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security...",
+      "source": "CVE Newsroom",
       "published": "2026-12-19T06:49:06+00:00"
     },
     {
@@ -291,8 +298,8 @@
     {
       "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening...",
-      "source": "The Hacker News",
+      "summary": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T17:44:35+00:00"
     },
     {
@@ -389,8 +396,8 @@
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the...",
-      "source": "The Hacker News",
+      "summary": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T12:02:23+00:00"
     },
     {
@@ -438,8 +445,8 @@
     {
       "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
       "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
-      "source": "The Hacker News",
+      "summary": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0 The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T11:13:35+00:00"
     },
     {
@@ -487,8 +494,8 @@
     {
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
       "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known...",
-      "source": "The Hacker News",
+      "summary": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T08:56:08+00:00"
     },
     {
@@ -515,29 +522,29 @@
     {
       "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are...",
-      "source": "The Hacker News",
+      "summary": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\"...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T06:00:54+00:00"
     },
     {
       "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
       "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked...",
-      "source": "The Hacker News",
+      "summary": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T05:21:43+00:00"
     },
     {
       "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
       "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability...",
-      "source": "The Hacker News",
+      "summary": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T05:21:26+00:00"
     },
     {
       "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that...",
-      "source": "The Hacker News",
+      "summary": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T05:18:19+00:00"
     },
     {
@@ -571,8 +578,8 @@
     {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by...",
-      "source": "The Hacker News",
+      "summary": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an...",
+      "source": "CVE Newsroom",
       "published": "2026-12-17T19:48:21+00:00"
     },
     {
@@ -585,8 +592,8 @@
     {
       "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
       "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI...",
-      "source": "The Hacker News",
+      "summary": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories How much work does a hacker actually have to do these days? Less than you might think. Taking over...",
+      "source": "CVE Newsroom",
       "published": "2026-12-17T18:55:47+00:00"
     },
     {
@@ -613,8 +620,8 @@
     {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and...",
-      "source": "The Hacker News",
+      "summary": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module The PHP development team has fixed 15 security flaws across all supported versions of the language...",
+      "source": "CVE Newsroom",
       "published": "2026-12-17T14:55:00+00:00"
     },
     {
@@ -634,8 +641,8 @@
     {
       "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
       "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the...",
-      "source": "The Hacker News",
+      "summary": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests A friend request that the recipient never accepted was enough to allow an attacker to run code inside...",
+      "source": "CVE Newsroom",
       "published": "2026-12-17T13:51:19+00:00"
     },
     {
@@ -753,8 +760,8 @@
     {
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
       "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for...",
-      "source": "The Hacker News",
+      "summary": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17 The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical...",
+      "source": "CVE Newsroom",
       "published": "2026-12-17T08:47:35+00:00"
     },
     {
@@ -917,13 +924,6 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities...",
       "source": "The Hacker News",
       "published": "2026-12-16T05:46:48+00:00"
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks...",
-      "source": "Krebs on Security",
-      "published": "2026-12-16T03:00:29+00:00"
     },
     {
       "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
@@ -1178,13 +1178,6 @@
       "published": "2026-12-11T18:24:17+00:00"
     },
     {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its...",
-      "source": "Krebs on Security",
-      "published": "2026-12-11T13:07:34+00:00"
-    },
-    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
       "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
@@ -1253,13 +1246,6 @@
       "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
       "source": "Dark Reading",
       "published": "2026-12-09T02:00:00+00:00"
-    },
-    {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that...",
-      "source": "Krebs on Security",
-      "published": "2026-12-09T00:42:14+00:00"
     },
     {
       "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
@@ -1372,34 +1358,6 @@
       "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
       "source": "Dark Reading",
       "published": "2026-12-03T22:51:31+00:00"
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital...",
-      "source": "Krebs on Security",
-      "published": "2026-12-02T15:17:48+00:00"
-    },
-    {
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been...",
-      "source": "Krebs on Security",
-      "published": "2026-11-21T00:36:39+00:00"
-    },
-    {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that...",
-      "source": "Krebs on Security",
-      "published": "2026-11-18T02:52:04+00:00"
-    },
-    {
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers...",
-      "source": "Krebs on Security",
-      "published": "2026-11-11T18:06:01+00:00"
     }
   ]
 }
