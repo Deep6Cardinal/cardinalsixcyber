@@ -1,117 +1,194 @@
 {
-  "last_updated": "2026-12-20T07:23:37.276440+00:00",
+  "last_updated": "2026-12-20T13:56:50.396814+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-156191 - Symetrix Edge Audio DSP arc_mix_cgi IsUserAuthenticated stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156191",
+      "summary": "CVE ID :CVE-2026-156191 Published : Dec. 20, 2026, 11:45 a.m. | 18 minutes ago Description :A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T11:45:09+00:00"
+    },
+    {
+      "title": "CVE-2026-156190 - Symetrix Edge Audio DSP arc_mix_cgi os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156190",
+      "summary": "CVE ID :CVE-2026-156190 Published : Dec. 20, 2026, 11:30 a.m. | 33 minutes ago Description :A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T11:30:10+00:00"
+    },
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm...",
+      "source": "SecurityWeek",
+      "published": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-152457 - WordPress WZ Followed Posts - Display what visitors are reading plugin < 3.4.6 - PHP Object Injection vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152457",
+      "summary": "CVE ID :CVE-2026-152457 Published : Dec. 20, 2026, 10 a.m. | 2 hours, 3 minutes ago Description :Deserialization of Untrusted Data vulnerability in WebberZone WZ Followed Posts - Display what...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T10:00:15+00:00"
+    },
+    {
+      "title": "CVE-2026-152464 - WordPress KiviCare plugin < 4.5.7 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152464",
+      "summary": "CVE ID :CVE-2026-152464 Published : Dec. 20, 2026, 10 a.m. | 2 hours, 3 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Iqonic Design KiviCare...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T10:00:14+00:00"
+    },
+    {
+      "title": "CVE-2026-152428 - WordPress MailerPress plugin < 2.2.4 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152428",
+      "summary": "CVE ID :CVE-2026-152428 Published : Dec. 20, 2026, 10 a.m. | 2 hours, 3 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in MailerPress Team MailerPress mailerpress allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T10:00:14+00:00"
+    },
+    {
+      "title": "CVE-2026-155991 - Linksys MR6350 Firmware Update fwcc verify_linksys_header signature verification",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155991",
+      "summary": "CVE ID :CVE-2026-155991 Published : Dec. 20, 2026, 9:30 a.m. | 2 hours, 33 minutes ago Description :A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vulnerability...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T09:30:11+00:00"
+    },
+    {
+      "title": "CVE-2026-155990 - Linksys MR6350 JNAP btsmartconnect BTRequestGetSmartConnectStatus os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155990",
+      "summary": "CVE ID :CVE-2026-155990 Published : Dec. 20, 2026, 9:15 a.m. | 2 hours, 48 minutes ago Description :A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T09:15:09+00:00"
+    },
+    {
+      "title": "CVE-2026-152395 - WordPress Magazine Blocks plugin < 1.8.13 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152395",
+      "summary": "CVE ID :CVE-2026-152395 Published : Dec. 20, 2026, 9:09 a.m. | 2 hours, 53 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in ThemeGrill Magazine Blocks magazine-blocks...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T09:09:36+00:00"
+    },
+    {
+      "title": "CVE-2026-152427 - WordPress Best Payments Plugin for WP plugin < 4.6.30 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152427",
+      "summary": "CVE ID :CVE-2026-152427 Published : Dec. 20, 2026, 9:09 a.m. | 2 hours, 53 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in WPManageNinja Best Payments Plugin for WP...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T09:09:35+00:00"
+    },
+    {
+      "title": "CVE-2026-155989 - Linksys MR6350 sct_server os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155989",
+      "summary": "CVE ID :CVE-2026-155989 Published : Dec. 20, 2026, 9 a.m. | 3 hours, 3 minutes ago Description :A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts an unknown...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T09:00:14+00:00"
+    },
+    {
+      "title": "CVE-2026-155988 - Linksys MR6350 offline-notifier.cron os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155988",
+      "summary": "CVE ID :CVE-2026-155988 Published : Dec. 20, 2026, 8:45 a.m. | 3 hours, 18 minutes ago Description :A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943. This affects an unknown...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T08:45:10+00:00"
+    },
+    {
+      "title": "CVE-2026-150906 - WordPress Category Discount Woocommerce plugin < 5.20 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150906",
+      "summary": "CVE ID :CVE-2026-150906 Published : Dec. 20, 2026, 8 a.m. | 4 hours, 3 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Vidish Category Discount Woocommerce...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T08:00:23+00:00"
+    },
+    {
+      "title": "CVE-2026-155984 - TRENDnet TEW-921DAP ssi missing authentication",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155984",
+      "summary": "CVE ID :CVE-2026-155984 Published : Dec. 20, 2026, 7:45 a.m. | 4 hours, 18 minutes ago Description :A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerability...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T07:45:07+00:00"
+    },
+    {
+      "title": "CVE-2026-155983 - TRENDnet TEW-921DAP JSON Dispatcher get_func.lua cloud_user_list_add missing authentication",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155983",
+      "summary": "CVE ID :CVE-2026-155983 Published : Dec. 20, 2026, 7:30 a.m. | 4 hours, 33 minutes ago Description :A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T07:30:12+00:00"
+    },
+    {
+      "title": "CVE-2026-155981 - TRENDnet TEW-921DAP get_func.lua download_pic os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155981",
+      "summary": "CVE ID :CVE-2026-155981 Published : Dec. 20, 2026, 7 a.m. | 5 hours, 3 minutes ago Description :A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T07:00:13+00:00"
+    },
+    {
+      "title": "CVE-2026-155980 - TRENDnet TEW-921DAP ezmesh_connect.lua handle_request os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155980",
+      "summary": "CVE ID :CVE-2026-155980 Published : Dec. 20, 2026, 6:45 a.m. | 5 hours, 18 minutes ago Description :A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T06:45:08+00:00"
+    },
+    {
+      "title": "TheCyberThrone Year End Chronicles- Microsoft Patch Tuesday 2026",
+      "link": "https://thecyberthrone.in/2026/12/20/thecyberthrone-year-end-chronicles-microsoft-patch-tuesday-2026/",
+      "summary": "TheCyberThrone Year End Chronicles- Microsoft Patch Tuesday 2026 12 months of security updates, a surge in vulnerability disclosures, exploited zero-days and an increasingly demanding remediation...",
+      "source": "CVE Newsroom",
+      "published": "2026-12-20T06:44:22+00:00"
+    },
     {
       "title": "CVE-2026-155971 - EIPStackGroup OpENer encap.c RemoveSocketTimerFromList infinite loop",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-155971",
-      "summary": "CVE ID :CVE-2026-155971 Published : Dec. 20, 2026, 4 a.m. | 2 hours, 41 minutes ago Description :A vulnerability was determined in EIPStackGroup OpENer 2.1.0/2.2.0/2.2.1/2.3. Affected by this issue...",
+      "summary": "CVE ID :CVE-2026-155971 Published : Dec. 20, 2026, 4 a.m. | 8 hours, 3 minutes ago Description :A vulnerability was determined in EIPStackGroup OpENer 2.1.0/2.2.0/2.2.1/2.3. Affected by this issue is...",
       "source": "CVE Feed",
       "published": "2026-12-20T04:00:14+00:00"
     },
     {
       "title": "CVE-2026-155970 - MitraStar GPT-2741GNAC minihttpd_root mhs_diagnose.cgi os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-155970",
-      "summary": "CVE ID :CVE-2026-155970 Published : Dec. 20, 2026, 3:15 a.m. | 3 hours, 26 minutes ago Description :A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this...",
+      "summary": "CVE ID :CVE-2026-155970 Published : Dec. 20, 2026, 3:15 a.m. | 8 hours, 48 minutes ago Description :A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this...",
       "source": "CVE Feed",
       "published": "2026-12-20T03:15:11+00:00"
     },
     {
       "title": "CVE-2026-155969 - DrayTek Vigor2960 Switch Management mainfunction.cgi setSWMOption command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-155969",
-      "summary": "CVE ID :CVE-2026-155969 Published : Dec. 20, 2026, 3 a.m. | 3 hours, 41 minutes ago Description :A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setSWMOption of...",
+      "summary": "CVE ID :CVE-2026-155969 Published : Dec. 20, 2026, 3 a.m. | 9 hours, 3 minutes ago Description :A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setSWMOption of...",
       "source": "CVE Feed",
       "published": "2026-12-20T03:00:14+00:00"
     },
     {
       "title": "CVE-2026-155968 - DrayTek Vigor2960 mainfunction.cgi delete_wlan_profile os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-155968",
-      "summary": "CVE ID :CVE-2026-155968 Published : Dec. 20, 2026, 2:45 a.m. | 3 hours, 56 minutes ago Description :A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_profile...",
+      "summary": "CVE ID :CVE-2026-155968 Published : Dec. 20, 2026, 2:45 a.m. | 9 hours, 18 minutes ago Description :A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_profile...",
       "source": "CVE Feed",
       "published": "2026-12-20T02:45:10+00:00"
     },
     {
       "title": "CVE-2026-155967 - DrayTek Vigor2960 AP Map Deletion mainfunction.cgi delete_map_profile os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-155967",
-      "summary": "CVE ID :CVE-2026-155967 Published : Dec. 20, 2026, 2:15 a.m. | 4 hours, 26 minutes ago Description :A vulnerability was detected in DrayTek Vigor2960 1.5.1.6. This affects the function...",
+      "summary": "CVE ID :CVE-2026-155967 Published : Dec. 20, 2026, 2:15 a.m. | 9 hours, 48 minutes ago Description :A vulnerability was detected in DrayTek Vigor2960 1.5.1.6. This affects the function...",
       "source": "CVE Feed",
       "published": "2026-12-20T02:15:11+00:00"
     },
     {
       "title": "CVE-2026-155966 - DrayTek Vigor2960 mainfunction.cgi set_ap_map_config os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-155966",
-      "summary": "CVE ID :CVE-2026-155966 Published : Dec. 20, 2026, 1:45 a.m. | 4 hours, 56 minutes ago Description :A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element...",
+      "summary": "CVE ID :CVE-2026-155966 Published : Dec. 20, 2026, 1:45 a.m. | 10 hours, 18 minutes ago Description :A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted...",
       "source": "CVE Feed",
       "published": "2026-12-20T01:45:12+00:00"
     },
     {
       "title": "CVE-2026-150192 - wolfSSL_clear() issue with ephemeral-key flag reset",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-150192",
-      "summary": "CVE ID :CVE-2026-150192 Published : Dec. 19, 2026, 9:46 p.m. | 8 hours, 54 minutes ago Description :Affected versions: wolfSSL 5.9.4 and wolfSSL 5.9.2. These are the current stable release and the...",
+      "summary": "CVE ID :CVE-2026-150192 Published : Dec. 19, 2026, 9:46 p.m. | 14 hours, 16 minutes ago Description :Affected versions: wolfSSL 5.9.4 and wolfSSL 5.9.2. These are the current stable release and the...",
       "source": "CVE Feed",
       "published": "2026-12-19T21:46:50+00:00"
     },
     {
       "title": "CVE-2026-150191 - wolfSSL_X509_verify_cert() stale temporary CA",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-150191",
-      "summary": "CVE ID :CVE-2026-150191 Published : Dec. 19, 2026, 9:42 p.m. | 8 hours, 58 minutes ago Description :`wolfSSL_X509_verify_cert()` loads each candidate issuer as a temporary CA and then checks the link...",
+      "summary": "CVE ID :CVE-2026-150191 Published : Dec. 19, 2026, 9:42 p.m. | 14 hours, 20 minutes ago Description :`wolfSSL_X509_verify_cert()` loads each candidate issuer as a temporary CA and then checks the...",
       "source": "CVE Feed",
       "published": "2026-12-19T21:42:41+00:00"
     },
     {
       "title": "CVE-2026-152407 - WordPress XStore theme < 9.7.12 - SQL Injection vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-152407",
-      "summary": "CVE ID :CVE-2026-152407 Published : Dec. 19, 2026, 6:14 p.m. | 12 hours, 27 minutes ago Description :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability...",
+      "summary": "CVE ID :CVE-2026-152407 Published : Dec. 19, 2026, 6:14 p.m. | 17 hours, 49 minutes ago Description :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability...",
       "source": "CVE Feed",
       "published": "2026-12-19T18:14:05+00:00"
-    },
-    {
-      "title": "CVE-2026-155441 - MIT Kerberos 5 kadmind Invalid Pointer Free Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155441",
-      "summary": "CVE ID :CVE-2026-155441 Published : Dec. 19, 2026, 4:48 p.m. | 13 hours, 53 minutes ago Description :In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T16:48:22+00:00"
-    },
-    {
-      "title": "CVE-2026-125930 - Quay: red hat quay: scoped credentials gain full account rights over /v1 through a signed grant",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-125930",
-      "summary": "CVE ID :CVE-2026-125930 Published : Dec. 19, 2026, 4:43 p.m. | 13 hours, 58 minutes ago Description :A flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API carries...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T16:43:12+00:00"
-    },
-    {
-      "title": "CVE-2026-85472 - Quay: quay: second-order ssrf and credential disclosure via www-authenticate realm follow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-85472",
-      "summary": "CVE ID :CVE-2026-85472 Published : Dec. 19, 2026, 4:43 p.m. | 13 hours, 58 minutes ago Description :A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T16:43:10+00:00"
-    },
-    {
-      "title": "CVE-2026-125931 - Quay: red hat quay: scoped credentials can authorise an oauth application for any scope",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-125931",
-      "summary": "CVE ID :CVE-2026-125931 Published : Dec. 19, 2026, 4:42 p.m. | 13 hours, 58 minutes ago Description :A flaw was found in Red Hat Quay. The OAuth application authorization endpoint does not compare...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T16:42:52+00:00"
-    },
-    {
-      "title": "CVE-2026-85462 - Quay-operator: quay-operator: cluster-wide wildcard verbs on secrets, pods, serviceaccounts, roles/rolebindings via olm allnamespaces install",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-85462",
-      "summary": "CVE ID :CVE-2026-85462 Published : Dec. 19, 2026, 4:38 p.m. | 14 hours, 3 minutes ago Description :A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T16:38:12+00:00"
-    },
-    {
-      "title": "CVE-2026-156210 - ProSpamFilter DirectAdmin add-on SUID helper local privilege escalation",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156210",
-      "summary": "CVE ID :CVE-2026-156210 Published : Dec. 19, 2026, 3:46 p.m. | 14 hours, 54 minutes ago Description :The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:46:48+00:00"
-    },
-    {
-      "title": "CVE-2026-156209 - ProSpamFilter cPanel add-on SUID helper local privilege escalation",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156209",
-      "summary": "CVE ID :CVE-2026-156209 Published : Dec. 19, 2026, 3:46 p.m. | 14 hours, 54 minutes ago Description :The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:46:44+00:00"
     },
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -119,69 +196,6 @@
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's...",
       "source": "BleepingComputer",
       "published": "2026-12-19T15:26:32+00:00"
-    },
-    {
-      "title": "CVE-2026-91974 - Xen Orchestra before 0.53.0 Unauthenticated RCE via /api/updater WebSocket",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-91974",
-      "summary": "CVE ID :CVE-2026-91974 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 18 minutes ago Description :xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:58+00:00"
-    },
-    {
-      "title": "CVE-2026-91975 - Xen Orchestra before 0.53.0 Cleartext xoa SSH Password Exposure via XenStore",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-91975",
-      "summary": "CVE ID :CVE-2026-91975 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 18 minutes ago Description :xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:57+00:00"
-    },
-    {
-      "title": "CVE-2026-91976 - Xen Orchestra xo-server-auth-ldap before 0.10.14 LDAP Authentication Bypass via session.signIn",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-91976",
-      "summary": "CVE ID :CVE-2026-91976 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 18 minutes ago Description :Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:56+00:00"
-    },
-    {
-      "title": "CVE-2026-156035 - FreeRDP before 3.34.0 Proxy Use-After-Free Race in rdpdr Channel Handling",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156035",
-      "summary": "CVE ID :CVE-2026-156035 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 19 minutes ago Description :FreeRDP before 3.34.0 contains a heap use-after-free race condition in freerdp-proxy's...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:38+00:00"
-    },
-    {
-      "title": "CVE-2026-156038 - FreeRDP before 3.34.0 Use-After-Free in TSMF Channel Close",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156038",
-      "summary": "CVE ID :CVE-2026-156038 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 19 minutes ago Description :The TSMF dynamic virtual channel in the FreeRDP client before 3.34.0 has a use-after-free because...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:35+00:00"
-    },
-    {
-      "title": "CVE-2026-156043 - AVideo before 29.11.0 Unauthenticated XSS via forged socket callbacks",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156043",
-      "summary": "CVE ID :CVE-2026-156043 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 19 minutes ago Description :AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:29+00:00"
-    },
-    {
-      "title": "CVE-2026-156044 - AVideo before 29.11.0 Cross-Site Scripting via forged YPTSocket live callbacks",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156044",
-      "summary": "CVE ID :CVE-2026-156044 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 19 minutes ago Description :AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:28+00:00"
-    },
-    {
-      "title": "CVE-2026-156054 - WWBN AVideo before 29.11.0 Stored XSS via Live Restream Logs logFile",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156054",
-      "summary": "CVE ID :CVE-2026-156054 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 19 minutes ago Description :WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:17+00:00"
-    },
-    {
-      "title": "CVE-2026-156059 - Parse Server 9.12.0-alpha.9 Denial of Service via Large Query Conditions",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156059",
-      "summary": "CVE ID :CVE-2026-156059 Published : Dec. 19, 2026, 3:22 p.m. | 15 hours, 19 minutes ago Description :Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic...",
-      "source": "CVE Feed",
-      "published": "2026-12-19T15:22:11+00:00"
     },
     {
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -485,13 +499,6 @@
       "published": "2026-12-18T09:12:30+00:00"
     },
     {
-      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-      "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After...",
-      "source": "SecurityWeek",
-      "published": "2026-12-18T09:06:31+00:00"
-    },
-    {
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
       "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
       "summary": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping...",
@@ -760,8 +767,8 @@
     {
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
       "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17 The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical...",
-      "source": "CVE Newsroom",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for...",
+      "source": "The Hacker News",
       "published": "2026-12-17T08:47:35+00:00"
     },
     {
@@ -1393,13 +1400,6 @@
       "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been...",
       "source": "Krebs on Security",
       "published": "2026-11-21T00:36:39+00:00"
-    },
-    {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that...",
-      "source": "Krebs on Security",
-      "published": "2026-11-18T02:52:04+00:00"
     }
   ]
 }
