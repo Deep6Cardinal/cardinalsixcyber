@@ -1,26 +1,180 @@
 {
-  "last_updated": "2026-12-20T18:06:27.341352+00:00",
+  "last_updated": "2026-12-20T22:57:51.342614+00:00",
   "articles": [
     {
-      "title": "CVE-2026-154918 - Eclipse iceoryx-gateway-dds Out-of-Bounds Read Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-154918",
-      "summary": "CVE ID :CVE-2026-154918 Published : Dec. 20, 2026, 5:53 p.m. | 12 minutes ago Description :In the Eclipse iceoryx-gateway-dds repository (main), DDS->iceoryx data readers access the 4-element...",
+      "title": "CVE-2026-156239 - Linksys Velop LN1100 JNAP Action run_central.sh BTRequestGetSmartConnectStatus os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156239",
+      "summary": "CVE ID :CVE-2026-156239 Published : Dec. 20, 2026, 10 p.m. | 21 minutes ago Description :A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted element is the function...",
       "source": "CVE Feed",
-      "published": "2026-12-20T17:53:55+00:00"
+      "published": "2026-12-20T22:00:17+00:00"
     },
     {
-      "title": "CVE-2026-156219 - Linksys WRT320N Single Port Forwarding Validator apply.cgi validate_forward_single buffer overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156219",
-      "summary": "CVE ID :CVE-2026-156219 Published : Dec. 20, 2026, 5:15 p.m. | 51 minutes ago Description :A flaw has been found in Linksys WRT320N 1.0.05.002. This affects the function validate_forward_single of...",
+      "title": "CVE-2026-156238 - Linksys Velop LN1100 SmartConnect libolympus_api.so Ol_SetSmartConnectServer os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156238",
+      "summary": "CVE ID :CVE-2026-156238 Published : Dec. 20, 2026, 9:45 p.m. | 36 minutes ago Description :A vulnerability was found in Linksys Velop LN1100 1.0.9.216616. The affected element is the function...",
       "source": "CVE Feed",
-      "published": "2026-12-20T17:15:12+00:00"
+      "published": "2026-12-20T21:45:09+00:00"
     },
     {
-      "title": "CVE-2026-156218 - Linksys WRT320N httpd get_merge_ipaddr stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156218",
-      "summary": "CVE ID :CVE-2026-156218 Published : Dec. 20, 2026, 5 p.m. | 1 hour, 6 minutes ago Description :A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function...",
+      "title": "CVE-2026-21207 - Samsung Reminder Improper Access Control Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-21207",
+      "summary": "CVE ID :CVE-2026-21207 Published : Dec. 20, 2026, 9:29 p.m. | 52 minutes ago Description :Improper access control in Reminder prior to version 12.5.06.1 in Android 14, 12.6.03.1 in Android 15...",
       "source": "CVE Feed",
-      "published": "2026-12-20T17:00:13+00:00"
+      "published": "2026-12-20T21:29:06+00:00"
+    },
+    {
+      "title": "CVE-2026-21199 - Fingerprint Trustlet Time-of-Check Time-of-Use Race Condition",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-21199",
+      "summary": "CVE ID :CVE-2026-21199 Published : Dec. 20, 2026, 9:29 p.m. | 52 minutes ago Description :Time-of-check time-of-use (TOCTOU) race condition in Fingerprint trustlet prior to SMR Dec-2026 Release 1...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:29:05+00:00"
+    },
+    {
+      "title": "CVE-2026-21198 - SCameraService Stack-Based Buffer Overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-21198",
+      "summary": "CVE ID :CVE-2026-21198 Published : Dec. 20, 2026, 9:29 p.m. | 52 minutes ago Description :Stack-based buffer overflow in SCameraService prior to SMR Dec-2026 Release 1 allows local attackers to...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:29:05+00:00"
+    },
+    {
+      "title": "CVE-2026-21190 - libimagecodec Heap-Based Buffer Overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-21190",
+      "summary": "CVE ID :CVE-2026-21190 Published : Dec. 20, 2026, 9:29 p.m. | 52 minutes ago Description :Heap-based buffer overflow in libimagecodec.quram.so prior to SMR Dec-2026 Release 1 allows local attackers...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:29:04+00:00"
+    },
+    {
+      "title": "CVE-2026-18088 - IBM Financial Transaction Manager (FTM) Cross-Site Scripting",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-18088",
+      "summary": "CVE ID :CVE-2026-18088 Published : Dec. 20, 2026, 9:22 p.m. | 59 minutes ago Description :IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:22:27+00:00"
+    },
+    {
+      "title": "CVE-2026-156210 - ProSpamFilter DirectAdmin add-on SUID helper local privilege escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156210",
+      "summary": "CVE ID :CVE-2026-156210 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:19+00:00"
+    },
+    {
+      "title": "CVE-2026-156209 - ProSpamFilter cPanel add-on SUID helper local privilege escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156209",
+      "summary": "CVE ID :CVE-2026-156209 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:19+00:00"
+    },
+    {
+      "title": "CVE-2026-156192 - Symetrix Edge Audio DSP arc_mix_cgi/arc_web_cgi/dialer_cgi IsUserAuthenticated improper authentication",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156192",
+      "summary": "CVE ID :CVE-2026-156192 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:18+00:00"
+    },
+    {
+      "title": "CVE-2026-156191 - Symetrix Edge Audio DSP arc_mix_cgi IsUserAuthenticated stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156191",
+      "summary": "CVE ID :CVE-2026-156191 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:18+00:00"
+    },
+    {
+      "title": "CVE-2026-156190 - Symetrix Edge Audio DSP arc_mix_cgi os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156190",
+      "summary": "CVE ID :CVE-2026-156190 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:18+00:00"
+    },
+    {
+      "title": "CVE-2026-156181 - BerriAI LiteLLM 1.87.0 before 1.108.25 SSRF via /v1beta/agents Routes",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156181",
+      "summary": "CVE ID :CVE-2026-156181 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:18+00:00"
+    },
+    {
+      "title": "CVE-2026-156180 - web-token jwt-framework from 4.2.7 before 4.2.10 ECDH-SS Token Forgery via RSA Key",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156180",
+      "summary": "CVE ID :CVE-2026-156180 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :web-token jwt-framework (and jwt-library) 4.2.7 before 4.2.10 and 4.3.0 before 4.3.1 do not check the...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:17+00:00"
+    },
+    {
+      "title": "CVE-2026-156179 - web-token jwt-framework before 4.2.10 DoS via JWE Shared Header Hash Collisions",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156179",
+      "summary": "CVE ID :CVE-2026-156179 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :web-token jwt-framework and jwt-library before 4.2.10 and 4.3.x before 4.3.1 contain a denial of...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:17+00:00"
+    },
+    {
+      "title": "CVE-2026-156175 - Wasmtime before 51.0.1 Spectre Data Disclosure via memory.copy and memory.fill",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156175",
+      "summary": "CVE ID :CVE-2026-156175 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 lacks...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:16+00:00"
+    },
+    {
+      "title": "CVE-2026-156171 - Wasmtime before 51.0.1 Fuel Metering Bypass via Cranelift LICM",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156171",
+      "summary": "CVE ID :CVE-2026-156171 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 has a...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:16+00:00"
+    },
+    {
+      "title": "CVE-2026-156161 - Coder from 2.39.0 before 2.39.5 Race Condition via /api/v2/users/first",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156161",
+      "summary": "CVE ID :CVE-2026-156161 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :Coder before 2.29.30, 2.30.0 before 2.34.22, 2.35.0 before 2.37.15, 2.38.0 before 2.38.11, and 2.39.0...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:13+00:00"
+    },
+    {
+      "title": "CVE-2026-156145 - Snipe-IT 6.0.0 before 8.8.1 Authentication Bypass via SCIM Routes",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156145",
+      "summary": "CVE ID :CVE-2026-156145 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :Snipe-IT from 6.0.0 before 8.8.1 contains an authentication bypass vulnerability because the SCIM...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:10+00:00"
+    },
+    {
+      "title": "CVE-2026-156144 - Snipe-IT before 8.8.1 Custom CSS Sanitizer Bypass via image-set()",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156144",
+      "summary": "CVE ID :CVE-2026-156144 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in show_custom_css() that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:10+00:00"
+    },
+    {
+      "title": "CVE-2026-156138 - Snipe-IT before 8.8.1 Cross-User File Overwrite via Import Upload Storage Key",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156138",
+      "summary": "CVE ID :CVE-2026-156138 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :Snipe-IT before 8.8.1 contains a race condition vulnerability in POST /api/v1/imports that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:09+00:00"
+    },
+    {
+      "title": "CVE-2026-156125 - Snipe-IT before 8.8.1 Authentication Bypass via Remote User Header Spoofing",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156125",
+      "summary": "CVE ID :CVE-2026-156125 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:06+00:00"
+    },
+    {
+      "title": "CVE-2026-156112 - ToolJet before 4.0.6-LTS SSRF via Bracketed IPv6 Literals in validateUrlForSSRF",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156112",
+      "summary": "CVE ID :CVE-2026-156112 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validateUrlForSSRF...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:04+00:00"
+    },
+    {
+      "title": "CVE-2026-156111 - http4k-format-fory 6.58.0.0 before 6.65.0.0-ee Insecure Deserialization via autoBody",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156111",
+      "summary": "CVE ID :CVE-2026-156111 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :http4k-format-fory from 6.58.0.0 before 6.65.0.0-ee contains an insecure deserialization...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:04+00:00"
+    },
+    {
+      "title": "CVE-2026-156110 - Nodemailer 3.0.0 before 10.6.3 Information Disclosure via attachDataUrls Shared Attachments",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156110",
+      "summary": "CVE ID :CVE-2026-156110 Published : Dec. 20, 2026, 9:17 p.m. | 1 hour, 4 minutes ago Description :Nodemailer 3.0.0 before 10.6.3 shares default attachment arrays across messages by reference, so...",
+      "source": "CVE Feed",
+      "published": "2026-12-20T21:17:04+00:00"
     },
     {
       "title": "Senate approves FISA renewal, sending it to Trump",
@@ -30,13 +184,6 @@
       "published": "2026-12-20T16:43:00+00:00"
     },
     {
-      "title": "CVE-2026-156216 - D-Link DAP-2310 Web Backend atp ExeShell os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156216",
-      "summary": "CVE ID :CVE-2026-156216 Published : Dec. 20, 2026, 4:30 p.m. | 1 hour, 36 minutes ago Description :A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:30:10+00:00"
-    },
-    {
       "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
       "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
       "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
@@ -44,158 +191,11 @@
       "published": "2026-12-20T16:22:00+00:00"
     },
     {
-      "title": "CVE-2026-156215 - D-Link DIR-1260 anweb action_traceroute os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156215",
-      "summary": "CVE ID :CVE-2026-156215 Published : Dec. 20, 2026, 4:15 p.m. | 1 hour, 51 minutes ago Description :A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:15:11+00:00"
-    },
-    {
-      "title": "CVE-2026-156142 - Laminar before 0.3.5 Incorrect Authorization via Shared Evaluation SQL Fragments",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156142",
-      "summary": "CVE ID :CVE-2026-156142 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :Laminar before 0.3.5 contains an incorrect authorization vulnerability that allows unauthenticated...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:58+00:00"
-    },
-    {
-      "title": "CVE-2026-156183 - pypdf through 7.4.2 Memory Exhaustion via Retained Decoded Streams",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156183",
-      "summary": "CVE ID :CVE-2026-156183 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :pypdf through 7.4.2 contains an allocation without limits vulnerability that allows attackers to...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:56+00:00"
-    },
-    {
-      "title": "CVE-2026-156184 - Unstract before 0.207.0 Cross-Tenant Access via Default INTERNAL_SERVICE_API_KEY",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156184",
-      "summary": "CVE ID :CVE-2026-156184 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :Unstract before 0.207.0 uses a default INTERNAL_SERVICE_API_KEY that allows unauthenticated...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:55+00:00"
-    },
-    {
-      "title": "CVE-2026-156187 - Yaronf httpsign before 0.7.1 Content-Digest Validation Bypass via key and tr Parameters",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156187",
-      "summary": "CVE ID :CVE-2026-156187 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :Yaronf httpsign before 0.7.1 contains an integrity check validation bypass in WrapHandler and Client...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:52+00:00"
-    },
-    {
-      "title": "CVE-2026-156189 - ComfyUI-Manager 2.48.1 before 3.43.2 and 4.0 before 4.4.2 Missing Authentication via Credential Routes",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156189",
-      "summary": "CVE ID :CVE-2026-156189 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :ComfyUI-Manager 2.48.1 before 3.43.2 and 4.0 before 4.4.2 contains a missing authentication...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:50+00:00"
-    },
-    {
-      "title": "CVE-2026-156298 - Maxun 0.0.28 before 0.1.1 Missing Authentication via Playwright WebSocket Endpoint",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156298",
-      "summary": "CVE ID :CVE-2026-156298 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :Maxun 0.0.28 before 0.1.1 contains a missing authentication vulnerability in browser/server.ts that...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:40+00:00"
-    },
-    {
-      "title": "CVE-2026-156301 - HeadlessX before 2.2.0 Default Credentials via Exposed PostgreSQL and Redis",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156301",
-      "summary": "CVE ID :CVE-2026-156301 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:37+00:00"
-    },
-    {
-      "title": "CVE-2026-156302 - Securo 0.15.0 before 0.19.0 Stored XSS via Attachment Upload Content-Type",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156302",
-      "summary": "CVE ID :CVE-2026-156302 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :Securo 0.15.0 before 0.19.0 contains a stored cross-site scripting vulnerability because...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:36+00:00"
-    },
-    {
-      "title": "CVE-2026-156308 - go-mysql before 1.17.1 Uncaught Exception via Truncated Binary Result Row",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156308",
-      "summary": "CVE ID :CVE-2026-156308 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary in...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:29+00:00"
-    },
-    {
-      "title": "CVE-2026-156309 - OPC UA .NET Standard Stack before 1.5.378.210 DoS via Non-Activated Session Exhaustion",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156309",
-      "summary": "CVE ID :CVE-2026-156309 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :OPC UA .NET Standard Stack before 1.5.378.210 contains an allocation of resources without limits...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:28+00:00"
-    },
-    {
-      "title": "CVE-2026-156310 - Hyvor Blogs before 2.0.32 Server-Side Template Injection via Post code_head",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156310",
-      "summary": "CVE ID :CVE-2026-156310 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 51 minutes ago Description :Hyvor Blogs before 2.0.32 contains a server-side template injection vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:27+00:00"
-    },
-    {
-      "title": "CVE-2026-156316 - Floci 1.5.10 before 2.7.0 Docker Host Takeover via CodeBuild privilegedMode",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156316",
-      "summary": "CVE ID :CVE-2026-156316 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 52 minutes ago Description :Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:20+00:00"
-    },
-    {
-      "title": "CVE-2026-156317 - Floci 1.5.8 before 2.7.0 Host Filesystem Access via Lambda Hot-Reload S3Key",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156317",
-      "summary": "CVE ID :CVE-2026-156317 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 52 minutes ago Description :Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:19+00:00"
-    },
-    {
-      "title": "CVE-2026-156319 - Overwolf for Windows before 0.314.1.1 Local Privilege Escalation via Updater Service",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156319",
-      "summary": "CVE ID :CVE-2026-156319 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 52 minutes ago Description :Overwolf for Windows before 0.314.1.1 contains an insufficient verification of data authenticity...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:17+00:00"
-    },
-    {
-      "title": "CVE-2026-156320 - Portkey AI Gateway 1.8.3 through 1.15.2 Missing Authentication via /log/stream",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156320",
-      "summary": "CVE ID :CVE-2026-156320 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 52 minutes ago Description :Portkey AI Gateway 1.8.3 through 1.15.2 contains a missing authentication vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:15+00:00"
-    },
-    {
-      "title": "CVE-2026-156325 - Hashview through 0.8.2 OS Command Injection via Task Mask and Rule Fields",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156325",
-      "summary": "CVE ID :CVE-2026-156325 Published : Dec. 20, 2026, 4:14 p.m. | 1 hour, 52 minutes ago Description :Hashview through 0.8.2 contains an OS command injection vulnerability that allows authenticated...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T16:14:10+00:00"
-    },
-    {
-      "title": "CVE-2026-156212 - TOTOLINK A7100RU cstecgi.cgi setDiagnosisCfg stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156212",
-      "summary": "CVE ID :CVE-2026-156212 Published : Dec. 20, 2026, 3:30 p.m. | 2 hours, 36 minutes ago Description :A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T15:30:19+00:00"
-    },
-    {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United...",
       "source": "BleepingComputer",
       "published": "2026-12-20T15:26:44+00:00"
-    },
-    {
-      "title": "CVE-2026-156211 - TOTOLINK X5000R cstecgi.cgi improper authentication",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156211",
-      "summary": "CVE ID :CVE-2026-156211 Published : Dec. 20, 2026, 3:15 p.m. | 2 hours, 51 minutes ago Description :A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T15:15:16+00:00"
-    },
-    {
-      "title": "CVE-2026-156203 - jorisvink kore Worker Process Management worker.c worker_unlock null pointer dereference",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156203",
-      "summary": "CVE ID :CVE-2026-156203 Published : Dec. 20, 2026, 2:15 p.m. | 3 hours, 51 minutes ago Description :A flaw has been found in jorisvink kore up to 4.3.0. The affected element is the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T14:15:11+00:00"
-    },
-    {
-      "title": "CVE-2026-156197 - TOTOLINK N600R Validity_check setDiagnosisCfg os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156197",
-      "summary": "CVE ID :CVE-2026-156197 Published : Dec. 20, 2026, 12:45 p.m. | 5 hours, 21 minutes ago Description :A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the...",
-      "source": "CVE Feed",
-      "published": "2026-12-20T12:45:11+00:00"
     },
     {
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
