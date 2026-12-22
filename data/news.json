@@ -1,12 +1,215 @@
 {
-  "last_updated": "2026-12-21T20:37:12.783987+00:00",
+  "last_updated": "2026-12-22T02:57:00.115217+00:00",
   "articles": [
     {
-      "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155803",
-      "summary": "CVE ID :CVE-2026-155803 Published : Dec. 21, 2026, 7:32 p.m. | 32 minutes ago Description :Improper neutralization of special elements used in a template engine in the web application deployment tool...",
+      "title": "CVE-2026-156591 - D-Link DCS-1100/DCS-1130L Web infMain.sh doIt os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156591",
+      "summary": "CVE ID :CVE-2026-156591 Published : Dec. 22, 2026, 1:30 a.m. | 44 minutes ago Description :A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of...",
       "source": "CVE Feed",
-      "published": "2026-12-21T19:32:47+00:00"
+      "published": "2026-12-22T01:30:15+00:00"
+    },
+    {
+      "title": "CVE-2026-156589 - TRENDnet TV-IP751WIC lanconfig landap_authentication stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156589",
+      "summary": "CVE ID :CVE-2026-156589 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T01:18:08+00:00"
+    },
+    {
+      "title": "CVE-2026-156588 - TRENDnet TEW-751DR UPnP Event cgibin genacgi_main os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156588",
+      "summary": "CVE ID :CVE-2026-156588 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T01:18:08+00:00"
+    },
+    {
+      "title": "CVE-2026-156587 - TRENDnet TV-IP121W hard-coded credentials",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156587",
+      "summary": "CVE ID :CVE-2026-156587 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T01:18:08+00:00"
+    },
+    {
+      "title": "CVE-2026-156586 - TOTOLINK A3700R cstecgi.cgi setWiFiScheduleCfg stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156586",
+      "summary": "CVE ID :CVE-2026-156586 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T01:18:07+00:00"
+    },
+    {
+      "title": "CVE-2026-138610 - Unauthenticated Arbitrary File Read via URL Scheme Injection in AbstractResourcesServlet",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138610",
+      "summary": "CVE ID :CVE-2026-138610 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA before 2026.2.0 allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T01:18:07+00:00"
+    },
+    {
+      "title": "CVE-2026-156590 - D-Link DIR-868L DS-Lite DHCPv6 AFTR Configuration Scripts IPV4.DSLITE.php os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156590",
+      "summary": "CVE ID :CVE-2026-156590 Published : Dec. 22, 2026, 1:15 a.m. | 59 minutes ago Description :A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T01:15:11+00:00"
+    },
+    {
+      "title": "CVE-2026-156584 - TOTOLINK A3700R cstecgi.cgi mac_del_split out-of-bounds write",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156584",
+      "summary": "CVE ID :CVE-2026-156584 Published : Dec. 22, 2026, 12:20 a.m. | 1 hour, 54 minutes ago Description :A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T00:20:13+00:00"
+    },
+    {
+      "title": "CVE-2026-156583 - TOTOLINK A3700R cstecgi.cgi setStaticDhcpRules os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156583",
+      "summary": "CVE ID :CVE-2026-156583 Published : Dec. 22, 2026, 12:20 a.m. | 1 hour, 54 minutes ago Description :A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T00:20:13+00:00"
+    },
+    {
+      "title": "CVE-2026-156581 - TOTOLINK A3700R infostat.cgi main stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156581",
+      "summary": "CVE ID :CVE-2026-156581 Published : Dec. 22, 2026, 12:20 a.m. | 1 hour, 54 minutes ago Description :A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T00:20:13+00:00"
+    },
+    {
+      "title": "CVE-2026-97391 - pheditor: Terminal command-allowlist bypass via argument injection leads to RCE — surviving vector after the metacharacter-sanitization fixes",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-97391",
+      "summary": "CVE ID :CVE-2026-97391 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.6 and earlier...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:13+00:00"
+    },
+    {
+      "title": "CVE-2026-77437 - Kiwi TCMS: ORM filter injection in User.filter RPC method allows password hash extraction",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-77437",
+      "summary": "CVE ID :CVE-2026-77437 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Kiwi TCMS is an open source test management system. In versions 16.1 and earlier, Kiwi TCMS API...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:13+00:00"
+    },
+    {
+      "title": "CVE-2026-67441 - FUXA: Static File Routes Expose User Data and Webcam Snapshots Without Authentication",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-67441",
+      "summary": "CVE ID :CVE-2026-67441 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :FUXA is a web-based Process Visualization (SCADA/HMI/Dashboard) software. In versions before 1.3.2...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:12+00:00"
+    },
+    {
+      "title": "CVE-2026-156964 - Khoj 1.42.0 before 2.0.0 Insecure Default Configuration via Exposed VNC Service",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156964",
+      "summary": "CVE ID :CVE-2026-156964 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:11+00:00"
+    },
+    {
+      "title": "CVE-2026-156963 - WebToApp before 2.8.2 Incorrect Authorization via WtaExtBridge Extension Bridge",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156963",
+      "summary": "CVE ID :CVE-2026-156963 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :WebToApp before 2.8.2 contains an incorrect authorization vulnerability in the WtaExtBridge...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:11+00:00"
+    },
+    {
+      "title": "CVE-2026-156956 - Bowser 2.8.0 before 2.15.0 ReDoS via Firefox-on-iPad User-Agent Rule",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156956",
+      "summary": "CVE ID :CVE-2026-156956 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Bowser 2.8.0 before 2.15.0 contains an inefficient regular expression complexity vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:09+00:00"
+    },
+    {
+      "title": "CVE-2026-156952 - Semantic MediaWiki 2.5.0 before 7.5.0 Denial of Service via #ask Query Parsing",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156952",
+      "summary": "CVE ID :CVE-2026-156952 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Semantic MediaWiki 2.5.0 before 7.5.0 contains an inefficient algorithmic complexity vulnerability...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:08+00:00"
+    },
+    {
+      "title": "CVE-2026-156939 - Cogent3 through 2026.12.11 Code Execution via FeatureMap Span Type Deserialization",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156939",
+      "summary": "CVE ID :CVE-2026-156939 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Cogent3 through 2026.12.11 contains an unsafe deserialization vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:06+00:00"
+    },
+    {
+      "title": "CVE-2026-156938 - FinalCif through 182 Code Execution via eval() in SymmetryElement._float",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156938",
+      "summary": "CVE ID :CVE-2026-156938 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :FinalCif through 182 contains an eval injection vulnerability in SymmetryElement._float() in...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:05+00:00"
+    },
+    {
+      "title": "CVE-2026-156937 - cmaqsatproc before 0.5.3 Code Execution via eval() in open_griddesc",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156937",
+      "summary": "CVE ID :CVE-2026-156937 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :cmaqsatproc before 0.5.3 contains an eval injection vulnerability in griddesc() in cmaq.py that...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:05+00:00"
+    },
+    {
+      "title": "CVE-2026-156936 - liquidpy 0.10.0 before 0.10.4 Sandbox Escape via attr, map and where Filters",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156936",
+      "summary": "CVE ID :CVE-2026-156936 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :liquidpy 0.10.0 before 0.10.4 contains a sandbox escape vulnerability in _get_prop() that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:05+00:00"
+    },
+    {
+      "title": "CVE-2026-156935 - SModelS before 3.3.0 Unauthenticated Code Execution via eval() in databaseServer",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156935",
+      "summary": "CVE ID :CVE-2026-156935 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult()...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:05+00:00"
+    },
+    {
+      "title": "CVE-2026-156934 - Crystals through 1.7.0 Code Execution via CIFParser.sym_ops_from_equiv eval()",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156934",
+      "summary": "CVE ID :CVE-2026-156934 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Crystals through 1.7.0 contains an eval injection vulnerability in CIFParser.sym_ops_from_equiv()...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:05+00:00"
+    },
+    {
+      "title": "CVE-2026-156933 - cif2ice before 0.4.2 Code Execution via eval() in read_and_process",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156933",
+      "summary": "CVE ID :CVE-2026-156933 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :cif2ice before 0.4.2 contains an eval injection vulnerability in read_and_process() in...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:04+00:00"
+    },
+    {
+      "title": "CVE-2026-156932 - pywatershed through 3.0.0 Code Execution via yaml.Loader in Control.from_yaml",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156932",
+      "summary": "CVE ID :CVE-2026-156932 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :pywatershed through 3.0.0 contains an unsafe deserialization vulnerability in Control.from_yaml()...",
+      "source": "CVE Feed",
+      "published": "2026-12-21T23:19:04+00:00"
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile...",
+      "source": "Krebs on Security",
+      "published": "2026-12-21T23:05:56+00:00"
+    },
+    {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T23:00:16+00:00"
+    },
+    {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+      "source": "Dark Reading",
+      "published": "2026-12-21T21:48:37+00:00"
+    },
+    {
+      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+      "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+      "source": "The Record",
+      "published": "2026-12-21T21:20:00+00:00"
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a...",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T21:02:55+00:00"
     },
     {
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
@@ -14,160 +217,6 @@
       "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
       "source": "Dark Reading",
       "published": "2026-12-21T19:31:58+00:00"
-    },
-    {
-      "title": "CVE-2026-87751 - WooCommerce Live Preview < 3.0.0 - Unauthenticated Arbitrary File Upload",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-87751",
-      "summary": "CVE ID :CVE-2026-87751 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :The WooCommerce Live Preview WordPress plugin before 3.0.0 does not validate the type or extension of...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:11+00:00"
-    },
-    {
-      "title": "CVE-2026-86704 - PasswordFree < 1.1.8 - Unauthenticated Authentication Bypass via 'userId' Parameter",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-86704",
-      "summary": "CVE ID :CVE-2026-86704 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :The PasswordFree WordPress plugin before 1.1.8 does not correctly verify the login code on one of its REST...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:11+00:00"
-    },
-    {
-      "title": "CVE-2026-85269 - Remote Code Execution in Dataproc Metastore via Unsafe Kryo Deserialization",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-85269",
-      "summary": "CVE ID :CVE-2026-85269 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :A Deserialization of Untrusted Data vulnerability in the Thrift metastore expression processing component in...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:11+00:00"
-    },
-    {
-      "title": "CVE-2026-6436 - BP Profile Search < 5.9 - Unauthenticated SQL Injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-6436",
-      "summary": "CVE ID :CVE-2026-6436 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :The BP Profile Search WordPress plugin before 5.9 does not properly sanitize and escape a parameter before...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:10+00:00"
-    },
-    {
-      "title": "CVE-2026-156859 - HKUDS nanobot before 0.3.0 RCE via DNS Rebinding of /webui/bootstrap",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156859",
-      "summary": "CVE ID :CVE-2026-156859 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :HKUDS nanobot before 0.3.0 contains an origin validation error in the WebUI gateway's /webui/bootstrap route...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:10+00:00"
-    },
-    {
-      "title": "CVE-2026-156855 - DeepSeek-Reasonix before 1.34.0 DNS Rebinding Origin Validation Error in reasonix serve",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156855",
-      "summary": "CVE ID :CVE-2026-156855 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve HTTP API that...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:08+00:00"
-    },
-    {
-      "title": "CVE-2026-156852 - Knot DNS 3.4.0 before 3.5.10 and 3.6.0 before 3.6.2 DoS via knot_tls_send()",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156852",
-      "summary": "CVE ID :CVE-2026-156852 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :Knot DNS 3.4.0 before 3.5.10 and 3.6.0 before 3.6.2 contains a denial of service vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:07+00:00"
-    },
-    {
-      "title": "CVE-2026-156851 - Knot DNS 3.5.6 before 3.5.10 and 3.6.0 before 3.6.2 QUIC XDP DoS",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156851",
-      "summary": "CVE ID :CVE-2026-156851 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :Knot DNS 3.5.6 before 3.5.10 and 3.6.0 before 3.6.2 contains a denial of service vulnerability because...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:06+00:00"
-    },
-    {
-      "title": "CVE-2026-156850 - Knot DNS before 3.5.10 and 3.6.2 DoS via Chained Compression Pointers",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156850",
-      "summary": "CVE ID :CVE-2026-156850 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :Knot DNS before 3.5.10 and 3.6.0 before 3.6.2 contains an algorithmic complexity vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:06+00:00"
-    },
-    {
-      "title": "CVE-2026-156846 - Zeek before 8.0.11 and 9.0.1 Memory Exhaustion via File Reassembly Blocks",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156846",
-      "summary": "CVE ID :CVE-2026-156846 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :Zeek before 8.0.11 and 8.1.0 before 9.0.1 contains a memory exhaustion vulnerability in File::DeliverChunk()...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:05+00:00"
-    },
-    {
-      "title": "CVE-2026-156675 - Reitti Memory Resource Object-Level Authorization Missing (BOLA): Magic Link Scope Bypass and Cross-User Photo Read",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156675",
-      "summary": "CVE ID :CVE-2026-156675 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :Reitti is a personal location tracking and analysis application. Reitti implements object-level...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:03+00:00"
-    },
-    {
-      "title": "CVE-2026-156674 - ztnet org.getOrgById Leaks Organization Credential Material to READ_ONLY Members",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156674",
-      "summary": "CVE ID :CVE-2026-156674 Published : Dec. 21, 2026, 7:19 p.m. | 46 minutes ago Description :ZTNET is a self-hosted panel for managing ZeroTier controllers and Central accounts. Prior to version 0.8.6...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:19:03+00:00"
-    },
-    {
-      "title": "CVE-2026-156489 - Message template injection in the MCP integration",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156489",
-      "summary": "CVE ID :CVE-2026-156489 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:58+00:00"
-    },
-    {
-      "title": "CVE-2026-156488 - Message template injection in the logging, Loguru and structlog integrations",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156488",
-      "summary": "CVE ID :CVE-2026-156488 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :When an application logs a user-controlled mapping through the LogfireLoggingHandler of the Logfire Python...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:58+00:00"
-    },
-    {
-      "title": "CVE-2026-155957 - ztnet Post-Authentication Full-Reflection SSRF",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155957",
-      "summary": "CVE ID :CVE-2026-155957 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :ZTNET is a self-hosted panel for managing ZeroTier controllers and Central accounts. Prior to version 0.8.6...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:58+00:00"
-    },
-    {
-      "title": "CVE-2026-155816 - cli-mcp-server through 0.2.5 ALLOWED_DIR Path Confinement Bypass via Directory Prefix",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155816",
-      "summary": "CVE ID :CVE-2026-155816 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _is_path_safe function...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:57+00:00"
-    },
-    {
-      "title": "CVE-2026-155815 - mcp-python-interpreter through 1.2.5 Unauthenticated Remote Code Execution via HTTP Transport",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155815",
-      "summary": "CVE ID :CVE-2026-155815 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:57+00:00"
-    },
-    {
-      "title": "CVE-2026-155421 - Axiomtek｜AXWIO64.sys - Exposed IOCTL with Insufficient Access Control",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155421",
-      "summary": "CVE ID :CVE-2026-155421 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:56+00:00"
-    },
-    {
-      "title": "CVE-2026-150277 - Reitti has Stored XSS via Shared Map Style Names Leads to Admin Takeover and Data Destruction",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150277",
-      "summary": "CVE ID :CVE-2026-150277 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :Reitti is a personal location tracking and analysis application. Reitti allows users to create custom map...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:53+00:00"
-    },
-    {
-      "title": "CVE-2026-150029 - Unrestricted Memory Write via Factory Command Allows Transient Remote Code Execution on KM4 Core",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150029",
-      "summary": "CVE ID :CVE-2026-150029 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :An arbitrary memory access vulnerability exists in the Kasa EP25 due to insufficient address validation in...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:53+00:00"
-    },
-    {
-      "title": "CVE-2026-149371 - Unauthenticated denial of service in Posit Package Manager via a snapshot URL that names two Bioconductor versions",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-149371",
-      "summary": "CVE ID :CVE-2026-149371 Published : Dec. 21, 2026, 7:18 p.m. | 46 minutes ago Description :Reachable assertion in the snapshot URL handling in Posit Software, PBC Posit Package Manager 2026.10.0...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:18:52+00:00"
-    },
-    {
-      "title": "CVE-2026-146849 - Anchore Enterprise before 6.4.0 OS Command Injection via Catalog Service",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146849",
-      "summary": "CVE ID :CVE-2026-146849 Published : Dec. 21, 2026, 7:15 p.m. | 49 minutes ago Description :Anchore Enterprise before 6.4.0 contains an OS command injection vulnerability in the catalog service that...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T19:15:47+00:00"
     },
     {
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -189,20 +238,6 @@
       "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former...",
       "source": "The Hacker News",
       "published": "2026-12-21T18:33:29+00:00"
-    },
-    {
-      "title": "CVE-2026-156789 - Interceptor before 2.1.2 Missing WebSocket Origin Validation via Daemon Control Port",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156789",
-      "summary": "CVE ID :CVE-2026-156789 Published : Dec. 21, 2026, 6:20 p.m. | 1 hour, 44 minutes ago Description :Interceptor before 2.1.2 contains a missing origin validation vulnerability in startWsServer that...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T18:20:27+00:00"
-    },
-    {
-      "title": "CVE-2026-156785 - Plane through 1.5.2 Account Pre-Hijacking via Unverified Password Sign-Up",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156785",
-      "summary": "CVE ID :CVE-2026-156785 Published : Dec. 21, 2026, 6:20 p.m. | 1 hour, 44 minutes ago Description :Plane through 1.5.2 contains an improper authentication vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T18:20:26+00:00"
     },
     {
       "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
@@ -443,13 +478,6 @@
       "published": "2026-12-20T16:43:00+00:00"
     },
     {
-      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-      "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
-      "source": "The Record",
-      "published": "2026-12-20T16:22:00+00:00"
-    },
-    {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United...",
@@ -555,17 +583,10 @@
       "published": "2026-12-18T20:11:56+00:00"
     },
     {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault...",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T19:54:51+00:00"
-    },
-    {
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "summary": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack 3 Min ReadSource: DNY59 via Getty ImagesCritical security vulnerabilities in Cisco and Barracuda Networks edge devices are under attack...",
-      "source": "CVE Newsroom",
+      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+      "source": "Dark Reading",
       "published": "2026-12-18T18:38:26+00:00"
     },
     {
@@ -583,13 +604,6 @@
       "published": "2026-12-18T17:44:35+00:00"
     },
     {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need...",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T15:00:10+00:00"
-    },
-    {
       "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
       "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
       "summary": "If your team can't report time to ownership, you need to build that metric.",
@@ -604,17 +618,17 @@
       "published": "2026-12-18T14:23:24+00:00"
     },
     {
-      "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
-      "link": "https://www.huntress.com/blog/2026-rapid-response-rewind",
-      "summary": "Rapid Response Rewind: 2026 Incident Recap | Huntress When a zero day drops or a SOC analyst notices a widespread pattern of activity across multiple customers, Huntress stands up a \"Rapid Response.\"...",
-      "source": "CVE Newsroom",
-      "published": "2026-12-18T14:00:00+00:00"
-    },
-    {
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
       "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
       "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
       "source": "Dark Reading",
+      "published": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
+      "link": "https://www.huntress.com/blog/2026-rapid-response-rewind",
+      "summary": "Rapid Response Rewind: 2026 Incident Recap | Huntress When a zero day drops or a SOC analyst notices a widespread pattern of activity across multiple customers, Huntress stands up a \"Rapid Response.\"...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T14:00:00+00:00"
     },
     {
@@ -1381,25 +1395,11 @@
       "published": "2026-12-07T18:20:28+00:00"
     },
     {
-      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-      "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
-      "source": "Dark Reading",
-      "published": "2026-12-07T15:55:18+00:00"
-    },
-    {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital...",
       "source": "Krebs on Security",
       "published": "2026-12-02T15:17:48+00:00"
-    },
-    {
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been...",
-      "source": "Krebs on Security",
-      "published": "2026-11-21T00:36:39+00:00"
     }
   ]
 }
