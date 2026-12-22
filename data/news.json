@@ -1,180 +1,243 @@
 {
-  "last_updated": "2026-12-22T02:57:00.115217+00:00",
+  "last_updated": "2026-12-22T10:55:13.827211+00:00",
   "articles": [
     {
-      "title": "CVE-2026-156591 - D-Link DCS-1100/DCS-1130L Web infMain.sh doIt os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156591",
-      "summary": "CVE ID :CVE-2026-156591 Published : Dec. 22, 2026, 1:30 a.m. | 44 minutes ago Description :A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T01:30:15+00:00"
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T10:05:05+00:00"
     },
     {
-      "title": "CVE-2026-156589 - TRENDnet TV-IP751WIC lanconfig landap_authentication stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156589",
-      "summary": "CVE ID :CVE-2026-156589 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T01:18:08+00:00"
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted...",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T09:44:41+00:00"
     },
     {
-      "title": "CVE-2026-156588 - TRENDnet TEW-751DR UPnP Event cgibin genacgi_main os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156588",
-      "summary": "CVE ID :CVE-2026-156588 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of...",
+      "title": "CVE-2026-156833 - D-Link DIR-882 TR-069 CWMP Client tr069 stun_udp_conn_req_handle stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156833",
+      "summary": "CVE ID :CVE-2026-156833 Published : Dec. 22, 2026, 9:30 a.m. | 17 minutes ago Description :A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function...",
       "source": "CVE Feed",
-      "published": "2026-12-22T01:18:08+00:00"
+      "published": "2026-12-22T09:30:22+00:00"
     },
     {
-      "title": "CVE-2026-156587 - TRENDnet TV-IP121W hard-coded credentials",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156587",
-      "summary": "CVE ID :CVE-2026-156587 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such...",
+      "title": "CVE-2026-137688 - Qemu-kvm: vhost-net: use-after-free via re-arming a vring on a freed bounce buffer",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137688",
+      "summary": "CVE ID :CVE-2026-137688 Published : Dec. 22, 2026, 9:29 a.m. | 18 minutes ago Description :A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on the vhost-net data...",
       "source": "CVE Feed",
-      "published": "2026-12-22T01:18:08+00:00"
+      "published": "2026-12-22T09:29:46+00:00"
     },
     {
-      "title": "CVE-2026-156586 - TOTOLINK A3700R cstecgi.cgi setWiFiScheduleCfg stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156586",
-      "summary": "CVE ID :CVE-2026-156586 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T01:18:07+00:00"
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T09:01:11+00:00"
     },
     {
-      "title": "CVE-2026-138610 - Unauthenticated Arbitrary File Read via URL Scheme Injection in AbstractResourcesServlet",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138610",
-      "summary": "CVE ID :CVE-2026-138610 Published : Dec. 22, 2026, 1:18 a.m. | 56 minutes ago Description :An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA before 2026.2.0 allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T01:18:07+00:00"
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in...",
+      "source": "The Hacker News",
+      "published": "2026-12-22T08:51:20+00:00"
     },
     {
-      "title": "CVE-2026-156590 - D-Link DIR-868L DS-Lite DHCPv6 AFTR Configuration Scripts IPV4.DSLITE.php os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156590",
-      "summary": "CVE ID :CVE-2026-156590 Published : Dec. 22, 2026, 1:15 a.m. | 59 minutes ago Description :A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is...",
+      "title": "CVE-2026-150083 - Quadratic CPU cost in Alt-Svc header parser in hackney",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150083",
+      "summary": "CVE ID :CVE-2026-150083 Published : Dec. 22, 2026, 8:19 a.m. | 1 hour, 28 minutes ago Description :Inefficient Algorithmic Complexity vulnerability in hackney_altsvc in benoitc hackney allows an HTTP...",
       "source": "CVE Feed",
-      "published": "2026-12-22T01:15:11+00:00"
+      "published": "2026-12-22T08:19:03+00:00"
     },
     {
-      "title": "CVE-2026-156584 - TOTOLINK A3700R cstecgi.cgi mac_del_split out-of-bounds write",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156584",
-      "summary": "CVE ID :CVE-2026-156584 Published : Dec. 22, 2026, 12:20 a.m. | 1 hour, 54 minutes ago Description :A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the...",
+      "title": "CVE-2026-147783 - WebSocket message size limit bypass via empty fragments in hackney",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147783",
+      "summary": "CVE ID :CVE-2026-147783 Published : Dec. 22, 2026, 8:19 a.m. | 1 hour, 28 minutes ago Description :Improperly Controlled Sequential Memory Allocation vulnerability in hackney_ws in benoitc hackney...",
       "source": "CVE Feed",
-      "published": "2026-12-22T00:20:13+00:00"
+      "published": "2026-12-22T08:19:02+00:00"
     },
     {
-      "title": "CVE-2026-156583 - TOTOLINK A3700R cstecgi.cgi setStaticDhcpRules os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156583",
-      "summary": "CVE ID :CVE-2026-156583 Published : Dec. 22, 2026, 12:20 a.m. | 1 hour, 54 minutes ago Description :A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function...",
+      "title": "CVE-2026-141131 - Memory exhaustion via repeated Alt-Svc fields in HTTP/2 response in hackney",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141131",
+      "summary": "CVE ID :CVE-2026-141131 Published : Dec. 22, 2026, 8:19 a.m. | 1 hour, 28 minutes ago Description :Allocation of Resources Without Limits or Throttling vulnerability in hackney_conn and...",
       "source": "CVE Feed",
-      "published": "2026-12-22T00:20:13+00:00"
+      "published": "2026-12-22T08:19:01+00:00"
     },
     {
-      "title": "CVE-2026-156581 - TOTOLINK A3700R infostat.cgi main stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156581",
-      "summary": "CVE ID :CVE-2026-156581 Published : Dec. 22, 2026, 12:20 a.m. | 1 hour, 54 minutes ago Description :A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T00:20:13+00:00"
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally...",
+      "source": "The Hacker News",
+      "published": "2026-12-22T07:33:08+00:00"
     },
     {
-      "title": "CVE-2026-97391 - pheditor: Terminal command-allowlist bypass via argument injection leads to RCE — surviving vector after the metacharacter-sanitization fixes",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-97391",
-      "summary": "CVE ID :CVE-2026-97391 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.6 and earlier...",
+      "title": "CVE-2026-156494 - Bluez: bluez: heap-based out-of-bounds write in avrcp browsing response generation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156494",
+      "summary": "CVE ID :CVE-2026-156494 Published : Dec. 22, 2026, 7:18 a.m. | 2 hours, 29 minutes ago Description :A flaw was found in bluez. An attacker within Bluetooth range can trigger a heap-based buffer...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:13+00:00"
+      "published": "2026-12-22T07:18:20+00:00"
     },
     {
-      "title": "CVE-2026-77437 - Kiwi TCMS: ORM filter injection in User.filter RPC method allows password hash extraction",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-77437",
-      "summary": "CVE ID :CVE-2026-77437 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Kiwi TCMS is an open source test management system. In versions 16.1 and earlier, Kiwi TCMS API...",
+      "title": "CVE-2026-135115 - Samba: local privilege escalation via ncalrpc_as_system",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-135115",
+      "summary": "CVE ID :CVE-2026-135115 Published : Dec. 22, 2026, 7:18 a.m. | 2 hours, 29 minutes ago Description :An **authentication bypass** issue has been found in the gensec_ncalrpc_update_internal function in...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:13+00:00"
+      "published": "2026-12-22T07:18:15+00:00"
     },
     {
-      "title": "CVE-2026-67441 - FUXA: Static File Routes Expose User Data and Webcam Snapshots Without Authentication",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-67441",
-      "summary": "CVE ID :CVE-2026-67441 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :FUXA is a web-based Process Visualization (SCADA/HMI/Dashboard) software. In versions before 1.3.2...",
-      "source": "CVE Feed",
-      "published": "2026-12-21T23:19:12+00:00"
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted...",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T07:06:58+00:00"
     },
     {
-      "title": "CVE-2026-156964 - Khoj 1.42.0 before 2.0.0 Insecure Default Configuration via Exposed VNC Service",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156964",
-      "summary": "CVE ID :CVE-2026-156964 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer...",
+      "title": "CVE-2026-140457 - Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140457",
+      "summary": "CVE ID :CVE-2026-140457 Published : Dec. 22, 2026, 6:19 a.m. | 3 hours, 28 minutes ago Description :Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:11+00:00"
+      "published": "2026-12-22T06:19:38+00:00"
     },
     {
-      "title": "CVE-2026-156963 - WebToApp before 2.8.2 Incorrect Authorization via WtaExtBridge Extension Bridge",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156963",
-      "summary": "CVE ID :CVE-2026-156963 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :WebToApp before 2.8.2 contains an incorrect authorization vulnerability in the WtaExtBridge...",
+      "title": "CVE-2026-140456 - Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140456",
+      "summary": "CVE ID :CVE-2026-140456 Published : Dec. 22, 2026, 6:19 a.m. | 3 hours, 28 minutes ago Description :Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue affects Hitachi...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:11+00:00"
+      "published": "2026-12-22T06:19:38+00:00"
     },
     {
-      "title": "CVE-2026-156956 - Bowser 2.8.0 before 2.15.0 ReDoS via Firefox-on-iPad User-Agent Rule",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156956",
-      "summary": "CVE ID :CVE-2026-156956 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Bowser 2.8.0 before 2.15.0 contains an inefficient regular expression complexity vulnerability in...",
+      "title": "CVE-2026-140455 - Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140455",
+      "summary": "CVE ID :CVE-2026-140455 Published : Dec. 22, 2026, 6:19 a.m. | 3 hours, 28 minutes ago Description :Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue affects...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:09+00:00"
+      "published": "2026-12-22T06:19:37+00:00"
     },
     {
-      "title": "CVE-2026-156952 - Semantic MediaWiki 2.5.0 before 7.5.0 Denial of Service via #ask Query Parsing",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156952",
-      "summary": "CVE ID :CVE-2026-156952 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Semantic MediaWiki 2.5.0 before 7.5.0 contains an inefficient algorithmic complexity vulnerability...",
+      "title": "CVE-2026-140454 - Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140454",
+      "summary": "CVE ID :CVE-2026-140454 Published : Dec. 22, 2026, 6:19 a.m. | 3 hours, 28 minutes ago Description :Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:08+00:00"
+      "published": "2026-12-22T06:19:37+00:00"
     },
     {
-      "title": "CVE-2026-156939 - Cogent3 through 2026.12.11 Code Execution via FeatureMap Span Type Deserialization",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156939",
-      "summary": "CVE ID :CVE-2026-156939 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Cogent3 through 2026.12.11 contains an unsafe deserialization vulnerability in...",
+      "title": "CVE-2026-140453 - External Control of File Name Vulnerability in Hitachi Replication Manager",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140453",
+      "summary": "CVE ID :CVE-2026-140453 Published : Dec. 22, 2026, 6:19 a.m. | 3 hours, 28 minutes ago Description :External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:06+00:00"
+      "published": "2026-12-22T06:19:37+00:00"
     },
     {
-      "title": "CVE-2026-156938 - FinalCif through 182 Code Execution via eval() in SymmetryElement._float",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156938",
-      "summary": "CVE ID :CVE-2026-156938 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :FinalCif through 182 contains an eval injection vulnerability in SymmetryElement._float() in...",
+      "title": "CVE-2026-140452 - External Control of File Name Vulnerability in Hitachi Replication Manager",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140452",
+      "summary": "CVE ID :CVE-2026-140452 Published : Dec. 22, 2026, 6:19 a.m. | 3 hours, 28 minutes ago Description :External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:05+00:00"
+      "published": "2026-12-22T06:19:37+00:00"
     },
     {
-      "title": "CVE-2026-156937 - cmaqsatproc before 0.5.3 Code Execution via eval() in open_griddesc",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156937",
-      "summary": "CVE ID :CVE-2026-156937 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :cmaqsatproc before 0.5.3 contains an eval injection vulnerability in griddesc() in cmaq.py that...",
+      "title": "CVE-2026-140451 - External Control of File Name Vulnerability in Hitachi Replication Manager",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140451",
+      "summary": "CVE ID :CVE-2026-140451 Published : Dec. 22, 2026, 6:19 a.m. | 3 hours, 28 minutes ago Description :External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:05+00:00"
+      "published": "2026-12-22T06:19:37+00:00"
     },
     {
-      "title": "CVE-2026-156936 - liquidpy 0.10.0 before 0.10.4 Sandbox Escape via attr, map and where Filters",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156936",
-      "summary": "CVE ID :CVE-2026-156936 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :liquidpy 0.10.0 before 0.10.4 contains a sandbox escape vulnerability in _get_prop() that allows...",
+      "title": "CVE-2026-140450 - Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140450",
+      "summary": "CVE ID :CVE-2026-140450 Published : Dec. 22, 2026, 6:19 a.m. | 3 hours, 28 minutes ago Description :Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:05+00:00"
+      "published": "2026-12-22T06:19:37+00:00"
     },
     {
-      "title": "CVE-2026-156935 - SModelS before 3.3.0 Unauthenticated Code Execution via eval() in databaseServer",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156935",
-      "summary": "CVE ID :CVE-2026-156935 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult()...",
+      "title": "CVE-2026-147724 - Bricksforge <= 4.1.0 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 3D Model ZIP Extraction",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147724",
+      "summary": "CVE ID :CVE-2026-147724 Published : Dec. 22, 2026, 5:20 a.m. | 4 hours, 27 minutes ago Description :The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:05+00:00"
+      "published": "2026-12-22T05:20:04+00:00"
     },
     {
-      "title": "CVE-2026-156934 - Crystals through 1.7.0 Code Execution via CIFParser.sym_ops_from_equiv eval()",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156934",
-      "summary": "CVE ID :CVE-2026-156934 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :Crystals through 1.7.0 contains an eval injection vulnerability in CIFParser.sym_ops_from_equiv()...",
+      "title": "CVE-2026-156605 - TOTOLINK A3700R Web Management cstecgi.cgi backdoor",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156605",
+      "summary": "CVE ID :CVE-2026-156605 Published : Dec. 22, 2026, 4:18 a.m. | 5 hours, 29 minutes ago Description :A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:05+00:00"
+      "published": "2026-12-22T04:18:01+00:00"
     },
     {
-      "title": "CVE-2026-156933 - cif2ice before 0.4.2 Code Execution via eval() in read_and_process",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156933",
-      "summary": "CVE ID :CVE-2026-156933 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :cif2ice before 0.4.2 contains an eval injection vulnerability in read_and_process() in...",
+      "title": "CVE-2026-156604 - TOTOLINK X6000R shttpd delVpnAccountCfg stack-based overflow",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156604",
+      "summary": "CVE ID :CVE-2026-156604 Published : Dec. 22, 2026, 4:18 a.m. | 5 hours, 29 minutes ago Description :A vulnerability was detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected by this...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:04+00:00"
+      "published": "2026-12-22T04:18:01+00:00"
     },
     {
-      "title": "CVE-2026-156932 - pywatershed through 3.0.0 Code Execution via yaml.Loader in Control.from_yaml",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156932",
-      "summary": "CVE ID :CVE-2026-156932 Published : Dec. 21, 2026, 11:19 p.m. | 2 hours, 55 minutes ago Description :pywatershed through 3.0.0 contains an unsafe deserialization vulnerability in Control.from_yaml()...",
+      "title": "CVE-2026-156603 - TOTOLINK X6000R cloudupdate_check os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156603",
+      "summary": "CVE ID :CVE-2026-156603 Published : Dec. 22, 2026, 4:18 a.m. | 5 hours, 29 minutes ago Description :A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is...",
       "source": "CVE Feed",
-      "published": "2026-12-21T23:19:04+00:00"
+      "published": "2026-12-22T04:18:00+00:00"
+    },
+    {
+      "title": "CVE-2026-157039 - ZONE Wallet｜Zone Wallet App - Use of Weak Credentials",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157039",
+      "summary": "CVE ID :CVE-2026-157039 Published : Dec. 22, 2026, 3:18 a.m. | 6 hours, 29 minutes ago Description :The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T03:18:04+00:00"
+    },
+    {
+      "title": "CVE-2026-157037 - ZONE Wallet｜Zone Wallet App - Missing Authorization",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157037",
+      "summary": "CVE ID :CVE-2026-157037 Published : Dec. 22, 2026, 3:18 a.m. | 6 hours, 29 minutes ago Description :The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T03:18:03+00:00"
+    },
+    {
+      "title": "CVE-2026-157036 - ZONE Wallet｜Zone Wallet App - Allocation of Resources Without Limits or Throttling",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157036",
+      "summary": "CVE ID :CVE-2026-157036 Published : Dec. 22, 2026, 3:18 a.m. | 6 hours, 29 minutes ago Description :The Zone Wallet App developed by ZONE Wallet has an Allocation of Resources Without Limits or...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T03:18:03+00:00"
+    },
+    {
+      "title": "CVE-2026-157034 - MailEnable before 10.63 Path Traversal Arbitrary File Write via Mondo WebMail",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157034",
+      "summary": "CVE ID :CVE-2026-157034 Published : Dec. 22, 2026, 3:18 a.m. | 6 hours, 29 minutes ago Description :MailEnable Standard, Professional, Enterprise and Enterprise Premium before 10.63 contain a path...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T03:18:03+00:00"
+    },
+    {
+      "title": "CVE-2026-157033 - OpenSign before 3.3.0 Missing Authentication via addadmin Cloud Function",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157033",
+      "summary": "CVE ID :CVE-2026-157033 Published : Dec. 22, 2026, 3:18 a.m. | 6 hours, 29 minutes ago Description :OpenSign before 3.3.0 contains a missing authentication vulnerability in the addadmin cloud...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T03:18:03+00:00"
+    },
+    {
+      "title": "CVE-2026-157032 - OpenSign before 3.3.1 Account Takeover via Brute-Forceable OTP in AuthLoginAsMail",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157032",
+      "summary": "CVE ID :CVE-2026-157032 Published : Dec. 22, 2026, 3:18 a.m. | 6 hours, 29 minutes ago Description :OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T03:18:02+00:00"
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS...",
+      "source": "The Hacker News",
+      "published": "2026-12-22T02:39:40+00:00"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants...",
+      "source": "The Hacker News",
+      "published": "2026-12-22T02:28:11+00:00"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have...",
+      "source": "The Hacker News",
+      "published": "2026-12-22T02:26:28+00:00"
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -214,8 +277,8 @@
     {
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
       "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-      "source": "Dark Reading",
+      "summary": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains 4 Min ReadSource: celiaosk via Getty ImagesCybercriminals are using previously undocumented iOS and Android mobile malware families...",
+      "source": "CVE Newsroom",
       "published": "2026-12-21T19:31:58+00:00"
     },
     {
@@ -359,7 +422,7 @@
       "published": "2026-12-21T12:55:00+00:00"
     },
     {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
       "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install...",
       "source": "The Hacker News",
@@ -450,13 +513,6 @@
       "published": "2026-12-21T08:37:18+00:00"
     },
     {
-      "title": "Konami Data Breach May Affect 2.2 Million Records",
-      "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on...",
-      "source": "SecurityWeek",
-      "published": "2026-12-21T08:26:35+00:00"
-    },
-    {
       "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
       "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
       "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899)...",
@@ -483,13 +539,6 @@
       "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United...",
       "source": "BleepingComputer",
       "published": "2026-12-20T15:26:44+00:00"
-    },
-    {
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm...",
-      "source": "SecurityWeek",
-      "published": "2026-12-20T11:00:00+00:00"
     },
     {
       "title": "TheCyberThrone Year End Chronicles- Microsoft Patch Tuesday 2026",
@@ -555,25 +604,11 @@
       "published": "2026-12-18T21:36:22+00:00"
     },
     {
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24...",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T21:11:31+00:00"
-    },
-    {
       "title": "State Department takes systems offline amid cybersecurity investigation",
       "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "summary": "State Department takes systems offline amid cybersecurity investigation According to an internal memo obtained by Reuters on Thursday, the US State Department has taken some of its systems offline...",
       "source": "CVE Newsroom",
       "published": "2026-12-18T20:48:59+00:00"
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T20:12:09+00:00"
     },
     {
       "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
@@ -585,8 +620,8 @@
     {
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-      "source": "Dark Reading",
+      "summary": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack 3 Min ReadSource: DNY59 via Getty ImagesCritical security vulnerabilities in Cisco and Barracuda Networks edge devices are under attack...",
+      "source": "CVE Newsroom",
       "published": "2026-12-18T18:38:26+00:00"
     },
     {
@@ -618,17 +653,17 @@
       "published": "2026-12-18T14:23:24+00:00"
     },
     {
-      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-      "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-      "source": "Dark Reading",
-      "published": "2026-12-18T14:00:00+00:00"
-    },
-    {
       "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
       "link": "https://www.huntress.com/blog/2026-rapid-response-rewind",
       "summary": "Rapid Response Rewind: 2026 Incident Recap | Huntress When a zero day drops or a SOC analyst notices a widespread pattern of activity across multiple customers, Huntress stands up a \"Rapid Response.\"...",
       "source": "CVE Newsroom",
+      "published": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+      "source": "Dark Reading",
       "published": "2026-12-18T14:00:00+00:00"
     },
     {
@@ -1010,46 +1045,11 @@
       "published": "2026-12-16T14:46:24+00:00"
     },
     {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on...",
-      "source": "The Hacker News",
-      "published": "2026-12-16T12:54:08+00:00"
-    },
-    {
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication...",
       "source": "CISA Alerts",
       "published": "2026-12-16T12:00:00+00:00"
-    },
-    {
-      "title": "Rebuild the planet",
-      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now...",
-      "source": "The Hacker News",
-      "published": "2026-12-16T11:46:04+00:00"
-    },
-    {
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl...",
-      "source": "The Hacker News",
-      "published": "2026-12-16T11:24:34+00:00"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is...",
-      "source": "The Hacker News",
-      "published": "2026-12-16T10:24:02+00:00"
-    },
-    {
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper...",
-      "source": "The Hacker News",
-      "published": "2026-12-16T07:14:09+00:00"
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
