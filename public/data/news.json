@@ -1,6 +1,188 @@
 {
-  "last_updated": "2026-12-23T00:04:09.810906+00:00",
+  "last_updated": "2026-12-23T08:03:20.399972+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-15504 - Challan Pro <= 5.0.1 - Authenticated (Subscriber+) Arbitrary File Upload via Font Upload AJAX Handler",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-15504",
+      "summary": "CVE ID :CVE-2026-15504 Published : Dec. 23, 2026, 7:18 a.m. | 39 minutes ago Description :The Challan Pro plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T07:18:09+00:00"
+    },
+    {
+      "title": "CVE-2026-144413 - WooCommerce Multiple Email Recipients <= 1.2.16 - Unauthenticated Privilege Escalation to Administrator",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144413",
+      "summary": "CVE ID :CVE-2026-144413 Published : Dec. 23, 2026, 7:18 a.m. | 39 minutes ago Description :The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T07:18:06+00:00"
+    },
+    {
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day...",
+      "source": "SecurityWeek",
+      "published": "2026-12-23T06:47:22+00:00"
+    },
+    {
+      "title": "CVE-2026-158151 - Netcore POWER 8L Get WAN Type CGI Action get_wan_type.cgi nc_uiname2if null pointer dereference",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158151",
+      "summary": "CVE ID :CVE-2026-158151 Published : Dec. 23, 2026, 6:18 a.m. | 1 hour, 38 minutes ago Description :A vulnerability was determined in Netcore POWER 8L 3.0.8.904. This affects the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T06:18:20+00:00"
+    },
+    {
+      "title": "CVE-2026-158150 - Netcore POWER 8L CGI Action plugin_local_debug_set.cgi plugin_local_debug_set_cgi null pointer dereference",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158150",
+      "summary": "CVE ID :CVE-2026-158150 Published : Dec. 23, 2026, 6:18 a.m. | 1 hour, 38 minutes ago Description :A vulnerability was found in Netcore POWER 8L 3.0.8.904. The impacted element is the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T06:18:20+00:00"
+    },
+    {
+      "title": "CVE-2026-158149 - Netcore POWER 8L CGI Action plugin_update_status_set.cgi plugin_update_status_set_cgi null pointer dereference",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158149",
+      "summary": "CVE ID :CVE-2026-158149 Published : Dec. 23, 2026, 6:18 a.m. | 1 hour, 38 minutes ago Description :A vulnerability has been found in Netcore POWER 8L 3.0.8.904. The affected element is the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T06:18:20+00:00"
+    },
+    {
+      "title": "CVE-2026-154041 - EC-CUBE Authentication Bypass Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-154041",
+      "summary": "CVE ID :CVE-2026-154041 Published : Dec. 23, 2026, 6:18 a.m. | 1 hour, 38 minutes ago Description :A vulnerability exists in EC-CUBE 3.0.2 to 3.0.18-p7 (EC-CUBE 3 series) in which authentication is...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T06:18:15+00:00"
+    },
+    {
+      "title": "CVE-2026-144980 - Movable Type Information Disclosure Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144980",
+      "summary": "CVE ID :CVE-2026-144980 Published : Dec. 23, 2026, 6:18 a.m. | 1 hour, 39 minutes ago Description :Movable Type contains an observable discrepancy vulnerability, which may allow a remote...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T06:18:08+00:00"
+    },
+    {
+      "title": "CVE-2026-139968 - Movable Type Code Injection Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-139968",
+      "summary": "CVE ID :CVE-2026-139968 Published : Dec. 23, 2026, 6:18 a.m. | 1 hour, 39 minutes ago Description :Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T06:18:08+00:00"
+    },
+    {
+      "title": "CVE-2026-158145 - Panabit Smart Application Gateway ajax_terminal os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158145",
+      "summary": "CVE ID :CVE-2026-158145 Published : Dec. 23, 2026, 5:19 a.m. | 2 hours, 37 minutes ago Description :A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T05:19:59+00:00"
+    },
+    {
+      "title": "CVE-2026-149718 - Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress <= 3.3.15 - Unauthenticated PHP Object Injection via 'author' Parameter",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-149718",
+      "summary": "CVE ID :CVE-2026-149718 Published : Dec. 23, 2026, 5:19 a.m. | 2 hours, 37 minutes ago Description :The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T05:19:55+00:00"
+    },
+    {
+      "title": "CVE-2026-147763 - GiveWP <= 4.21.1 - Authenticated (Custom+) Privilege Escalation via Administrator Account Takeover",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147763",
+      "summary": "CVE ID :CVE-2026-147763 Published : Dec. 23, 2026, 5:19 a.m. | 2 hours, 37 minutes ago Description :The GiveWP – Donation Plugin and Fundraising Platform plugin for WordPress is vulnerable to...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T05:19:53+00:00"
+    },
+    {
+      "title": "CVE-2026-147759 - Post to Google My Business (Google Business Profile) <= 3.6.4 - Missing Authorization to Authenticated (Contributor+) Arbitrary Subpost Deletion via 'pgmb_subpost_bulk_action' AJAX Action",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147759",
+      "summary": "CVE ID :CVE-2026-147759 Published : Dec. 23, 2026, 5:19 a.m. | 2 hours, 37 minutes ago Description :The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T05:19:52+00:00"
+    },
+    {
+      "title": "CVE-2026-147727 - Modula Image Gallery <= 3.0.22 - Authenticated (Author+) Arbitrary Media File Deletion to Arbitrary Image File Deletion via 'file' Parameter",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147727",
+      "summary": "CVE ID :CVE-2026-147727 Published : Dec. 23, 2026, 5:19 a.m. | 2 hours, 37 minutes ago Description :The Modula Image Gallery – Photo Grid & Video Gallery plugin for WordPress is vulnerable to...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T05:19:52+00:00"
+    },
+    {
+      "title": "CVE-2026-126718 - Tablesome Table ]' Form Submission Parameter",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-126718",
+      "summary": "CVE ID :CVE-2026-126718 Published : Dec. 23, 2026, 5:19 a.m. | 2 hours, 37 minutes ago Description :The Tablesome Table – Contact Form DB – WPForms, CF7, Gravity, Forminator, Fluent plugin for...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T05:19:45+00:00"
+    },
+    {
+      "title": "CVE-2026-109451 - WP EasyCart: Shopping Cart and eCommerce Store <= 6.0.9 - Authenticated (Custom+) Privilege Escalation to ecv2_role_assign / ecv2_role_toggle_access / ecv2_role_save Endpoints",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-109451",
+      "summary": "CVE ID :CVE-2026-109451 Published : Dec. 23, 2026, 5:19 a.m. | 2 hours, 37 minutes ago Description :The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Privilege...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T05:19:42+00:00"
+    },
+    {
+      "title": "CVE-2026-149704 - Easy PayPal Events & Tickets <= 1.4.3 - Cross-Site Request Forgery to Arbitrary Post Deletion via 'order' Parameter",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-149704",
+      "summary": "CVE ID :CVE-2026-149704 Published : Dec. 23, 2026, 4:17 a.m. | 3 hours, 39 minutes ago Description :The Easy PayPal Events & Tickets plugin for WordPress is vulnerable to Cross-Site Request Forgery...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T04:17:55+00:00"
+    },
+    {
+      "title": "CVE-2026-158483 - llama.cpp through b13638 Heap Out-of-Bounds Read/Write via ggml-rpc Tensor Stride",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158483",
+      "summary": "CVE ID :CVE-2026-158483 Published : Dec. 23, 2026, 3:18 a.m. | 4 hours, 38 minutes ago Description :llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T03:18:21+00:00"
+    },
+    {
+      "title": "CVE-2026-118520 - Bookster <= 3.3.0 - Authenticated (Subscriber+) Remote Code Execution via 'sanitize_callback' JSON Parameter",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-118520",
+      "summary": "CVE ID :CVE-2026-118520 Published : Dec. 23, 2026, 3:18 a.m. | 4 hours, 38 minutes ago Description :The Bookster – Appointment Booking Management System plugin for WordPress is vulnerable to Remote...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T03:18:18+00:00"
+    },
+    {
+      "title": "CVE-2026-153412 - ASUS ProArt PA32UCX Hard-Coded Cryptographic Key Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-153412",
+      "summary": "CVE ID :CVE-2026-153412 Published : Dec. 23, 2026, 2:19 a.m. | 5 hours, 37 minutes ago Description :Use of hard-coded cryptographic key in ASUS ProArt PA32UCX allows remote users to obtain an HDCP...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T02:19:13+00:00"
+    },
+    {
+      "title": "CVE-2026-158339 - F Prime 4.3.0 through 4.4.2 Path Traversal via CFDP Metadata PDU Filename",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158339",
+      "summary": "CVE ID :CVE-2026-158339 Published : Dec. 23, 2026, 12:19 a.m. | 7 hours, 38 minutes ago Description :NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T00:19:04+00:00"
+    },
+    {
+      "title": "CVE-2026-158338 - zip-a-folder 2.0.0 before 7.0.1 Path Traversal via collectGlobEntries Glob Pattern",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158338",
+      "summary": "CVE ID :CVE-2026-158338 Published : Dec. 23, 2026, 12:19 a.m. | 7 hours, 38 minutes ago Description :zip-a-folder 2.0.0 before 7.0.1 contains a path traversal vulnerability in collectGlobEntries()...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T00:19:04+00:00"
+    },
+    {
+      "title": "CVE-2026-158336 - Twenty before 2.74.0 Invitation Takeover via Unverified Email Registration",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158336",
+      "summary": "CVE ID :CVE-2026-158336 Published : Dec. 23, 2026, 12:19 a.m. | 7 hours, 38 minutes ago Description :Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T00:19:03+00:00"
+    },
+    {
+      "title": "CVE-2026-158335 - Gravitee API Management before 4.10.35, 4.11.32, 4.12.26, and 4.13.2 RCE via SpEL Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158335",
+      "summary": "CVE ID :CVE-2026-158335 Published : Dec. 23, 2026, 12:19 a.m. | 7 hours, 38 minutes ago Description :Gravitee API Management before 4.10.35, 4.11.x before 4.11.32, 4.12.x before 4.12.26, and 4.13.x...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T00:19:03+00:00"
+    },
+    {
+      "title": "CVE-2026-158315 - Cube: SQL injection via query time zones in the legacy SQL planner",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158315",
+      "summary": "CVE ID :CVE-2026-158315 Published : Dec. 23, 2026, 12:19 a.m. | 7 hours, 38 minutes ago Description :Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior...",
+      "source": "CVE Feed",
+      "published": "2026-12-23T00:19:03+00:00"
+    },
+    {
+      "title": "CVE-2026-158328 - SGLang through 1.0.1 Denial of Service via input_embeds on Qwen3-VL Models",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158328",
+      "summary": "CVE ID :CVE-2026-158328 Published : Dec. 22, 2026, 11:18 p.m. | 8 hours, 38 minutes ago Description :SGLang through 1.0.1 contains a denial of service vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-22T23:18:42+00:00"
+    },
     {
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -14,181 +196,6 @@
       "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
       "source": "Dark Reading",
       "published": "2026-12-22T22:27:55+00:00"
-    },
-    {
-      "title": "CVE-2026-155827 - Dolibarr ERP/CRM prior to 24.0.5 Authenticated RCE via dol_eval_standard() Array Access Call Sandbox Bypass",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155827",
-      "summary": "CVE ID :CVE-2026-155827 Published : Dec. 22, 2026, 10:19 p.m. | 16 minutes ago Description :Dolibarr ERP/CRM 23.0.2 prior to 24.0.5 contains an authenticated remote code execution vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:19:49+00:00"
-    },
-    {
-      "title": "CVE-2026-146670 - Evidian Web Access Manager WebAuthn API Missing Authentication",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146670",
-      "summary": "CVE ID :CVE-2026-146670 Published : Dec. 22, 2026, 10:19 p.m. | 16 minutes ago Description :Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:19:49+00:00"
-    },
-    {
-      "title": "CVE-2026-113806 - Nextworld ScanWorkX Unauthenticated Arbitrary File Write via DropLabel Handler",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-113806",
-      "summary": "CVE ID :CVE-2026-113806 Published : Dec. 22, 2026, 10:19 p.m. | 16 minutes ago Description :Improper restriction of the destination file path in the DropLabel handler...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:19:44+00:00"
-    },
-    {
-      "title": "CVE-2026-113805 - Nextworld ScanWorkX Unauthenticated Remote Code Execution via BinaryFormatter Deserialization in LabelArchive Handler",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-113805",
-      "summary": "CVE ID :CVE-2026-113805 Published : Dec. 22, 2026, 10:19 p.m. | 16 minutes ago Description :Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:19:44+00:00"
-    },
-    {
-      "title": "CVE-2026-102746 - Tcpreplay: Heap Buffer Overflow via Negative Fragment/Segment Size in fragroute tcp_seg/ip_frag Modules",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-102746",
-      "summary": "CVE ID :CVE-2026-102746 Published : Dec. 22, 2026, 10:19 p.m. | 16 minutes ago Description :Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:19:43+00:00"
-    },
-    {
-      "title": "CVE-2026-158232 - Dawarich before 1.26.0 Insecure Deserialization via Oj Object Mode in Data Import",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158232",
-      "summary": "CVE ID :CVE-2026-158232 Published : Dec. 22, 2026, 10:16 p.m. | 19 minutes ago Description :Dawarich before 1.26.0 contains an insecure deserialization vulnerability that allows authenticated users...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:32+00:00"
-    },
-    {
-      "title": "CVE-2026-158233 - Dify before 1.17.0 Missing Authentication via /console/api/test/retrieval",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158233",
-      "summary": "CVE ID :CVE-2026-158233 Published : Dec. 22, 2026, 10:16 p.m. | 19 minutes ago Description :Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:31+00:00"
-    },
-    {
-      "title": "CVE-2026-158234 - Flowise 3.1.0 through 3.1.4 Information Disclosure via Public Chatflow flowData",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158234",
-      "summary": "CVE ID :CVE-2026-158234 Published : Dec. 22, 2026, 10:16 p.m. | 19 minutes ago Description :Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:30+00:00"
-    },
-    {
-      "title": "CVE-2026-156609 - Missing Authorization in Elastic Cloud Enterprise Leading to Privilege Escalation",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156609",
-      "summary": "CVE ID :CVE-2026-156609 Published : Dec. 22, 2026, 10:16 p.m. | 19 minutes ago Description :A missing authorization issue was discovered in Elastic Cloud Enterprise that could lead to privilege...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:28+00:00"
-    },
-    {
-      "title": "CVE-2026-158238 - mirror-leech-telegram-bot before commit bdbf0d0 Code Injection via -opt in /ytdl",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158238",
-      "summary": "CVE ID :CVE-2026-158238 Published : Dec. 22, 2026, 10:16 p.m. | 19 minutes ago Description :mirror-leech-telegram-bot before commit bdbf0d0 contains an eval injection vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:25+00:00"
-    },
-    {
-      "title": "CVE-2026-158241 - Alerta 6.0.0 before 9.1.2 Weak Password Recovery via Referer Header",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158241",
-      "summary": "CVE ID :CVE-2026-158241 Published : Dec. 22, 2026, 10:16 p.m. | 19 minutes ago Description :Alerta 6.0.0 before 9.1.2 contains a weak password recovery vulnerability that allows unauthenticated...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:22+00:00"
-    },
-    {
-      "title": "CVE-2026-158243 - Kodbox before 1.71.04 Authentication Bypass via Host Header in KodSSO",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158243",
-      "summary": "CVE ID :CVE-2026-158243 Published : Dec. 22, 2026, 10:16 p.m. | 20 minutes ago Description :Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:20+00:00"
-    },
-    {
-      "title": "CVE-2026-158247 - OpenDeepWiki before 2.0.7 Missing Authorization in Repository Tree, Docs, and List Endpoints",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158247",
-      "summary": "CVE ID :CVE-2026-158247 Published : Dec. 22, 2026, 10:16 p.m. | 20 minutes ago Description :OpenDeepWiki before 2.0.7 contains a missing authorization vulnerability in RepositoryDocsService and...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:15+00:00"
-    },
-    {
-      "title": "CVE-2026-158251 - Proxmox VE libpve-network-api-perl before 1.6.16 OS Command Injection via SDN Subnet",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158251",
-      "summary": "CVE ID :CVE-2026-158251 Published : Dec. 22, 2026, 10:16 p.m. | 20 minutes ago Description :Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:11+00:00"
-    },
-    {
-      "title": "CVE-2026-158252 - Inscriptis before 2.9.0 Memory Exhaustion via Summed CSS Vertical Margins",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158252",
-      "summary": "CVE ID :CVE-2026-158252 Published : Dec. 22, 2026, 10:16 p.m. | 20 minutes ago Description :Inscriptis before 2.9.0 contains an uncontrolled resource consumption vulnerability in Canvas.open_block()...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:10+00:00"
-    },
-    {
-      "title": "CVE-2026-158253 - Inscriptis before 2.8.0 Memory Exhaustion via Summed Nested CSS Padding",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158253",
-      "summary": "CVE ID :CVE-2026-158253 Published : Dec. 22, 2026, 10:16 p.m. | 20 minutes ago Description :Inscriptis before 2.8.0 contains an uncontrolled resource consumption vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:08+00:00"
-    },
-    {
-      "title": "CVE-2026-158256 - Tidewave for Rails 0.2.0 before 0.9.2 RCE via Insecure allow_remote_access Default",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158256",
-      "summary": "CVE ID :CVE-2026-158256 Published : Dec. 22, 2026, 10:16 p.m. | 20 minutes ago Description :Tidewave for Rails 0.2.0 before 0.9.2 contains an insecure default configuration that sets...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:05+00:00"
-    },
-    {
-      "title": "CVE-2026-158257 - Community Store for Concrete CMS before 2.8.2 Order Total Manipulation via Cart::add",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158257",
-      "summary": "CVE ID :CVE-2026-158257 Published : Dec. 22, 2026, 10:16 p.m. | 20 minutes ago Description :Community Store for Concrete CMS before 2.8.2 contains an improper input validation vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:16:04+00:00"
-    },
-    {
-      "title": "CVE-2026-158264 - cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge NM Record",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158264",
-      "summary": "CVE ID :CVE-2026-158264 Published : Dec. 22, 2026, 10:15 p.m. | 20 minutes ago Description :cdrkit through 1.1.11 contains a global buffer overflow vulnerability in the parse_rr() function of isoinfo...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:15:55+00:00"
-    },
-    {
-      "title": "CVE-2026-158267 - Cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge SL Records",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158267",
-      "summary": "CVE ID :CVE-2026-158267 Published : Dec. 22, 2026, 10:15 p.m. | 20 minutes ago Description :Cdrkit through 1.1.11 contains a global buffer overflow vulnerability in the parse_rr() function of isoinfo...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:15:52+00:00"
-    },
-    {
-      "title": "CVE-2026-158270 - rConfig Core 8.0.0 before 8.3.9 Improper Certificate Validation in SAML2 Metadata Retrieval",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158270",
-      "summary": "CVE ID :CVE-2026-158270 Published : Dec. 22, 2026, 10:15 p.m. | 20 minutes ago Description :rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:15:48+00:00"
-    },
-    {
-      "title": "CVE-2026-158271 - rConfig Core 8.0.0 before 8.3.10 and Pro before 8.5.1 XSS via Vue Template Injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158271",
-      "summary": "CVE ID :CVE-2026-158271 Published : Dec. 22, 2026, 10:15 p.m. | 20 minutes ago Description :rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:15:47+00:00"
-    },
-    {
-      "title": "CVE-2026-158273 - serverless-aws-static-file-handler before 5.0.4 Path Traversal via StaticFileHandler.get()",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158273",
-      "summary": "CVE ID :CVE-2026-158273 Published : Dec. 22, 2026, 10:15 p.m. | 20 minutes ago Description :serverless-aws-static-file-handler before 5.0.4 contains a path traversal vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:15:44+00:00"
-    },
-    {
-      "title": "CVE-2026-158276 - Tunarr before 2026.12.1 Arbitrary File Deletion via Channel Icon Path Traversal",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158276",
-      "summary": "CVE ID :CVE-2026-158276 Published : Dec. 22, 2026, 10:15 p.m. | 20 minutes ago Description :Tunarr before 2026.12.1 contains a path traversal vulnerability in extractLocalUploadFilename() and...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:15:40+00:00"
-    },
-    {
-      "title": "CVE-2026-158278 - Outstatic 1.5.0-canary.0 before 2.2.6 XSS via Media Route Content-Type",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158278",
-      "summary": "CVE ID :CVE-2026-158278 Published : Dec. 22, 2026, 10:15 p.m. | 20 minutes ago Description :Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the...",
-      "source": "CVE Feed",
-      "published": "2026-12-22T22:15:38+00:00"
     },
     {
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -434,13 +441,6 @@
       "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally...",
       "source": "The Hacker News",
       "published": "2026-12-22T07:33:08+00:00"
-    },
-    {
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-      "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted...",
-      "source": "SecurityWeek",
-      "published": "2026-12-22T07:06:58+00:00"
     },
     {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
