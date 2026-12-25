@@ -1,101 +1,108 @@
 {
-  "last_updated": "2026-12-24T23:50:36.389294+00:00",
+  "last_updated": "2026-12-25T03:56:11.773683+00:00",
   "articles": [
     {
-      "title": "CVE-2026-159296 - Linksys MR7350 Web Server lighttpd-rainier-conf.lua resource consumption",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159296",
-      "summary": "CVE ID :CVE-2026-159296 Published : Dec. 24, 2026, 10:30 p.m. | 1 hour, 20 minutes ago Description :A vulnerability was detected in Linksys MR7350 1.1.7.216943. This affects an unknown part of the...",
+      "title": "CVE-2026-159334 - HarnessRouter Console selfhost-auth.ts default credentials",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159334",
+      "summary": "CVE ID :CVE-2026-159334 Published : Dec. 25, 2026, 1:18 a.m. | 1 hour, 23 minutes ago Description :A security vulnerability has been detected in HarnessRouter up to 0.44.4. This issue affects some...",
       "source": "CVE Feed",
-      "published": "2026-12-24T22:30:08+00:00"
+      "published": "2026-12-25T01:18:33+00:00"
     },
     {
       "title": "CVE-2026-159612 - Ops Manager Backup API Returns Backing-Store Credentials in Cleartext to Global Read-Only Users",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159612",
-      "summary": "CVE ID :CVE-2026-159612 Published : Dec. 24, 2026, 10:15 p.m. | 1 hour, 35 minutes ago Description :An information exposure weakness in the Ops Manager public administrative backup API may cause...",
+      "summary": "CVE ID :CVE-2026-159612 Published : Dec. 25, 2026, 12:21 a.m. | 2 hours, 20 minutes ago Description :An information exposure weakness in the Ops Manager public administrative backup API may cause...",
       "source": "CVE Feed",
-      "published": "2026-12-24T22:15:35+00:00"
+      "published": "2026-12-25T00:21:07+00:00"
+    },
+    {
+      "title": "CVE-2026-159296 - Linksys MR7350 Web Server lighttpd-rainier-conf.lua resource consumption",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159296",
+      "summary": "CVE ID :CVE-2026-159296 Published : Dec. 25, 2026, 12:21 a.m. | 2 hours, 20 minutes ago Description :A vulnerability was detected in Linksys MR7350 1.1.7.216943. This affects an unknown part of the...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T00:21:06+00:00"
     },
     {
       "title": "CVE-2026-159580 - Argo CD 2.8.0 before 2.10.0 Secret Exfiltration via ApplicationSet Pull Request Generator",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159580",
-      "summary": "CVE ID :CVE-2026-159580 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for...",
+      "summary": "CVE ID :CVE-2026-159580 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:09+00:00"
     },
     {
       "title": "CVE-2026-159579 - Argo CD 2.4.0 before 3.3.19, 3.4.0 before 3.4.13, 3.5.0 before 3.5.7, and 3.6.0 pre-releases Credential Exposure via ApplicationSet Cluster Generator",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159579",
-      "summary": "CVE ID :CVE-2026-159579 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD 2.4.0 and later 2.x versions, 3.x before 3.3.19, 3.4.x before 3.4.13, 3.5.x before 3.5.7...",
+      "summary": "CVE ID :CVE-2026-159579 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD 2.4.0 and later 2.x versions, 3.x before 3.3.19, 3.4.x before 3.4.13, 3.5.x before 3.5.7...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:08+00:00"
     },
     {
       "title": "CVE-2026-159577 - Argo CD 0.4.0 before 3.1.0 Unauthenticated DoS via /api/webhook",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159577",
-      "summary": "CVE ID :CVE-2026-159577 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD from 0.4.0 before 3.1.0 contains an improper array index validation in getURLRegex in...",
+      "summary": "CVE ID :CVE-2026-159577 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD from 0.4.0 before 3.1.0 contains an improper array index validation in getURLRegex in...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:08+00:00"
     },
     {
       "title": "CVE-2026-159575 - Argo CD 0.3.3 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 World-Readable Dex Configuration Exposes SSO Secrets",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159575",
-      "summary": "CVE ID :CVE-2026-159575 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD 0.3.3 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 writes the generated Dex...",
+      "summary": "CVE ID :CVE-2026-159575 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD 0.3.3 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 writes the generated Dex...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:08+00:00"
     },
     {
       "title": "CVE-2026-159574 - Argo CD 3.1.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 Credential Leak via Bitbucket Webhook",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159574",
-      "summary": "CVE ID :CVE-2026-159574 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD 3.1.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 contains a credential...",
+      "summary": "CVE ID :CVE-2026-159574 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD 3.1.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 contains a credential...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:07+00:00"
     },
     {
       "title": "CVE-2026-159572 - Argo CD 2.4.0 before 3.3.16, 3.4.0 before 3.4.11, 3.5.0 before 3.5.5, and 3.6.0-rc1 before 3.6.0-rc3 Path Traversal via Symlinks in Tar Extraction",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159572",
-      "summary": "CVE ID :CVE-2026-159572 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD 2.4.0 and later 2.x releases, 3.x before 3.3.16, 3.4.x before 3.4.11, 3.5.x before 3.5.5...",
+      "summary": "CVE ID :CVE-2026-159572 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD 2.4.0 and later 2.x releases, 3.x before 3.3.16, 3.4.x before 3.4.11, 3.5.x before 3.5.5...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:07+00:00"
     },
     {
       "title": "CVE-2026-159571 - Argo CD 2.9.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 Header Spoofing via Proxy Extensions",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159571",
-      "summary": "CVE ID :CVE-2026-159571 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD from 2.9.0 before 3.4.19, 3.5.13, and 3.6.7 forwards client-supplied identity and target...",
+      "summary": "CVE ID :CVE-2026-159571 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD from 2.9.0 before 3.4.19, 3.5.13, and 3.6.7 forwards client-supplied identity and target...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:07+00:00"
     },
     {
       "title": "CVE-2026-159570 - Argo CD 2.14.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 Authorization Bypass via Repository Create Upsert",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159570",
-      "summary": "CVE ID :CVE-2026-159570 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD 2.x from 2.14.0, 3.x before 3.4.15, 3.5.x before 3.5.9, and 3.6.x before 3.6.3 contain an...",
+      "summary": "CVE ID :CVE-2026-159570 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD 2.x from 2.14.0, 3.x before 3.4.15, 3.5.x before 3.5.9, and 3.6.x before 3.6.3 contain an...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:07+00:00"
     },
     {
       "title": "CVE-2026-159568 - Argo CD 1.2.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 Stored XSS via /api/badge",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159568",
-      "summary": "CVE ID :CVE-2026-159568 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7 contains a stored...",
+      "summary": "CVE ID :CVE-2026-159568 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7 contains a stored...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:06+00:00"
     },
     {
       "title": "CVE-2026-159566 - Argo CD 0.5.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 Unauthenticated DoS via Repository API",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159566",
-      "summary": "CVE ID :CVE-2026-159566 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD from 0.5.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 contains a nil pointer...",
+      "summary": "CVE ID :CVE-2026-159566 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD from 0.5.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 contains a nil pointer...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:06+00:00"
     },
     {
       "title": "CVE-2026-159564 - Argo CD 2.1.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 RCE via Kustomize Helm releaseName",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159564",
-      "summary": "CVE ID :CVE-2026-159564 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability...",
+      "summary": "CVE ID :CVE-2026-159564 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:05+00:00"
     },
     {
       "title": "CVE-2026-159562 - Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 RCE via Symlinks into .git",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159562",
-      "summary": "CVE ID :CVE-2026-159562 Published : Dec. 24, 2026, 9:18 p.m. | 2 hours, 32 minutes ago Description :Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and...",
+      "summary": "CVE ID :CVE-2026-159562 Published : Dec. 24, 2026, 9:18 p.m. | 5 hours, 23 minutes ago Description :Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and...",
       "source": "CVE Feed",
       "published": "2026-12-24T21:18:05+00:00"
     },
@@ -109,28 +116,28 @@
     {
       "title": "CVE-2026-159548 - Ptp-operator: ptp-operator: potential privilege escalation due to olmv0 rbac role aggregation",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159548",
-      "summary": "CVE ID :CVE-2026-159548 Published : Dec. 24, 2026, 6:19 p.m. | 5 hours, 31 minutes ago Description :A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a user with...",
+      "summary": "CVE ID :CVE-2026-159548 Published : Dec. 24, 2026, 6:19 p.m. | 8 hours, 22 minutes ago Description :A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a user with...",
       "source": "CVE Feed",
       "published": "2026-12-24T18:19:06+00:00"
     },
     {
       "title": "CVE-2026-159537 - Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 Stored XSS via Helm Chart Home URL",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159537",
-      "summary": "CVE ID :CVE-2026-159537 Published : Dec. 24, 2026, 5:18 p.m. | 6 hours, 32 minutes ago Description :Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 contains a stored cross-site...",
+      "summary": "CVE ID :CVE-2026-159537 Published : Dec. 24, 2026, 5:18 p.m. | 9 hours, 23 minutes ago Description :Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 contains a stored cross-site...",
       "source": "CVE Feed",
       "published": "2026-12-24T17:18:06+00:00"
     },
     {
       "title": "CVE-2026-159510 - treg (tools-registry) 0.1.0 before 0.28.0 Argument Injection via POST /run",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159510",
-      "summary": "CVE ID :CVE-2026-159510 Published : Dec. 24, 2026, 4:19 p.m. | 7 hours, 31 minutes ago Description :treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability in...",
+      "summary": "CVE ID :CVE-2026-159510 Published : Dec. 24, 2026, 4:19 p.m. | 10 hours, 22 minutes ago Description :treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability in...",
       "source": "CVE Feed",
       "published": "2026-12-24T16:19:06+00:00"
     },
     {
       "title": "CVE-2026-159508 - RuView wifi-densepose-sensing-server 0.3.1 through 0.3.4 Missing Authentication via /ws/sensing",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159508",
-      "summary": "CVE ID :CVE-2026-159508 Published : Dec. 24, 2026, 4:19 p.m. | 7 hours, 31 minutes ago Description :RuView wifi-densepose-sensing-server 0.3.1 through 0.3.4 contains a missing authentication...",
+      "summary": "CVE ID :CVE-2026-159508 Published : Dec. 24, 2026, 4:19 p.m. | 10 hours, 22 minutes ago Description :RuView wifi-densepose-sensing-server 0.3.1 through 0.3.4 contains a missing authentication...",
       "source": "CVE Feed",
       "published": "2026-12-24T16:19:06+00:00"
     },
@@ -144,49 +151,42 @@
     {
       "title": "CVE-2026-159039 - Out-of-bounds access, use after free and double free in keyset and scrollable cursors",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159039",
-      "summary": "CVE ID :CVE-2026-159039 Published : Dec. 24, 2026, 3:18 p.m. | 8 hours, 32 minutes ago Description :The driver keeps the rows and the keys of a scrollable or updatable cursor in caches of its own. In...",
+      "summary": "CVE ID :CVE-2026-159039 Published : Dec. 24, 2026, 3:18 p.m. | 11 hours, 23 minutes ago Description :The driver keeps the rows and the keys of a scrollable or updatable cursor in caches of its own...",
       "source": "CVE Feed",
       "published": "2026-12-24T15:18:08+00:00"
     },
     {
       "title": "CVE-2026-157950 - Quarkus-mcp-server-http: quarkus-mcp-server-http: predictable ids allow transient connection hijacking",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-157950",
-      "summary": "CVE ID :CVE-2026-157950 Published : Dec. 24, 2026, 3:18 p.m. | 8 hours, 32 minutes ago Description :A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP...",
+      "summary": "CVE ID :CVE-2026-157950 Published : Dec. 24, 2026, 3:18 p.m. | 11 hours, 23 minutes ago Description :A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP...",
       "source": "CVE Feed",
       "published": "2026-12-24T15:18:06+00:00"
     },
     {
       "title": "CVE-2026-155451 - Broken Object Level Authorization (BOLA) on NPA enrollment endpoint",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-155451",
-      "summary": "CVE ID :CVE-2026-155451 Published : Dec. 24, 2026, 3:18 p.m. | 8 hours, 32 minutes ago Description :Netskope is notified about the Broken Object Level Authorization (BOLA) issue on Netskope Private...",
+      "summary": "CVE ID :CVE-2026-155451 Published : Dec. 24, 2026, 3:18 p.m. | 11 hours, 23 minutes ago Description :Netskope is notified about the Broken Object Level Authorization (BOLA) issue on Netskope Private...",
       "source": "CVE Feed",
       "published": "2026-12-24T15:18:06+00:00"
     },
     {
       "title": "CVE-2026-143923 - Dell Unisphere for PowerMax SQL Injection Vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-143923",
-      "summary": "CVE ID :CVE-2026-143923 Published : Dec. 24, 2026, 3:18 p.m. | 8 hours, 32 minutes ago Description :Dell Unisphere for PowerMax contains an SQL injection vulnerability in the system database backup...",
+      "summary": "CVE ID :CVE-2026-143923 Published : Dec. 24, 2026, 3:18 p.m. | 11 hours, 23 minutes ago Description :Dell Unisphere for PowerMax contains an SQL injection vulnerability in the system database backup...",
       "source": "CVE Feed",
       "published": "2026-12-24T15:18:05+00:00"
     },
     {
       "title": "CVE-2026-128940 - Dell System Update Integer Overflow Vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-128940",
-      "summary": "CVE ID :CVE-2026-128940 Published : Dec. 24, 2026, 3:18 p.m. | 8 hours, 32 minutes ago Description :Dell System Update, versions prior to 2.3.0.2, contains an Integer Overflow or Wraparound...",
+      "summary": "CVE ID :CVE-2026-128940 Published : Dec. 24, 2026, 3:18 p.m. | 11 hours, 23 minutes ago Description :Dell System Update, versions prior to 2.3.0.2, contains an Integer Overflow or Wraparound...",
       "source": "CVE Feed",
       "published": "2026-12-24T15:18:05+00:00"
     },
     {
       "title": "CVE-2026-128932 - Dell System Update Incorrect Permission Assignment Vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-128932",
-      "summary": "CVE ID :CVE-2026-128932 Published : Dec. 24, 2026, 3:18 p.m. | 8 hours, 32 minutes ago Description :Dell System Update, versions prior to 2.3.0.2, contains an Incorrect Permission Assignment for...",
-      "source": "CVE Feed",
-      "published": "2026-12-24T15:18:04+00:00"
-    },
-    {
-      "title": "CVE-2026-128930 - Dell System Update Improper Verification of Cryptographic Signature Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128930",
-      "summary": "CVE ID :CVE-2026-128930 Published : Dec. 24, 2026, 3:18 p.m. | 8 hours, 32 minutes ago Description :Dell System Update, versions prior to 2.3.0.2, contains an Improper Verification of Cryptographic...",
+      "summary": "CVE ID :CVE-2026-128932 Published : Dec. 24, 2026, 3:18 p.m. | 11 hours, 23 minutes ago Description :Dell System Update, versions prior to 2.3.0.2, contains an Incorrect Permission Assignment for...",
       "source": "CVE Feed",
       "published": "2026-12-24T15:18:04+00:00"
     },
