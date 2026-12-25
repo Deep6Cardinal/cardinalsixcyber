@@ -1,6 +1,62 @@
 {
-  "last_updated": "2026-12-25T18:06:00.698056+00:00",
+  "last_updated": "2026-12-25T23:37:50.925099+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-110355 - Imperia CMS Server-Side Template Injection Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-110355",
+      "summary": "CVE ID :CVE-2026-110355 Published : Dec. 25, 2026, 11:23 p.m. | 14 minutes ago Description :In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T23:23:39+00:00"
+    },
+    {
+      "title": "CVE-2026-144715 - MIT Kerberos KDB Memory Corruption",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144715",
+      "summary": "CVE ID :CVE-2026-144715 Published : Dec. 25, 2026, 11:18 p.m. | 19 minutes ago Description :In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T23:18:13+00:00"
+    },
+    {
+      "title": "CVE-2026-108172 - Docusnap Server Insecure Deserialization and Cryptographic Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-108172",
+      "summary": "CVE ID :CVE-2026-108172 Published : Dec. 25, 2026, 11:18 p.m. | 19 minutes ago Description :Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T23:18:12+00:00"
+    },
+    {
+      "title": "CVE-2026-124454 - KDE Okular Use-After-Free Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-124454",
+      "summary": "CVE ID :CVE-2026-124454 Published : Dec. 25, 2026, 11:13 p.m. | 24 minutes ago Description :KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T23:13:40+00:00"
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime...",
+      "source": "The Hacker News",
+      "published": "2026-12-25T22:10:54+00:00"
+    },
+    {
+      "title": "CVE-2026-132820 - strongSwan libstrongswan X.509 Extension Parsing Authentication Bypass",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132820",
+      "summary": "CVE ID :CVE-2026-132820 Published : Dec. 25, 2026, 8:18 p.m. | 3 hours, 19 minutes ago Description :In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T20:18:18+00:00"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target...",
+      "source": "The Hacker News",
+      "published": "2026-12-25T18:28:52+00:00"
+    },
+    {
+      "title": "CVE-2026-160039 - HexaCluster pg_dbms_job Privilege Escalation",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160039",
+      "summary": "CVE ID :CVE-2026-160039 Published : Dec. 25, 2026, 6:18 p.m. | 5 hours, 18 minutes ago Description :The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T18:18:59+00:00"
+    },
     {
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
@@ -9,46 +65,46 @@
       "published": "2026-12-25T17:19:21+00:00"
     },
     {
+      "title": "CVE-2026-160025 - Websoft9 before 2.4.7 Hard-coded API Key in apphub Control-Plane API",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160025",
+      "summary": "CVE ID :CVE-2026-160025 Published : Dec. 25, 2026, 4:18 p.m. | 7 hours, 19 minutes ago Description :Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T16:18:30+00:00"
+    },
+    {
+      "title": "CVE-2026-160024 - Websoft9 before 2.4.7 Missing Authentication via apphub API Key Skip List",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160024",
+      "summary": "CVE ID :CVE-2026-160024 Published : Dec. 25, 2026, 4:18 p.m. | 7 hours, 19 minutes ago Description :Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T16:18:30+00:00"
+    },
+    {
+      "title": "CVE-2026-160023 - Magnitude CLI before 0.1.4 Permissive CORS Policy via null Origin in ACN Service",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160023",
+      "summary": "CVE ID :CVE-2026-160023 Published : Dec. 25, 2026, 4:18 p.m. | 7 hours, 19 minutes ago Description :Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T16:18:29+00:00"
+    },
+    {
+      "title": "CVE-2026-160021 - Taskosaur before 0.1.4 Cross-Tenant Task Takeover via Jira Sync",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160021",
+      "summary": "CVE ID :CVE-2026-160021 Published : Dec. 25, 2026, 4:18 p.m. | 7 hours, 19 minutes ago Description :Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T16:18:29+00:00"
+    },
+    {
+      "title": "CVE-2026-160020 - ai-jail 3.8.0 before 3.10.2 Sandbox Escape via --protect-git-metadata Bypass",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160020",
+      "summary": "CVE ID :CVE-2026-160020 Published : Dec. 25, 2026, 4:18 p.m. | 7 hours, 19 minutes ago Description :ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-metadata that...",
+      "source": "CVE Feed",
+      "published": "2026-12-25T16:18:29+00:00"
+    },
+    {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
       "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management...",
       "source": "The Hacker News",
       "published": "2026-12-25T15:53:47+00:00"
-    },
-    {
-      "title": "CVE-2026-160020 - ai-jail 3.8.0 before 3.10.2 Sandbox Escape via --protect-git-metadata Bypass",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160020",
-      "summary": "CVE ID :CVE-2026-160020 Published : Dec. 25, 2026, 3:31 p.m. | 54 minutes ago Description :ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-metadata that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T15:31:10+00:00"
-    },
-    {
-      "title": "CVE-2026-160021 - Taskosaur before 0.1.4 Cross-Tenant Task Takeover via Jira Sync",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160021",
-      "summary": "CVE ID :CVE-2026-160021 Published : Dec. 25, 2026, 3:31 p.m. | 54 minutes ago Description :Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T15:31:09+00:00"
-    },
-    {
-      "title": "CVE-2026-160023 - Magnitude CLI before 0.1.4 Permissive CORS Policy via null Origin in ACN Service",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160023",
-      "summary": "CVE ID :CVE-2026-160023 Published : Dec. 25, 2026, 3:31 p.m. | 54 minutes ago Description :Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin()...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T15:31:07+00:00"
-    },
-    {
-      "title": "CVE-2026-160024 - Websoft9 before 2.4.7 Missing Authentication via apphub API Key Skip List",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160024",
-      "summary": "CVE ID :CVE-2026-160024 Published : Dec. 25, 2026, 3:31 p.m. | 54 minutes ago Description :Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T15:31:06+00:00"
-    },
-    {
-      "title": "CVE-2026-160025 - Websoft9 before 2.4.7 Hard-coded API Key in apphub Control-Plane API",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160025",
-      "summary": "CVE ID :CVE-2026-160025 Published : Dec. 25, 2026, 3:31 p.m. | 54 minutes ago Description :Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T15:31:05+00:00"
     },
     {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -60,28 +116,28 @@
     {
       "title": "CVE-2026-157153 - WordPress LeadConnector plugin < 4.0.10 - Cross Site Request Forgery (CSRF) vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-157153",
-      "summary": "CVE ID :CVE-2026-157153 Published : Dec. 25, 2026, 2:19 p.m. | 2 hours, 6 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector leadconnector allows...",
+      "summary": "CVE ID :CVE-2026-157153 Published : Dec. 25, 2026, 2:19 p.m. | 9 hours, 18 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector leadconnector allows...",
       "source": "CVE Feed",
       "published": "2026-12-25T14:19:03+00:00"
     },
     {
       "title": "CVE-2026-152531 - WordPress Noptin plugin < 4.5.2 - Cross Site Request Forgery (CSRF) vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-152531",
-      "summary": "CVE ID :CVE-2026-152531 Published : Dec. 25, 2026, 2:19 p.m. | 2 hours, 6 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team Noptin...",
+      "summary": "CVE ID :CVE-2026-152531 Published : Dec. 25, 2026, 2:19 p.m. | 9 hours, 18 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team Noptin...",
       "source": "CVE Feed",
       "published": "2026-12-25T14:19:01+00:00"
     },
     {
       "title": "CVE-2026-152469 - WordPress Abandoned Cart Lite for WooCommerce plugin < 7.0.1 - Cross Site Request Forgery (CSRF) vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-152469",
-      "summary": "CVE ID :CVE-2026-152469 Published : Dec. 25, 2026, 2:19 p.m. | 2 hours, 6 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite for...",
+      "summary": "CVE ID :CVE-2026-152469 Published : Dec. 25, 2026, 2:19 p.m. | 9 hours, 18 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite for...",
       "source": "CVE Feed",
       "published": "2026-12-25T14:19:00+00:00"
     },
     {
       "title": "CVE-2026-150905 - WordPress Thim Elementor Kit plugin < 1.5.2 - Cross Site Request Forgery (CSRF) vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-150905",
-      "summary": "CVE ID :CVE-2026-150905 Published : Dec. 25, 2026, 1:18 p.m. | 3 hours, 7 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit thim-elementor-kit...",
+      "summary": "CVE ID :CVE-2026-150905 Published : Dec. 25, 2026, 1:18 p.m. | 10 hours, 19 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit thim-elementor-kit...",
       "source": "CVE Feed",
       "published": "2026-12-25T13:18:10+00:00"
     },
@@ -95,63 +151,63 @@
     {
       "title": "CVE-2026-159714 - JetBrains Hub Privilege Escalation via Group Synchronization",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159714",
-      "summary": "CVE ID :CVE-2026-159714 Published : Dec. 25, 2026, 12:19 p.m. | 4 hours, 5 minutes ago Description :In JetBrains Hub before 2026.3.2121 group synchronization identified Google Workspace groups by...",
+      "summary": "CVE ID :CVE-2026-159714 Published : Dec. 25, 2026, 12:19 p.m. | 11 hours, 18 minutes ago Description :In JetBrains Hub before 2026.3.2121 group synchronization identified Google Workspace groups by...",
       "source": "CVE Feed",
       "published": "2026-12-25T12:19:40+00:00"
     },
     {
       "title": "CVE-2026-159702 - TastyIgniter ti-ext-user 4.0.0 before 4.4.3 and core 4.0.0 before 4.6.5 Privilege Escalation via super_user",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159702",
-      "summary": "CVE ID :CVE-2026-159702 Published : Dec. 25, 2026, 11:18 a.m. | 5 hours, 7 minutes ago Description :TastyIgniter ti-ext-user 4.0.0 before 4.4.3 and core 4.0.0 before 4.6.5 contain a mass assignment...",
+      "summary": "CVE ID :CVE-2026-159702 Published : Dec. 25, 2026, 11:18 a.m. | 12 hours, 19 minutes ago Description :TastyIgniter ti-ext-user 4.0.0 before 4.4.3 and core 4.0.0 before 4.6.5 contain a mass assignment...",
       "source": "CVE Feed",
       "published": "2026-12-25T11:18:03+00:00"
     },
     {
       "title": "CVE-2026-159701 - TastyIgniter ti-ext-api 4.0.0 before 4.6.6 Missing Authorization via Nested Relation Writes",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159701",
-      "summary": "CVE ID :CVE-2026-159701 Published : Dec. 25, 2026, 11:18 a.m. | 5 hours, 7 minutes ago Description :TastyIgniter ti-ext-api 4.0.0 before 4.6.6 contains a missing authorization vulnerability in...",
+      "summary": "CVE ID :CVE-2026-159701 Published : Dec. 25, 2026, 11:18 a.m. | 12 hours, 19 minutes ago Description :TastyIgniter ti-ext-api 4.0.0 before 4.6.6 contains a missing authorization vulnerability in...",
       "source": "CVE Feed",
       "published": "2026-12-25T11:18:03+00:00"
     },
     {
       "title": "CVE-2026-159700 - TastyIgniter Core 4.0.0 before 4.6.5 Stored XSS via Admin Table Widget",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159700",
-      "summary": "CVE ID :CVE-2026-159700 Published : Dec. 25, 2026, 11:18 a.m. | 5 hours, 7 minutes ago Description :TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the...",
+      "summary": "CVE ID :CVE-2026-159700 Published : Dec. 25, 2026, 11:18 a.m. | 12 hours, 19 minutes ago Description :TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the...",
       "source": "CVE Feed",
       "published": "2026-12-25T11:18:03+00:00"
     },
     {
       "title": "CVE-2026-159698 - TastyIgniter ti-theme-orange 4.1.5 before 4.6.2 Payment Amount Manipulation via onChoosePayment",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159698",
-      "summary": "CVE ID :CVE-2026-159698 Published : Dec. 25, 2026, 11:18 a.m. | 5 hours, 7 minutes ago Description :TastyIgniter ti-theme-orange 4.1.5 before 4.6.2 contains an improper workflow enforcement...",
+      "summary": "CVE ID :CVE-2026-159698 Published : Dec. 25, 2026, 11:18 a.m. | 12 hours, 19 minutes ago Description :TastyIgniter ti-theme-orange 4.1.5 before 4.6.2 contains an improper workflow enforcement...",
       "source": "CVE Feed",
       "published": "2026-12-25T11:18:03+00:00"
     },
     {
       "title": "CVE-2026-159697 - NocoBase plugin-file-manager before 2.2.65 Incorrect Authorization via attachments:create",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159697",
-      "summary": "CVE ID :CVE-2026-159697 Published : Dec. 25, 2026, 11:18 a.m. | 5 hours, 7 minutes ago Description :NocoBase @nocobase/plugin-file-manager before 2.2.65 contains an incorrect authorization...",
+      "summary": "CVE ID :CVE-2026-159697 Published : Dec. 25, 2026, 11:18 a.m. | 12 hours, 19 minutes ago Description :NocoBase @nocobase/plugin-file-manager before 2.2.65 contains an incorrect authorization...",
       "source": "CVE Feed",
       "published": "2026-12-25T11:18:02+00:00"
     },
     {
       "title": "CVE-2023-54429 - http-proxy 0.5.10 through 1.18.1 Denial of Service via Trailer Request Header",
       "link": "https://cvefeed.io/vuln/detail/CVE-2023-54429",
-      "summary": "CVE ID :CVE-2023-54429 Published : Dec. 25, 2026, 11:18 a.m. | 5 hours, 7 minutes ago Description :http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in...",
+      "summary": "CVE ID :CVE-2023-54429 Published : Dec. 25, 2026, 11:18 a.m. | 12 hours, 19 minutes ago Description :http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing()...",
       "source": "CVE Feed",
       "published": "2026-12-25T11:18:00+00:00"
     },
     {
       "title": "CVE-2022-51037 - node-fetch 3.0.0 through 3.3.2 Denial of Service via Redirect Handling",
       "link": "https://cvefeed.io/vuln/detail/CVE-2022-51037",
-      "summary": "CVE ID :CVE-2022-51037 Published : Dec. 25, 2026, 11:17 a.m. | 5 hours, 7 minutes ago Description :node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception...",
+      "summary": "CVE ID :CVE-2022-51037 Published : Dec. 25, 2026, 11:17 a.m. | 12 hours, 19 minutes ago Description :node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught...",
       "source": "CVE Feed",
       "published": "2026-12-25T11:17:59+00:00"
     },
     {
       "title": "CVE-2026-159657 - OpenAirInterface oai-cn5g-smf Nsmf_EventExposure Subscriptions API smf-http2-server.cpp uncaught exception",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-159657",
-      "summary": "CVE ID :CVE-2026-159657 Published : Dec. 25, 2026, 10:18 a.m. | 6 hours, 7 minutes ago Description :A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an unknown...",
+      "summary": "CVE ID :CVE-2026-159657 Published : Dec. 25, 2026, 10:18 a.m. | 13 hours, 19 minutes ago Description :A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an...",
       "source": "CVE Feed",
       "published": "2026-12-25T10:18:03+00:00"
     },
@@ -165,23 +221,9 @@
     {
       "title": "CVE-2026-94234 - EMMA APP Identity Authentication Bypass Vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-94234",
-      "summary": "CVE ID :CVE-2026-94234 Published : Dec. 25, 2026, 9:18 a.m. | 7 hours, 7 minutes ago Description :The EMMA APP has an identity authentication bypass vulnerability. Successful exploitation of this...",
+      "summary": "CVE ID :CVE-2026-94234 Published : Dec. 25, 2026, 9:18 a.m. | 14 hours, 19 minutes ago Description :The EMMA APP has an identity authentication bypass vulnerability. Successful exploitation of this...",
       "source": "CVE Feed",
       "published": "2026-12-25T09:18:02+00:00"
-    },
-    {
-      "title": "CVE-2026-159545 - D-Link DIR-X3000Z BusyBox backup urldecode algorithmic complexity",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159545",
-      "summary": "CVE ID :CVE-2026-159545 Published : Dec. 25, 2026, 9:18 a.m. | 7 hours, 7 minutes ago Description :A security flaw has been discovered in D-Link DIR-X3000Z 1.0.3.250716. This vulnerability affects...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T09:18:01+00:00"
-    },
-    {
-      "title": "CVE-2026-159543 - D-Link DIR-1260 anweb recursion",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159543",
-      "summary": "CVE ID :CVE-2026-159543 Published : Dec. 25, 2026, 9:18 a.m. | 7 hours, 7 minutes ago Description :A vulnerability was determined in D-Link DIR-1260 4.0.1. Affected by this issue is some unknown...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T09:18:00+00:00"
     },
     {
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
@@ -189,34 +231,6 @@
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The...",
       "source": "The Hacker News",
       "published": "2026-12-25T09:15:38+00:00"
-    },
-    {
-      "title": "CVE-2026-159364 - OpenAirInterface oai-cn5g-amf N1N2MessageCollectionDocumentApiImpl.cpp n1_n2_message_transfer uncaught exception",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159364",
-      "summary": "CVE ID :CVE-2026-159364 Published : Dec. 25, 2026, 7:18 a.m. | 9 hours, 6 minutes ago Description :A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T07:18:33+00:00"
-    },
-    {
-      "title": "CVE-2026-159363 - OpenAirInterface oai-cn5g-amf AMF SBI N1N2MessageCollectionDocumentApiImpl.cpp n1_n2_message_transfer uncaught exception",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159363",
-      "summary": "CVE ID :CVE-2026-159363 Published : Dec. 25, 2026, 7:18 a.m. | 9 hours, 6 minutes ago Description :A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T07:18:33+00:00"
-    },
-    {
-      "title": "CVE-2026-158623 - DOM-Based Cross-Site Scripting in UX4G Search, Dropdown and Combobox Components",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158623",
-      "summary": "CVE ID :CVE-2026-158623 Published : Dec. 25, 2026, 7:18 a.m. | 9 hours, 6 minutes ago Description :This vulnerability exists in the UX4G Search, Dropdown and Combobox components due to improper...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T07:18:31+00:00"
-    },
-    {
-      "title": "CVE-2026-158622 - Cross-Site Scripting in UX4G Popover Components",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158622",
-      "summary": "CVE ID :CVE-2026-158622 Published : Dec. 25, 2026, 7:18 a.m. | 9 hours, 6 minutes ago Description :This vulnerability exists in the UX4G popover components due to inadequate sanitization of content...",
-      "source": "CVE Feed",
-      "published": "2026-12-25T07:18:31+00:00"
     },
     {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -903,20 +917,6 @@
       "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result...",
       "source": "The Hacker News",
       "published": "2026-12-19T07:23:54+00:00"
-    },
-    {
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram...",
-      "source": "The Hacker News",
-      "published": "2026-12-19T06:57:04+00:00"
-    },
-    {
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager...",
-      "source": "The Hacker News",
-      "published": "2026-12-19T06:49:06+00:00"
     },
     {
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
