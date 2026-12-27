@@ -1,12 +1,180 @@
 {
-  "last_updated": "2026-12-27T07:58:47.354138+00:00",
+  "last_updated": "2026-12-27T15:07:10.808309+00:00",
   "articles": [
     {
-      "title": "CVE-2026-55802 - MinIO AIStor Improper JWT Issuer Validation Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-55802",
-      "summary": "CVE ID :CVE-2026-55802 Published : Dec. 27, 2026, 6:18 a.m. | 1 hour, 3 minutes ago Description :MinIO AIStor from RELEASE.2022-04-29T01-27-09Z and before RELEASE.2026-05-28T20-50-32Z does not...",
+      "title": "CVE-2026-160185 - HestiaCP v-change-web-domain-ftp-path os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160185",
+      "summary": "CVE ID :CVE-2026-160185 Published : Dec. 27, 2026, 2:45 p.m. | 15 minutes ago Description :A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown...",
       "source": "CVE Feed",
-      "published": "2026-12-27T06:18:08+00:00"
+      "published": "2026-12-27T14:45:12+00:00"
+    },
+    {
+      "title": "CVE-2026-160184 - HestiaCP SSH Key Deletion v-delete-user-ssh-key os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160184",
+      "summary": "CVE ID :CVE-2026-160184 Published : Dec. 27, 2026, 2:30 p.m. | 30 minutes ago Description :A vulnerability was found in HestiaCP up to 1.10.5. Affected by this vulnerability is an unknown...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:30:18+00:00"
+    },
+    {
+      "title": "CVE-2026-160581 - LimeSurvey 4.4.0 before 7.16.0 Privilege Escalation via Survey Group Reassignment",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160581",
+      "summary": "CVE ID :CVE-2026-160581 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :LimeSurvey 4.4.0 before 7.16.0 contains an incorrect authorization vulnerability that allows authenticated...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:51+00:00"
+    },
+    {
+      "title": "CVE-2026-160579 - NASA CryptoLib through 1.5.2 AES-GCM Nonce Reuse via IV Counter Rollover",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160579",
+      "summary": "CVE ID :CVE-2026-160579 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that silently...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:51+00:00"
+    },
+    {
+      "title": "CVE-2026-160578 - NASA CryptoLib through 1.5.2 Out-of-Bounds Read via Crypto_TC_ProcessSecurity_Cam",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160578",
+      "summary": "CVE ID :CVE-2026-160578 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :NASA CryptoLib through 1.5.2 contains an out-of-bounds read vulnerability in Crypto_TC_ProcessSecurity_Cam()...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:51+00:00"
+    },
+    {
+      "title": "CVE-2026-160577 - Lektor through 3.3.14 and 3.4.0b15 Path Traversal via Child Slug Artifact Name",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160577",
+      "summary": "CVE ID :CVE-2026-160577 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :Lektor through 3.3.14 and 3.4.0b15 contains a path traversal vulnerability that allows unauthenticated...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:50+00:00"
+    },
+    {
+      "title": "CVE-2026-160575 - istanbul-middleware-ts before 1.1.5 Path Traversal via /merge Coverage File Paths",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160575",
+      "summary": "CVE ID :CVE-2026-160575 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :istanbul-middleware-ts before 1.1.5 contains a path traversal vulnerability that allows unauthenticated...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:50+00:00"
+    },
+    {
+      "title": "CVE-2026-160574 - Seroval before 1.5.6 Denial of Service via Uncontrolled Recursion in serializeAsync",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160574",
+      "summary": "CVE ID :CVE-2026-160574 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :Seroval before 1.5.6 contains an uncontrolled recursion vulnerability in parseAsync() that lacks the...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:50+00:00"
+    },
+    {
+      "title": "CVE-2026-160570 - GoDoxy 0.30.1 before 0.36.1 Authentication Bypass via Non-Canonical Paths",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160570",
+      "summary": "CVE ID :CVE-2026-160570 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :GoDoxy 0.30.1 before 0.36.1 contains an authentication bypass vulnerability in parseOnAtom() that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:44+00:00"
+    },
+    {
+      "title": "CVE-2026-160569 - ESPnet before 202609.post2 RCE via Unsafe YAML Load of ParallelWaveGAN Config",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160569",
+      "summary": "CVE ID :CVE-2026-160569 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :ESPnet before 202609.post2 contains an unsafe deserialization vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:44+00:00"
+    },
+    {
+      "title": "CVE-2026-160567 - OpenCOOP opencode-plugin before 1.15.0 Missing Authentication via MCP Transport",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160567",
+      "summary": "CVE ID :CVE-2026-160567 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:44+00:00"
+    },
+    {
+      "title": "CVE-2026-160562 - SiYuan through 3.9.1 Stored XSS via Database Rollup Block Identifiers",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160562",
+      "summary": "CVE ID :CVE-2026-160562 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :SiYuan through 3.9.1 contains a stored cross-site scripting vulnerability that allows attackers to inject...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:43+00:00"
+    },
+    {
+      "title": "CVE-2026-160560 - iot-master 0.7.0 Missing Authorization via POST /api/password/:id",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160560",
+      "summary": "CVE ID :CVE-2026-160560 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :iot-master 0.7.0 contains a missing authorization vulnerability in the userPassword handler that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:42+00:00"
+    },
+    {
+      "title": "CVE-2026-160558 - OSHMI through 6.32 Local File Read via file: Scheme Bypass in proxy.php",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160558",
+      "summary": "CVE ID :CVE-2026-160558 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :OSHMI through 6.32 contains a validate-before-canonicalize flaw in htdocs/proxy.php that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:42+00:00"
+    },
+    {
+      "title": "CVE-2026-160556 - omxremote through 0.2.0 Path Traversal via file Parameter in /remove",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160556",
+      "summary": "CVE ID :CVE-2026-160556 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:41+00:00"
+    },
+    {
+      "title": "CVE-2026-160555 - brook-web through 1.1 Unauthenticated OS Command Injection via /api/addport",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160555",
+      "summary": "CVE ID :CVE-2026-160555 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:41+00:00"
+    },
+    {
+      "title": "CVE-2026-160554 - ZanborPanel through 2.5 SQL Injection via code Parameter in callback_zarinpal.php",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160554",
+      "summary": "CVE ID :CVE-2026-160554 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :ZanborPanel through 2.5 contains an sql injection vulnerability in api/callback_zarinpal.php that allows...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:41+00:00"
+    },
+    {
+      "title": "CVE-2026-160553 - Gossa through 1.1.2 Hidden File Protection Bypass via /rpc Path",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160553",
+      "summary": "CVE ID :CVE-2026-160553 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :Gossa through 1.1.2 contains an improper path equivalence resolution vulnerability in enforcePath() that...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:41+00:00"
+    },
+    {
+      "title": "CVE-2026-160552 - canSnippet through 2.0.0 SQL Injection via tag Parameter in tags.php",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160552",
+      "summary": "CVE ID :CVE-2026-160552 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :canSnippet through 2.0.0 contains an sql injection vulnerability in tags.php that allows unauthenticated...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:41+00:00"
+    },
+    {
+      "title": "CVE-2026-160551 - SadFile through 2.0 Authentication Bypass via islogin() Execution After Redirect",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160551",
+      "summary": "CVE ID :CVE-2026-160551 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:40+00:00"
+    },
+    {
+      "title": "CVE-2026-160550 - Conquest DICOM Server before 1.5.0h Path Traversal via Ladle Webserver Routes",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160550",
+      "summary": "CVE ID :CVE-2026-160550 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :Conquest DICOM Server before 1.5.0h contains a path traversal vulnerability in the Ladle webserver that...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:40+00:00"
+    },
+    {
+      "title": "CVE-2026-160180 - Linksys E5600 mod_session improper authentication",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160180",
+      "summary": "CVE ID :CVE-2026-160180 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:39+00:00"
+    },
+    {
+      "title": "CVE-2023-54431 - Spug through 4.1.2 OS Command Injection via deploy_id in Deploy Request Upload",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2023-54431",
+      "summary": "CVE ID :CVE-2023-54431 Published : Dec. 27, 2026, 2:19 p.m. | 40 minutes ago Description :Spug through 4.1.2 contains an OS command injection vulnerability in do_upload() that allows authenticated...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T14:19:37+00:00"
+    },
+    {
+      "title": "CVE-2026-160176 - D-Link DCS-6501LH aoni_ipc mydlink_set_hostname os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160176",
+      "summary": "CVE ID :CVE-2026-160176 Published : Dec. 27, 2026, 1:18 p.m. | 1 hour, 42 minutes ago Description :A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T13:18:01+00:00"
+    },
+    {
+      "title": "CVE-2026-152549 - WordPress Order Delivery Date for WooCommerce plugin < 5.0.1 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152549",
+      "summary": "CVE ID :CVE-2026-152549 Published : Dec. 27, 2026, 8:18 a.m. | 6 hours, 42 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date for...",
+      "source": "CVE Feed",
+      "published": "2026-12-27T08:18:31+00:00"
     },
     {
       "title": "CISA KEV Weekly Briefing: Week 52",
@@ -14,174 +182,6 @@
       "summary": "CISA KEV Weekly Briefing: Week 52 December is approaching its close, but the threat landscape is showing no signs of slowing down.For Week 52, CISA’s Known Exploited Vulnerabilities (KEV) Catalog...",
       "source": "CVE Newsroom",
       "published": "2026-12-27T05:04:57+00:00"
-    },
-    {
-      "title": "CVE-2026-160449 - Portabase 1.38.0 before 1.39.3 Master Key Disclosure via Legacy Backup Restore",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160449",
-      "summary": "CVE ID :CVE-2026-160449 Published : Dec. 27, 2026, 4:18 a.m. | 3 hours, 3 minutes ago Description :Portabase 1.38.0 before 1.39.3 contains an incorrect authorization vulnerability in restoreKeyFor()...",
-      "source": "CVE Feed",
-      "published": "2026-12-27T04:18:06+00:00"
-    },
-    {
-      "title": "CVE-2026-160446 - L-Shop 1.0.0-beta2 Payment Callback Forgery via Disabled Robokassa Payer",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160446",
-      "summary": "CVE ID :CVE-2026-160446 Published : Dec. 27, 2026, 4:18 a.m. | 3 hours, 3 minutes ago Description :L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerability that...",
-      "source": "CVE Feed",
-      "published": "2026-12-27T04:18:05+00:00"
-    },
-    {
-      "title": "CVE-2026-160445 - Mouthful 1.1.1 through 1.2.0 Authentication Bypass via Password Login on OAuth-Only Instances",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160445",
-      "summary": "CVE ID :CVE-2026-160445 Published : Dec. 27, 2026, 4:18 a.m. | 3 hours, 3 minutes ago Description :Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that...",
-      "source": "CVE Feed",
-      "published": "2026-12-27T04:18:05+00:00"
-    },
-    {
-      "title": "CVE-2026-159221 - DBMail Authentication Bypass via CRAM-MD5 Response Manipulation",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159221",
-      "summary": "CVE ID :CVE-2026-159221 Published : Dec. 27, 2026, 4:18 a.m. | 3 hours, 3 minutes ago Description :DBMail before 3.5.7 is vulnerable to an unauthenticated IMAP client sending an empty CRAM-MD5...",
-      "source": "CVE Feed",
-      "published": "2026-12-27T04:18:04+00:00"
-    },
-    {
-      "title": "CVE-2026-160421 - SoapyRemote before 0.5.5 Divide By Zero via Empty Stream Channel List",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160421",
-      "summary": "CVE ID :CVE-2026-160421 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :SoapyRemote before 0.5.5 contains a divide by zero vulnerability in the SoapyStreamEndpoint...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:42+00:00"
-    },
-    {
-      "title": "CVE-2026-160420 - SoapyRemote before 0.5.5 Integer Underflow via Client-Supplied Stream MTU",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160420",
-      "summary": "CVE ID :CVE-2026-160420 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :SoapyRemote before 0.5.5 contains an integer underflow vulnerability in the SoapyStreamEndpoint...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:42+00:00"
-    },
-    {
-      "title": "CVE-2026-160417 - xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 Signature Forgery via Empty HMAC Key",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160417",
-      "summary": "CVE ID :CVE-2026-160417 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:41+00:00"
-    },
-    {
-      "title": "CVE-2026-160415 - Volumio before 4.264 Unauthenticated OS Command Injection via Socket.IO callMethod",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160415",
-      "summary": "CVE ID :CVE-2026-160415 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:40+00:00"
-    },
-    {
-      "title": "CVE-2026-160414 - OpenSign through 3.3.3 Account Takeover via Email Address Default Password",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160414",
-      "summary": "CVE ID :CVE-2026-160414 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:40+00:00"
-    },
-    {
-      "title": "CVE-2026-160413 - Spug 4.0.0 through 4.1.2 Path Traversal File Write via Pipeline Upload",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160413",
-      "summary": "CVE ID :CVE-2026-160413 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :Spug 4.0.0 through 4.1.2 contains a path traversal vulnerability in handle_data_upload() that...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:40+00:00"
-    },
-    {
-      "title": "CVE-2026-160412 - Kan before 0.9.0 Workspace Admin Takeover via memberPublicId in Invite callbackURL",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160412",
-      "summary": "CVE ID :CVE-2026-160412 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :Kan before 0.9.0 contains an authorization bypass vulnerability that allows workspace members to...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:40+00:00"
-    },
-    {
-      "title": "CVE-2026-160397 - Expr before 1.18.2 Memory Budget Bypass via toJSON, string and flatten",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160397",
-      "summary": "CVE ID :CVE-2026-160397 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :Expr before 1.18.2 contains an allocation of resources without limits vulnerability in the toJSON...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:36+00:00"
-    },
-    {
-      "title": "CVE-2026-160395 - Cronicle through 0.9.150 Privilege Escalation via JOB_LOG Symlink Following",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160395",
-      "summary": "CVE ID :CVE-2026-160395 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :Cronicle through 0.9.150 contains an improper link resolution vulnerability in job log handling in...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:36+00:00"
-    },
-    {
-      "title": "CVE-2026-160393 - Sdcb Chats before 1.17.1.811 Stored XSS via Uploaded File Content-Type",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160393",
-      "summary": "CVE ID :CVE-2026-160393 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :Sdcb Chats before 1.17.1.811 contains a stored cross-site scripting vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:36+00:00"
-    },
-    {
-      "title": "CVE-2026-160392 - Sdcb Chats before 1.17.1.811 Default Cryptographic Key via ENCRYPTION_PASSWORD",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160392",
-      "summary": "CVE ID :CVE-2026-160392 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :Sdcb Chats before 1.17.1.811 contains a default cryptographic key vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:35+00:00"
-    },
-    {
-      "title": "CVE-2026-160390 - APITable before 1.14.0-beta.1 SSRF via Automation Send Web Request Action",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160390",
-      "summary": "CVE ID :CVE-2026-160390 Published : Dec. 26, 2026, 10:18 p.m. | 9 hours, 2 minutes ago Description :APITable before 1.14.0-beta.1 contains a server-side request forgery vulnerability in the...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T22:18:35+00:00"
-    },
-    {
-      "title": "CVE-2026-160333 - Dozzle before 11.6.0 Cross-Site Request Forgery via Notification and Container Action Routes",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160333",
-      "summary": "CVE ID :CVE-2026-160333 Published : Dec. 26, 2026, 6:19 p.m. | 13 hours, 2 minutes ago Description :Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T18:19:00+00:00"
-    },
-    {
-      "title": "CVE-2026-157922 - Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157922",
-      "summary": "CVE ID :CVE-2026-157922 Published : Dec. 26, 2026, 6:18 p.m. | 13 hours, 2 minutes ago Description :Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T18:18:59+00:00"
-    },
-    {
-      "title": "CVE-2026-156700 - Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156700",
-      "summary": "CVE ID :CVE-2026-156700 Published : Dec. 26, 2026, 6:18 p.m. | 13 hours, 2 minutes ago Description :Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T18:18:59+00:00"
-    },
-    {
-      "title": "CVE-2026-156691 - Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156691",
-      "summary": "CVE ID :CVE-2026-156691 Published : Dec. 26, 2026, 6:18 p.m. | 13 hours, 2 minutes ago Description :Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T18:18:59+00:00"
-    },
-    {
-      "title": "CVE-2026-156687 - Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156687",
-      "summary": "CVE ID :CVE-2026-156687 Published : Dec. 26, 2026, 6:18 p.m. | 13 hours, 2 minutes ago Description :Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T18:18:59+00:00"
-    },
-    {
-      "title": "CVE-2026-156685 - Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156685",
-      "summary": "CVE ID :CVE-2026-156685 Published : Dec. 26, 2026, 6:18 p.m. | 13 hours, 2 minutes ago Description :Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T18:18:58+00:00"
-    },
-    {
-      "title": "CVE-2026-156699 - Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman extension 2.0.0-4.3.5",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156699",
-      "summary": "CVE ID :CVE-2026-156699 Published : Dec. 26, 2026, 5:17 p.m. | 14 hours, 4 minutes ago Description :Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T17:17:24+00:00"
-    },
-    {
-      "title": "CVE-2026-156695 - Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG extension 1.0.0-6.1.4",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156695",
-      "summary": "CVE ID :CVE-2026-156695 Published : Dec. 26, 2026, 5:17 p.m. | 14 hours, 4 minutes ago Description :Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in...",
-      "source": "CVE Feed",
-      "published": "2026-12-26T17:17:24+00:00"
     },
     {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
