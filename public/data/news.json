@@ -1,33 +1,215 @@
 {
-  "last_updated": "2026-12-31T00:44:54.887485+00:00",
+  "last_updated": "2026-12-31T08:48:47.653161+00:00",
   "articles": [
     {
-      "title": "CVE-2026-162794 - Puma: Reactor blocks on `100 Continue` writes to clients that stop reading, stalling other connections",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162794",
-      "summary": "CVE ID :CVE-2026-162794 Published : Dec. 30, 2026, 11:21 p.m. | 48 minutes ago Description :Puma is a Ruby/Rack web server built for parallelism. From 3.8.0 until 7.2.2 and 8.0.3, Puma can perform...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T23:21:07+00:00"
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI...",
+      "source": "SecurityWeek",
+      "published": "2026-12-31T08:33:19+00:00"
     },
     {
-      "title": "CVE-2026-162791 - Puma: Accept loop retries without pausing when out of file descriptors, flooding the log",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162791",
-      "summary": "CVE ID :CVE-2026-162791 Published : Dec. 30, 2026, 11:21 p.m. | 48 minutes ago Description :Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.2 and 8.0.3, Puma immediately retries...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T23:21:07+00:00"
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text...",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T08:15:23+00:00"
     },
     {
-      "title": "CVE-2026-162416 - TOTOLINK EX200 wireless.so setWiFiRepeaterConfig stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162416",
-      "summary": "CVE ID :CVE-2026-162416 Published : Dec. 30, 2026, 11:21 p.m. | 48 minutes ago Description :A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This affects the function...",
+      "title": "CVE-2026-159892 - WordPress Yatra plugin < 3.3.7 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159892",
+      "summary": "CVE ID :CVE-2026-159892 Published : Dec. 31, 2026, 8:01 a.m. | 22 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in MantraBrain Yatra yatra allows Cross Site Request...",
       "source": "CVE Feed",
-      "published": "2026-12-30T23:21:05+00:00"
+      "published": "2026-12-31T08:01:22+00:00"
     },
     {
-      "title": "CVE-2026-162415 - Tenda AC18 httpd formGetDhcpServer stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162415",
-      "summary": "CVE ID :CVE-2026-162415 Published : Dec. 30, 2026, 11:21 p.m. | 48 minutes ago Description :A security flaw has been discovered in Tenda AC18 15.03.05.19(6318). This impacts the function...",
+      "title": "CVE-2026-162740 - ICP DAS UA-5200 Web Server CGI ArmAngstromInstructionSet.js _GetWebAllLink_ os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162740",
+      "summary": "CVE ID :CVE-2026-162740 Published : Dec. 31, 2026, 7:45 a.m. | 38 minutes ago Description :A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function...",
       "source": "CVE Feed",
-      "published": "2026-12-30T23:21:05+00:00"
+      "published": "2026-12-31T07:45:09+00:00"
+    },
+    {
+      "title": "CVE-2026-162739 - ICP DAS UA-2200 LAN IPv4 Static IP ArmAngstromInstructionSet.js Lan2_SetIpv4StaticIp os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162739",
+      "summary": "CVE ID :CVE-2026-162739 Published : Dec. 31, 2026, 7:30 a.m. | 53 minutes ago Description :A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:30:09+00:00"
+    },
+    {
+      "title": "CVE-2026-152486 - WordPress APIExperts Square for WooCommerce plugin < 4.8.0 - SQL Injection vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152486",
+      "summary": "CVE ID :CVE-2026-152486 Published : Dec. 31, 2026, 7:19 a.m. | 1 hour, 3 minutes ago Description :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:19:34+00:00"
+    },
+    {
+      "title": "CVE-2026-159880 - WordPress WS Form LITE plugin < 1.12.28 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159880",
+      "summary": "CVE ID :CVE-2026-159880 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in WS Form WS Form LITE ws-form allows Cross Site...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:41+00:00"
+    },
+    {
+      "title": "CVE-2026-159843 - WordPress Calculated Fields Form plugin < 5.6.1.9 - Cross Site Request Forgery (CSRF) vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159843",
+      "summary": "CVE ID :CVE-2026-159843 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in codepeople Calculated Fields Form...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:40+00:00"
+    },
+    {
+      "title": "CVE-2026-152453 - WordPress Product Catalog Simple plugin <= 1.9.3 - SQL Injection vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152453",
+      "summary": "CVE ID :CVE-2026-152453 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:40+00:00"
+    },
+    {
+      "title": "CVE-2026-128816 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128816",
+      "summary": "CVE ID :CVE-2026-128816 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the WebAllCommandSh function API endpoint of ICP DAS U-7526M firmware version...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:40+00:00"
+    },
+    {
+      "title": "CVE-2026-128815 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128815",
+      "summary": "CVE ID :CVE-2026-128815 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the TestLine function API endpoint of ICP DAS U-7526M firmware version before...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:40+00:00"
+    },
+    {
+      "title": "CVE-2026-128814 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128814",
+      "summary": "CVE ID :CVE-2026-128814 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the ReadRuntimeData and WriteRuntimeData function API endpoints of ICP DAS...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:39+00:00"
+    },
+    {
+      "title": "CVE-2026-128813 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128813",
+      "summary": "CVE ID :CVE-2026-128813 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the GenerateHttpsCertificate function API endpoint of ICP DAS U-7526M...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:39+00:00"
+    },
+    {
+      "title": "CVE-2026-128812 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128812",
+      "summary": "CVE ID :CVE-2026-128812 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the MqttConnectionTest function API endpoint of ICP DAS U-7526M firmware...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:39+00:00"
+    },
+    {
+      "title": "CVE-2026-128811 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128811",
+      "summary": "CVE ID :CVE-2026-128811 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the Curl function API endpoint of ICP DAS U-7526M firmware version before...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:39+00:00"
+    },
+    {
+      "title": "CVE-2026-128810 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128810",
+      "summary": "CVE ID :CVE-2026-128810 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the archive operation function API endpoints of ICP DAS U-7526M firmware...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:39+00:00"
+    },
+    {
+      "title": "CVE-2026-128809 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128809",
+      "summary": "CVE ID :CVE-2026-128809 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the file operation function API endpoints of ICP DAS U-7526M firmware version...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:39+00:00"
+    },
+    {
+      "title": "CVE-2026-128808 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128808",
+      "summary": "CVE ID :CVE-2026-128808 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the VariableInformation API endpoint of ICP DAS U-7526M firmware version...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:38+00:00"
+    },
+    {
+      "title": "CVE-2026-128807 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128807",
+      "summary": "CVE ID :CVE-2026-128807 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the SetAIEnable function API endpoint of ICP DAS U-7526M firmware version...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:38+00:00"
+    },
+    {
+      "title": "CVE-2026-128806 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128806",
+      "summary": "CVE ID :CVE-2026-128806 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the TestTelegram function API endpoint of ICP DAS U-7526M firmware version...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:38+00:00"
+    },
+    {
+      "title": "CVE-2026-128805 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128805",
+      "summary": "CVE ID :CVE-2026-128805 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the TestEmail function API endpoint of ICP DAS U-7526M firmware version...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:38+00:00"
+    },
+    {
+      "title": "CVE-2026-128804 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128804",
+      "summary": "CVE ID :CVE-2026-128804 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the SetTime function API endpoint of ICP DAS U-7526M firmware version before...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:38+00:00"
+    },
+    {
+      "title": "CVE-2026-128803 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128803",
+      "summary": "CVE ID :CVE-2026-128803 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the SetHostname function API endpoint of ICP DAS U-7526M firmware version...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:38+00:00"
+    },
+    {
+      "title": "CVE-2026-128802 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128802",
+      "summary": "CVE ID :CVE-2026-128802 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the Ping function API endpoint of ICP DAS U-7526M firmware version before...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:38+00:00"
+    },
+    {
+      "title": "CVE-2026-128801 - ICP DAS U-7526M Firmware - OS Command Injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128801",
+      "summary": "CVE ID :CVE-2026-128801 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :OS Command Injection in the Tools API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:37+00:00"
+    },
+    {
+      "title": "CVE-2026-128800 - ICP DAS U-7526M Firmware - Missing Authentication for Critical Function",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-128800",
+      "summary": "CVE ID :CVE-2026-128800 Published : Dec. 31, 2026, 7:18 a.m. | 1 hour, 4 minutes ago Description :Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:18:37+00:00"
+    },
+    {
+      "title": "CVE-2026-162643 - DVDFab Passkey DVDFAB.SYS exposed ioctl with insufficient access control",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162643",
+      "summary": "CVE ID :CVE-2026-162643 Published : Dec. 31, 2026, 7:15 a.m. | 1 hour, 8 minutes ago Description :A flaw has been found in DVDFab Passkey 8.0.3.10. The affected element is an unknown function in the...",
+      "source": "CVE Feed",
+      "published": "2026-12-31T07:15:09+00:00"
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures...",
+      "source": "The Hacker News",
+      "published": "2026-12-31T02:17:50+00:00"
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the...",
+      "source": "The Hacker News",
+      "published": "2026-12-31T01:18:44+00:00"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "summary": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA...",
+      "source": "CVE Newsroom",
+      "published": "2026-12-31T01:14:13+00:00"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -37,39 +219,11 @@
       "published": "2026-12-30T22:47:28+00:00"
     },
     {
-      "title": "CVE-2026-162730 - Puma: Chunked request bodies with very small chunks allow one client to stall other connections",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162730",
-      "summary": "CVE ID :CVE-2026-162730 Published : Dec. 30, 2026, 10:19 p.m. | 1 hour, 50 minutes ago Description :Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.5, 8.0.6, 8.1.5, and 8.2.1, Puma...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T22:19:17+00:00"
-    },
-    {
-      "title": "CVE-2026-162729 - Puma: Whitespace trimming in request parsing takes quadratic time on JRuby, Ruby 3.0 and Ruby 3.1, allowing one request to stall other connections",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162729",
-      "summary": "CVE ID :CVE-2026-162729 Published : Dec. 30, 2026, 10:19 p.m. | 1 hour, 50 minutes ago Description :Puma is a Ruby/Rack web server built for parallelism. From 6.6.1 until 7.2.5, 8.0.6, 8.1.5, and...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T22:19:17+00:00"
-    },
-    {
       "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
       "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
       "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum...",
       "source": "The Record",
       "published": "2026-12-30T22:00:00+00:00"
-    },
-    {
-      "title": "CVE-2026-68774 - Siemens RUGGEDCOM Improper TLS Certificate Validation Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-68774",
-      "summary": "CVE ID :CVE-2026-68774 Published : Dec. 30, 2026, 9:19 p.m. | 2 hours, 50 minutes ago Description :A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions Severity: 9.1 | CRITICAL...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T21:19:09+00:00"
-    },
-    {
-      "title": "CVE-2026-137675 - Siemens RUGGEDCOM Resource Exhaustion Denial of Service Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137675",
-      "summary": "CVE ID :CVE-2026-137675 Published : Dec. 30, 2026, 9:18 p.m. | 2 hours, 51 minutes ago Description :A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions Severity: 8.7 | HIGH...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T21:18:20+00:00"
     },
     {
       "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
@@ -79,46 +233,11 @@
       "published": "2026-12-30T20:52:00+00:00"
     },
     {
-      "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156608",
-      "summary": "CVE ID :CVE-2026-156608 Published : Dec. 30, 2026, 8:19 p.m. | 3 hours, 49 minutes ago Description :Improper verification of a communication endpoint in the web experience auto-discovery feature in...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T20:19:49+00:00"
-    },
-    {
       "title": "Rhode Island cancels New Year court dates after cyberattack",
       "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
       "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
       "source": "The Record",
       "published": "2026-12-30T19:55:00+00:00"
-    },
-    {
-      "title": "CVE-2026-162663 - Aralez before 0.96.2 Incorrect Authorization via Forward Auth X-Forwarded-Uri",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162663",
-      "summary": "CVE ID :CVE-2026-162663 Published : Dec. 30, 2026, 7:18 p.m. | 4 hours, 50 minutes ago Description :Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate()...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T19:18:45+00:00"
-    },
-    {
-      "title": "CVE-2026-162662 - Ever Gauzy before 111.132.0 Missing Authorization via Plugin Registry Relations",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162662",
-      "summary": "CVE ID :CVE-2026-162662 Published : Dec. 30, 2026, 7:18 p.m. | 4 hours, 50 minutes ago Description :Ever Gauzy before 111.132.0 contains a missing authorization vulnerability that allows...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T19:18:44+00:00"
-    },
-    {
-      "title": "CVE-2026-162661 - mouse-mcp 0.1.0 before 0.1.2 Cleartext Transmission via sinicloud WebSocket Stream",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162661",
-      "summary": "CVE ID :CVE-2026-162661 Published : Dec. 30, 2026, 7:18 p.m. | 4 hours, 50 minutes ago Description :SonicloudTech mouse-mcp 0.1.0 before 0.1.2 contains a cleartext transmission vulnerability that...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T19:18:44+00:00"
-    },
-    {
-      "title": "CVE-2026-162660 - DoliMods FileManager through 6.0.1 Arbitrary File Write via ajaxfileuploader.php",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162660",
-      "summary": "CVE ID :CVE-2026-162660 Published : Dec. 30, 2026, 7:18 p.m. | 4 hours, 50 minutes ago Description :DoliMods FileManager through 6.0.1 contains a missing authorization vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T19:18:44+00:00"
     },
     {
       "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
@@ -128,88 +247,11 @@
       "published": "2026-12-30T18:30:00+00:00"
     },
     {
-      "title": "CVE-2026-82030 - Invoice Ninja through 5.14.3 Two-Factor Authentication Bypass via OAuth Login",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-82030",
-      "summary": "CVE ID :CVE-2026-82030 Published : Dec. 30, 2026, 6:19 p.m. | 5 hours, 49 minutes ago Description :Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T18:19:44+00:00"
-    },
-    {
-      "title": "CVE-2026-162645 - eProsima Fast DDS: AES-GCM-GMAC protected length can cause heap out-of-bounds decryption",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162645",
-      "summary": "CVE ID :CVE-2026-162645 Published : Dec. 30, 2026, 6:19 p.m. | 5 hours, 49 minutes ago Description :eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T18:19:40+00:00"
-    },
-    {
-      "title": "CVE-2026-162644 - eProsima Fast DDS: Heap-Buffer-Overflow (Write) in CacheChange_t::setFragmentSize() via DATA_FRAG Reassembly Sizing",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162644",
-      "summary": "CVE ID :CVE-2026-162644 Published : Dec. 30, 2026, 6:19 p.m. | 5 hours, 49 minutes ago Description :eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T18:19:40+00:00"
-    },
-    {
-      "title": "CVE-2026-162631 - eProsima Fast DDS: Potential Remote Code Execution: stack buffer overflow in `EDPStatic::fromProperty` via a manipulated SPDP DATA(p) when Static Endpoint Discovery is enabled",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162631",
-      "summary": "CVE ID :CVE-2026-162631 Published : Dec. 30, 2026, 6:19 p.m. | 5 hours, 49 minutes ago Description :eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T18:19:39+00:00"
-    },
-    {
-      "title": "CVE-2026-162630 - eProsima Fast-DDS: Heap Buffer Overflow in StatelessReader DATA_FRAG Reuse Path (Incomplete Fix of CVE-2025-62799)",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162630",
-      "summary": "CVE ID :CVE-2026-162630 Published : Dec. 30, 2026, 6:19 p.m. | 5 hours, 49 minutes ago Description :eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T18:19:39+00:00"
-    },
-    {
-      "title": "CVE-2026-162629 - eProsima Fast DDS: assertion failure in `StatelessReader::change_received` when receiving DATA from unmatched writer with EXCLUSIVE_OWNERSHIP_QOS",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162629",
-      "summary": "CVE ID :CVE-2026-162629 Published : Dec. 30, 2026, 6:19 p.m. | 5 hours, 49 minutes ago Description :eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T18:19:39+00:00"
-    },
-    {
-      "title": "CVE-2026-162192 - Tenda AC6 libCfm.so GetUrlValue stack-based overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162192",
-      "summary": "CVE ID :CVE-2026-162192 Published : Dec. 30, 2026, 6:19 p.m. | 5 hours, 50 minutes ago Description :A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T18:19:24+00:00"
-    },
-    {
-      "title": "CVE-2026-160799 - Krayin CRM before 2.2.9 Account Takeover via Host Header Poisoning in Admin Password Reset",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160799",
-      "summary": "CVE ID :CVE-2026-160799 Published : Dec. 30, 2026, 6:19 p.m. | 5 hours, 50 minutes ago Description :Krayin CRM before 2.2.9 contains a password reset poisoning vulnerability in the admin...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T18:19:23+00:00"
-    },
-    {
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
       "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
       "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited...",
       "source": "SecurityWeek",
       "published": "2026-12-30T17:34:33+00:00"
-    },
-    {
-      "title": "CVE-2026-71999 - Robustel M1200 before 5.3.7 Unauthenticated OS Command Injection via Login Username",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-71999",
-      "summary": "CVE ID :CVE-2026-71999 Published : Dec. 30, 2026, 5:18 p.m. | 6 hours, 51 minutes ago Description :Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T17:18:20+00:00"
-    },
-    {
-      "title": "CVE-2026-160798 - DStarRepeater prior to d845b49 Out-of-Bounds Read via Split Mode Voice Frame Sequence Number",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160798",
-      "summary": "CVE ID :CVE-2026-160798 Published : Dec. 30, 2026, 5:18 p.m. | 6 hours, 51 minutes ago Description :DStarRepeater prior to commit d845b49 contains an out-of-bounds read vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T17:18:12+00:00"
-    },
-    {
-      "title": "CVE-2026-160460 - Langfuse Worker Remote Code Execution",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160460",
-      "summary": "CVE ID :CVE-2026-160460 Published : Dec. 30, 2026, 5:18 p.m. | 6 hours, 51 minutes ago Description :An issue has been discovered in Langfuse that, under certain conditions, could allow an...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T17:18:11+00:00"
     },
     {
       "title": "What CVE-2026-146388 is, and why it puts Kubernetes nodes at risk | Kaspersky official blog",
@@ -224,13 +266,6 @@
       "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information...",
       "source": "BleepingComputer",
       "published": "2026-12-30T16:31:42+00:00"
-    },
-    {
-      "title": "CVE-2026-162591 - python-textile before 4.0.7 ReDoS via noteRef() Bracket Parsing",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162591",
-      "summary": "CVE ID :CVE-2026-162591 Published : Dec. 30, 2026, 4:19 p.m. | 7 hours, 50 minutes ago Description :python-textile (textile) before version 4.0.7 contains a regular expression denial of service...",
-      "source": "CVE Feed",
-      "published": "2026-12-30T16:19:27+00:00"
     },
     {
       "title": "Apache Software Foundation Breached",
@@ -249,15 +284,15 @@
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
       "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which...",
-      "source": "The Hacker News",
+      "summary": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched...",
+      "source": "CVE Newsroom",
       "published": "2026-12-30T15:18:58+00:00"
     },
     {
       "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
       "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of...",
-      "source": "The Hacker News",
+      "summary": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls Ravie LakshmananDec 30, 2026Vulnerability / Network Security UniFi has released security updates to...",
+      "source": "CVE Newsroom",
       "published": "2026-12-30T15:07:26+00:00"
     },
     {
@@ -375,15 +410,15 @@
     {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known...",
-      "source": "The Hacker News",
+      "summary": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities...",
+      "source": "CVE Newsroom",
       "published": "2026-12-30T05:18:45+00:00"
     },
     {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
       "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way...",
-      "source": "The Hacker News",
+      "summary": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the...",
+      "source": "CVE Newsroom",
       "published": "2026-12-30T02:38:42+00:00"
     },
     {
@@ -452,8 +487,8 @@
     {
       "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
       "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them...",
-      "source": "The Hacker News",
+      "summary": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T16:07:53+00:00"
     },
     {
@@ -508,8 +543,8 @@
     {
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated...",
-      "source": "The Hacker News",
+      "summary": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T12:46:39+00:00"
     },
     {
@@ -534,10 +569,10 @@
       "published": "2026-12-29T12:15:11+00:00"
     },
     {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series...",
-      "source": "The Hacker News",
+      "summary": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T12:03:05+00:00"
     },
     {
@@ -555,13 +590,6 @@
       "published": "2026-12-29T11:55:00+00:00"
     },
     {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "source": "BleepingComputer",
-      "published": "2026-12-29T10:56:50+00:00"
-    },
-    {
       "title": "Vulnerability in Public Knowledge Project products",
       "link": "https://cert.pl/en/posts/2026/12/CVE-2026-139821/",
       "summary": "Vulnerability in Public Knowledge Project products Vulnerability in Public Knowledge Project products CVE ID CVE-2026-139821 Publication date 29 December 2026 Vendor Public Knowledge Project Product...",
@@ -576,17 +604,10 @@
       "published": "2026-12-29T10:50:00+00:00"
     },
     {
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "published": "2026-12-29T10:25:43+00:00"
-    },
-    {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...",
-      "source": "The Hacker News",
+      "summary": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T07:50:25+00:00"
     },
     {
@@ -606,15 +627,15 @@
     {
       "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
       "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft...",
-      "source": "The Hacker News",
+      "summary": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T03:48:40+00:00"
     },
     {
       "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
       "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company...",
-      "source": "The Hacker News",
+      "summary": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution PaperCut has released security updates for its NG and MF print management software after attackers chained...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T03:36:54+00:00"
     },
     {
@@ -634,22 +655,22 @@
     {
       "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
       "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of...",
-      "source": "The Hacker News",
+      "summary": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T03:01:25+00:00"
     },
     {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
       "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the...",
-      "source": "The Hacker News",
+      "summary": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's...",
+      "source": "CVE Newsroom",
       "published": "2026-12-28T17:00:39+00:00"
     },
     {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the...",
-      "source": "The Hacker News",
+      "summary": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat...",
+      "source": "CVE Newsroom",
       "published": "2026-12-28T16:27:40+00:00"
     },
     {
@@ -711,8 +732,8 @@
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to...",
-      "source": "The Hacker News",
+      "summary": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent...",
+      "source": "CVE Newsroom",
       "published": "2026-12-28T05:46:55+00:00"
     },
     {
@@ -870,20 +891,6 @@
       "published": "2026-12-24T09:24:16+00:00"
     },
     {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker...",
-      "source": "The Hacker News",
-      "published": "2026-12-24T06:32:03+00:00"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited...",
-      "source": "The Hacker News",
-      "published": "2026-12-24T05:48:28+00:00"
-    },
-    {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
@@ -896,13 +903,6 @@
       "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
       "source": "Dark Reading",
       "published": "2026-12-23T20:00:16+00:00"
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was...",
-      "source": "The Hacker News",
-      "published": "2026-12-23T19:36:16+00:00"
     },
     {
       "title": "Healthcare Gets New AI-Focused Playbooks",
