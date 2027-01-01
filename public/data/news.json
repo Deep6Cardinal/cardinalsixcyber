@@ -1,26 +1,187 @@
 {
-  "last_updated": "2027-01-01T14:12:46.892759+00:00",
+  "last_updated": "2027-01-01T21:53:41.496317+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-156503 - TranslatePress – Translate Multilingual sites with AI Translation <= 3.4.3 - Unauthenticated Account Takeover via Password Reset Link Disclosure",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156503",
+      "summary": "CVE ID :CVE-2026-156503 Published : Jan. 1, 2027, 8:18 p.m. | 33 minutes ago Description :The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T20:18:34+00:00"
+    },
+    {
+      "title": "CVE-2027-26760 - drag-drop-content-types-strapi5 before 1.1.1 Missing Authentication via sort-index and batch-update",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2027-26760",
+      "summary": "CVE ID :CVE-2027-26760 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:24+00:00"
+    },
+    {
+      "title": "CVE-2027-26759 - AudioBookRequest before 2.0.4 Missing Authentication via /init/hx-init After Restart",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2027-26759",
+      "summary": "CVE ID :CVE-2027-26759 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:23+00:00"
+    },
+    {
+      "title": "CVE-2026-163975 - OpenLearnX before 3.0.1 Authentication Bypass via Unverified Wallet Login Signature",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163975",
+      "summary": "CVE ID :CVE-2026-163975 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login()...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:22+00:00"
+    },
+    {
+      "title": "CVE-2026-163973 - Data-Analysis-Agent before 1.7.2 Unauthenticated RCE via /api/mcp/servers",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163973",
+      "summary": "CVE ID :CVE-2026-163973 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:21+00:00"
+    },
+    {
+      "title": "CVE-2026-163962 - TrailSnap before 0.23.1 Security Answer Brute Force via /auth/reset-password",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163962",
+      "summary": "CVE ID :CVE-2026-163962 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:19+00:00"
+    },
+    {
+      "title": "CVE-2026-163957 - rumdl 0.1.12 before 0.5.0 Command Execution via Repository-Defined Code Block Tools",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163957",
+      "summary": "CVE ID :CVE-2026-163957 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:18+00:00"
+    },
+    {
+      "title": "CVE-2026-163955 - Sozoro Bridge before 1.162.2 API Key Disclosure via Unauthenticated Gallery",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163955",
+      "summary": "CVE ID :CVE-2026-163955 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:18+00:00"
+    },
+    {
+      "title": "CVE-2026-163954 - Sozoro Bridge before 1.163.1 Denial of Service via Malformed WebSocket Upgrade",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163954",
+      "summary": "CVE ID :CVE-2026-163954 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:17+00:00"
+    },
+    {
+      "title": "CVE-2026-163953 - Sozoro Bridge 1.58.0 before 1.163.1 Missing Authentication via Managed Codex WebSocket",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163953",
+      "summary": "CVE ID :CVE-2026-163953 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:17+00:00"
+    },
+    {
+      "title": "CVE-2026-163952 - Sozoro Bridge before 1.163.1 Command Execution via .gtrconfig Worktree Hooks",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163952",
+      "summary": "CVE ID :CVE-2026-163952 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to run...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:17+00:00"
+    },
+    {
+      "title": "CVE-2026-163951 - HomeTube before 2.16.0 Path Traversal via Video Name Input",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163951",
+      "summary": "CVE ID :CVE-2026-163951 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:17+00:00"
+    },
+    {
+      "title": "CVE-2026-163946 - ArchiSteamFarm before 6.3.10.4 Denial of Service via Whitespace Chat Command",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163946",
+      "summary": "CVE ID :CVE-2026-163946 Published : Jan. 1, 2027, 6:19 p.m. | 2 hours, 32 minutes ago Description :ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T18:19:16+00:00"
+    },
+    {
+      "title": "CVE-2027-26756 - Jellyfin-MonWUI-Plugin through 3.7.0 Missing Authentication via JMSFusion Configuration and /slider",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2027-26756",
+      "summary": "CVE ID :CVE-2027-26756 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:42+00:00"
+    },
+    {
+      "title": "CVE-2027-26730 - Cozy-Nest through 2.4.4 Missing Authentication File Read and Deletion via /cozy-nest/image",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2027-26730",
+      "summary": "CVE ID :CVE-2027-26730 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:41+00:00"
+    },
+    {
+      "title": "CVE-2027-1983 - Asset uploads can write files with disallowed extensions",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2027-1983",
+      "summary": "CVE ID :CVE-2027-1983 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :Craft CMS let request params set an asset's stored filename when saving it through...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:41+00:00"
+    },
+    {
+      "title": "CVE-2026-163938 - Cloud Commander before 19.25.3 Stored XSS via Inline HTML and SVG Files",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163938",
+      "summary": "CVE ID :CVE-2026-163938 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:41+00:00"
+    },
+    {
+      "title": "CVE-2026-163937 - Cloud Commander before 19.25.2 Authentication Rate Limit Bypass via X-Forwarded-For",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163937",
+      "summary": "CVE ID :CVE-2026-163937 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:40+00:00"
+    },
+    {
+      "title": "CVE-2026-163935 - @cloudcmd/fileop before 9.1.3 Path Traversal via Socket File Operations",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163935",
+      "summary": "CVE ID :CVE-2026-163935 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :@cloudcmd/fileop before 9.1.3 contains a path traversal vulnerability in socket.io copy, move...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:40+00:00"
+    },
+    {
+      "title": "CVE-2026-163934 - qword before 1.1.26 Path Traversal via Static File Route",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163934",
+      "summary": "CVE ID :CVE-2026-163934 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :qword before 1.1.26 contains a path traversal vulnerability in staticFn() in server/index.js that...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:40+00:00"
+    },
+    {
+      "title": "CVE-2026-163933 - Deepword before 11.0.4 Path Traversal via staticFn() Static File Route",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163933",
+      "summary": "CVE ID :CVE-2026-163933 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/index.js that...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:40+00:00"
+    },
+    {
+      "title": "CVE-2026-163932 - Dword before 16.0.7 Path Traversal via Static File Route",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163932",
+      "summary": "CVE ID :CVE-2026-163932 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :dword before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:40+00:00"
+    },
+    {
+      "title": "CVE-2026-163931 - Edward before 16.0.7 Path Traversal via Static File Route",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163931",
+      "summary": "CVE ID :CVE-2026-163931 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :edward before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:39+00:00"
+    },
+    {
+      "title": "CVE-2026-163930 - Restafary before 13.1.4 Path Traversal via DELETE Request Files Body",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163930",
+      "summary": "CVE ID :CVE-2026-163930 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :Coderaiser restafary before 13.1.4 contains a path traversal vulnerability in remove() in...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:39+00:00"
+    },
+    {
+      "title": "CVE-2026-163924 - jmal-cloud-server before 2.16.11 Authorization Bypass via OSS Presign Endpoints",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163924",
+      "summary": "CVE ID :CVE-2026-163924 Published : Jan. 1, 2027, 5:17 p.m. | 3 hours, 34 minutes ago Description :jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in OssController...",
+      "source": "CVE Feed",
+      "published": "2027-01-01T17:17:38+00:00"
+    },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
       "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
       "source": "BleepingComputer",
       "published": "2027-01-01T13:31:39+00:00"
-    },
-    {
-      "title": "CVE-2027-26722 - WordPress Top 10 plugin < 4.8.1 - SQL Injection vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2027-26722",
-      "summary": "CVE ID :CVE-2027-26722 Published : Jan. 1, 2027, 1:17 p.m. | 42 minutes ago Description :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T13:17:23+00:00"
-    },
-    {
-      "title": "CVE-2026-149358 - CAREL boss Supervisors Use of Weak Credentials Vulnerability - [Actively Exploited]",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-149358",
-      "summary": "CVE ID :CVE-2026-149358 Published : Jan. 1, 2027, 12:19 p.m. | 1 hour, 40 minutes ago Description :CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T12:19:17+00:00"
     },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -37,60 +198,11 @@
       "published": "2027-01-01T11:20:28+00:00"
     },
     {
-      "title": "CVE-2026-159999 - WordPress KiviCare plugin < 4.5.7 - Cross Site Request Forgery (CSRF) vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159999",
-      "summary": "CVE ID :CVE-2026-159999 Published : Jan. 1, 2027, 11:17 a.m. | 2 hours, 42 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Iqonic Design KiviCare...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T11:17:44+00:00"
-    },
-    {
-      "title": "CVE-2026-159995 - WordPress Subscriptions for WooCommerce by Sublium plugin < 1.3.0 - Cross Site Request Forgery (CSRF) vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159995",
-      "summary": "CVE ID :CVE-2026-159995 Published : Jan. 1, 2027, 11:17 a.m. | 2 hours, 42 minutes ago Description :Cross-Site Request Forgery (CSRF) vulnerability in Sublium Subscriptions for WooCommerce by Sublium...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T11:17:43+00:00"
-    },
-    {
-      "title": "CVE-2026-159985 - WordPress WDesignkit plugin < 2.9.1 - Remote Code Execution (RCE) vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-159985",
-      "summary": "CVE ID :CVE-2026-159985 Published : Jan. 1, 2027, 11:17 a.m. | 2 hours, 42 minutes ago Description :Improper Control of Generation of Code ('Code Injection') vulnerability in POSIMYTH Innovations...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T11:17:43+00:00"
-    },
-    {
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
       "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module...",
       "source": "The Hacker News",
       "published": "2027-01-01T10:32:44+00:00"
-    },
-    {
-      "title": "CVE-2027-1980 - Missing validation in multipart media uploads lets any signed-in user overwrite or delete stored media files",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2027-1980",
-      "summary": "CVE ID :CVE-2027-1980 Published : Jan. 1, 2027, 10:17 a.m. | 3 hours, 42 minutes ago Description :Postiz uploads large media files to Cloudflare R2 in parts. The browser asks the backend to start an...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T10:17:26+00:00"
-    },
-    {
-      "title": "CVE-2027-1979 - Missing cross-site request protection lets another website act as a signed-in user",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2027-1979",
-      "summary": "CVE ID :CVE-2027-1979 Published : Jan. 1, 2027, 10:17 a.m. | 3 hours, 42 minutes ago Description :Postiz identifies a signed-in user by a session cookie. On installations served over HTTPS the cookie...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T10:17:25+00:00"
-    },
-    {
-      "title": "CVE-2026-156884 - Pexip Infinity Improper Input Validation Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156884",
-      "summary": "CVE ID :CVE-2026-156884 Published : Jan. 1, 2027, 7:18 a.m. | 6 hours, 41 minutes ago Description :Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T07:18:08+00:00"
-    },
-    {
-      "title": "CVE-2026-138584 - Pexip Infinity Denial of Service Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138584",
-      "summary": "CVE ID :CVE-2026-138584 Published : Jan. 1, 2027, 7:18 a.m. | 6 hours, 41 minutes ago Description :Pexip Infinity before 42.2 is affected by improper input validation that allows a remote attacker to...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T07:18:08+00:00"
     },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -114,123 +226,11 @@
       "published": "2027-01-01T05:47:13+00:00"
     },
     {
-      "title": "CVE-2026-163770 - fastavro before 1.16.0 Memory Exhaustion via Zero-Byte Array Items in read_array()",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163770",
-      "summary": "CVE ID :CVE-2026-163770 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :fastavro before 1.16.0 contains an allocation of resources without limits vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:43+00:00"
-    },
-    {
-      "title": "CVE-2026-163768 - WGDashboard 4.3.0 before 4.3.5 Account Takeover via Brute-Forceable Password Reset Token",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163768",
-      "summary": "CVE ID :CVE-2026-163768 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:42+00:00"
-    },
-    {
-      "title": "CVE-2026-163755 - php-http/message before 1.17.0 Cookie Disclosure via Cookie::matchDomain",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163755",
-      "summary": "CVE ID :CVE-2026-163755 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:40+00:00"
-    },
-    {
-      "title": "CVE-2026-163746 - Needle before 2.9.2 and 3.5.2 Credential Exposure via Persisted URL Credentials",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163746",
-      "summary": "CVE ID :CVE-2026-163746 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :Needle before 2.9.2 and 3.5.2 contains an information exposure vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:38+00:00"
-    },
-    {
-      "title": "CVE-2026-163744 - Needle before 2.9.2 and 3.5.2 Denial of Service via Inherited Property Name",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163744",
-      "summary": "CVE ID :CVE-2026-163744 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :Needle before 2.9.2 and 3.5.2 contains an uncaught exception in send_request() and StreamDecoder...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:38+00:00"
-    },
-    {
-      "title": "CVE-2026-163743 - RDoc 4.0.0 before 8.2.0 Path Traversal via RDoc::RI::Servlet#asset on Windows",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163743",
-      "summary": "CVE ID :CVE-2026-163743 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :RDoc 4.0.0 before 8.2.0 contains a path traversal vulnerability in RDoc::RI::Servlet#asset that...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:37+00:00"
-    },
-    {
-      "title": "CVE-2026-163741 - OpenGRC before 1.1.0 Account Takeover via Unauthenticated Survey Access Page",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163741",
-      "summary": "CVE ID :CVE-2026-163741 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:37+00:00"
-    },
-    {
-      "title": "CVE-2026-163740 - Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163740",
-      "summary": "CVE ID :CVE-2026-163740 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:37+00:00"
-    },
-    {
-      "title": "CVE-2026-163738 - SModelS through 3.3.0 Code Execution via eval() in getParticlesFromSLHA",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163738",
-      "summary": "CVE ID :CVE-2026-163738 Published : Jan. 1, 2027, 3:17 a.m. | 10 hours, 42 minutes ago Description :SModelS through 3.3.0 contains an eval injection vulnerability in getParticlesFromSLHA() that...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T03:17:36+00:00"
-    },
-    {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "summary": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support...",
       "source": "CVE Newsroom",
       "published": "2027-01-01T02:03:26+00:00"
-    },
-    {
-      "title": "CVE-2026-163734 - webbrowser Command Injection Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163734",
-      "summary": "CVE ID :CVE-2026-163734 Published : Jan. 1, 2027, 12:19 a.m. | 13 hours, 40 minutes ago Description :The webbrowser crate before 1.22 for Rust (i.e., on Unix platforms handled by src/unix.rs)...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T00:19:45+00:00"
-    },
-    {
-      "title": "CVE-2026-163733 - Burn-ndarray Out-of-Bounds Memory Access Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163733",
-      "summary": "CVE ID :CVE-2026-163733 Published : Jan. 1, 2027, 12:19 a.m. | 13 hours, 40 minutes ago Description :The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework)...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T00:19:44+00:00"
-    },
-    {
-      "title": "CVE-2026-163725 - uFTP Stack-based Buffer Overflow",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163725",
-      "summary": "CVE ID :CVE-2026-163725 Published : Jan. 1, 2027, 12:19 a.m. | 13 hours, 40 minutes ago Description :FILE_GetDirectoryInodeList() in library/fileManagement.c (invoked via writeListDataInfoToSocket()...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T00:19:43+00:00"
-    },
-    {
-      "title": "CVE-2026-163723 - uFTP Path Traversal Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163723",
-      "summary": "CVE ID :CVE-2026-163723 Published : Jan. 1, 2027, 12:19 a.m. | 13 hours, 40 minutes ago Description :my_realpath(), is_prefix(), and getSafePath() in ftpData.c in uFTP before 4.2.0 fail to confine...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T00:19:42+00:00"
-    },
-    {
-      "title": "CVE-2026-163721 - uFTP Path Traversal Vulnerability",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163721",
-      "summary": "CVE ID :CVE-2026-163721 Published : Jan. 1, 2027, 12:19 a.m. | 13 hours, 40 minutes ago Description :parseCommandSite() and setPermissions() in ftpCommandElaborate.c in uFTP through 4.2.0 allow...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T00:19:42+00:00"
-    },
-    {
-      "title": "CVE-2026-163700 - LabyMod 4 4.0.0 before 4.4.12 RCE via InteractionMenuPacket OPEN_BROWSER URL",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163700",
-      "summary": "CVE ID :CVE-2026-163700 Published : Dec. 31, 2026, 11:18 p.m. | 14 hours, 41 minutes ago Description :LabyMod 4 4.0.0 before 4.4.12 on Windows contains a remote code execution vulnerability that...",
-      "source": "CVE Feed",
-      "published": "2026-12-31T23:18:16+00:00"
-    },
-    {
-      "title": "CVE-2026-162960 - Linksys RE6700 mod_form.so pingstart os command injection",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-162960",
-      "summary": "CVE ID :CVE-2026-162960 Published : Dec. 31, 2026, 11:18 p.m. | 14 hours, 41 minutes ago Description :A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function...",
-      "source": "CVE Feed",
-      "published": "2026-12-31T23:18:16+00:00"
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
