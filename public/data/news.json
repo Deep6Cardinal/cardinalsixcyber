@@ -1,180 +1,194 @@
 {
-  "last_updated": "2027-01-02T02:20:13.337823+00:00",
+  "last_updated": "2027-01-02T10:58:45.927048+00:00",
   "articles": [
+    {
+      "title": "CVE-2026-163817 - TRENDnet TEW-752DRU cgibin out-of-bounds write",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163817",
+      "summary": "CVE ID :CVE-2026-163817 Published : Jan. 2, 2027, 8:17 a.m. | 53 minutes ago Description :A flaw has been found in TRENDnet TEW-752DRU 1.03B01. This issue affects some unknown processing of the file...",
+      "source": "CVE Feed",
+      "published": "2027-01-02T08:17:26+00:00"
+    },
+    {
+      "title": "CVE-2026-163816 - TRENDnet TEW-752DRU Web Management Backend cgibin null pointer dereference",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163816",
+      "summary": "CVE ID :CVE-2026-163816 Published : Jan. 2, 2027, 7:18 a.m. | 1 hour, 52 minutes ago Description :A vulnerability was detected in TRENDnet TEW-752DRU 1.03B01. This vulnerability affects unknown code...",
+      "source": "CVE Feed",
+      "published": "2027-01-02T07:18:03+00:00"
+    },
+    {
+      "title": "CVE-2026-163815 - TRENDnet TEW-752DRU WAN os command injection",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163815",
+      "summary": "CVE ID :CVE-2026-163815 Published : Jan. 2, 2027, 7:18 a.m. | 1 hour, 52 minutes ago Description :A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects an unknown...",
+      "source": "CVE Feed",
+      "published": "2027-01-02T07:18:02+00:00"
+    },
+    {
+      "title": "CISA KEV Weekly Briefing 2027: Week 1",
+      "link": "https://thecyberthrone.in/2027/01/02/cisa-kev-weekly-briefing-2027-week-1/",
+      "summary": "CISA KEV Weekly Briefing 2027: Week 1 The first week of 2027 brings another reminder that the cybersecurity threat landscape does not pause for a calendar change.As organisations stepped into a new...",
+      "source": "CVE Newsroom",
+      "published": "2027-01-02T06:23:38+00:00"
+    },
+    {
+      "title": "CVE-2026-163814 - TRENDnet TEW-752DRU SEAMA Firmware Upload cgibin file inclusion",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163814",
+      "summary": "CVE ID :CVE-2026-163814 Published : Jan. 2, 2027, 6:18 a.m. | 2 hours, 52 minutes ago Description :A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. Affected by this issue is some...",
+      "source": "CVE Feed",
+      "published": "2027-01-02T06:18:04+00:00"
+    },
+    {
+      "title": "CVE-2027-26777 - Phase Console before 2.88.0 Incorrect Authorization via savedCredentials GraphQL Query",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2027-26777",
+      "summary": "CVE ID :CVE-2027-26777 Published : Jan. 2, 2027, 4:18 a.m. | 4 hours, 52 minutes ago Description :Phase Console before 2.88.0 contains an incorrect authorization vulnerability that allows...",
+      "source": "CVE Feed",
+      "published": "2027-01-02T04:18:18+00:00"
+    },
+    {
+      "title": "CVE-2026-82374 - ZNC crypt module NULL Pointer Dereference",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-82374",
+      "summary": "CVE ID :CVE-2026-82374 Published : Jan. 2, 2027, 4:18 a.m. | 4 hours, 52 minutes ago Description :ZNC 1.7.0 before 1.10.3 has a NULL Pointer Dereference vulnerability in the crypt module, triggered...",
+      "source": "CVE Feed",
+      "published": "2027-01-02T04:18:17+00:00"
+    },
+    {
+      "title": "CVE-2026-82373 - ZNC Use-After-Free Vulnerability",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-82373",
+      "summary": "CVE ID :CVE-2026-82373 Published : Jan. 2, 2027, 4:18 a.m. | 4 hours, 52 minutes ago Description :There is a Use After Free vulnerability in ZNC before 1.10.3 when unloading modules, triggered by...",
+      "source": "CVE Feed",
+      "published": "2027-01-02T04:18:17+00:00"
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "summary": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to...",
+      "source": "CVE Newsroom",
+      "published": "2027-01-02T01:52:58+00:00"
+    },
     {
       "title": "CVE-2026-97727 - ONLYOFFICE Document Server Path Traversal Vulnerability",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-97727",
-      "summary": "CVE ID :CVE-2026-97727 Published : Jan. 1, 2027, 11:18 p.m. | 1 hour, 20 minutes ago Description :ONLYOFFICE Document Server before 10.0.0 allows path traversal via insufficient validation of a...",
+      "summary": "CVE ID :CVE-2026-97727 Published : Jan. 1, 2027, 11:18 p.m. | 9 hours, 52 minutes ago Description :ONLYOFFICE Document Server before 10.0.0 allows path traversal via insufficient validation of a...",
       "source": "CVE Feed",
       "published": "2027-01-01T23:18:11+00:00"
     },
     {
       "title": "CVE-2026-163802 - D-Link DCS-932L alphapd websKernalParameter os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163802",
-      "summary": "CVE ID :CVE-2026-163802 Published : Jan. 1, 2027, 10:19 p.m. | 2 hours, 18 minutes ago Description :A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function...",
+      "summary": "CVE ID :CVE-2026-163802 Published : Jan. 1, 2027, 10:19 p.m. | 10 hours, 50 minutes ago Description :A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function...",
       "source": "CVE Feed",
       "published": "2027-01-01T22:19:47+00:00"
     },
     {
       "title": "CVE-2026-163801 - D-Link DAP-1360 CGI webproc stack-based overflow",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163801",
-      "summary": "CVE ID :CVE-2026-163801 Published : Jan. 1, 2027, 10:19 p.m. | 2 hours, 18 minutes ago Description :A flaw has been found in D-Link DAP-1360 6.15E.UB01. This affects an unknown function of the file...",
+      "summary": "CVE ID :CVE-2026-163801 Published : Jan. 1, 2027, 10:19 p.m. | 10 hours, 50 minutes ago Description :A flaw has been found in D-Link DAP-1360 6.15E.UB01. This affects an unknown function of the file...",
       "source": "CVE Feed",
       "published": "2027-01-01T22:19:47+00:00"
     },
     {
       "title": "CVE-2026-163799 - D-Link DAP-1360 webupg UPGCGI_WebShell os command injection",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163799",
-      "summary": "CVE ID :CVE-2026-163799 Published : Jan. 1, 2027, 9:18 p.m. | 3 hours, 20 minutes ago Description :A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected...",
+      "summary": "CVE ID :CVE-2026-163799 Published : Jan. 1, 2027, 9:18 p.m. | 11 hours, 52 minutes ago Description :A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected...",
       "source": "CVE Feed",
       "published": "2027-01-01T21:18:03+00:00"
     },
     {
       "title": "CVE-2026-156503 - TranslatePress – Translate Multilingual sites with AI Translation <= 3.4.3 - Unauthenticated Account Takeover via Password Reset Link Disclosure",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-156503",
-      "summary": "CVE ID :CVE-2026-156503 Published : Jan. 1, 2027, 8:18 p.m. | 4 hours, 20 minutes ago Description :The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is...",
+      "summary": "CVE ID :CVE-2026-156503 Published : Jan. 1, 2027, 8:18 p.m. | 12 hours, 52 minutes ago Description :The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is...",
       "source": "CVE Feed",
       "published": "2027-01-01T20:18:34+00:00"
     },
     {
       "title": "CVE-2027-26760 - drag-drop-content-types-strapi5 before 1.1.1 Missing Authentication via sort-index and batch-update",
       "link": "https://cvefeed.io/vuln/detail/CVE-2027-26760",
-      "summary": "CVE ID :CVE-2027-26760 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that...",
+      "summary": "CVE ID :CVE-2027-26760 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:24+00:00"
     },
     {
       "title": "CVE-2027-26759 - AudioBookRequest before 2.0.4 Missing Authentication via /init/hx-init After Restart",
       "link": "https://cvefeed.io/vuln/detail/CVE-2027-26759",
-      "summary": "CVE ID :CVE-2027-26759 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST...",
+      "summary": "CVE ID :CVE-2027-26759 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:23+00:00"
     },
     {
       "title": "CVE-2026-163975 - OpenLearnX before 3.0.1 Authentication Bypass via Unverified Wallet Login Signature",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163975",
-      "summary": "CVE ID :CVE-2026-163975 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login()...",
+      "summary": "CVE ID :CVE-2026-163975 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login()...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:22+00:00"
     },
     {
       "title": "CVE-2026-163973 - Data-Analysis-Agent before 1.7.2 Unauthenticated RCE via /api/mcp/servers",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163973",
-      "summary": "CVE ID :CVE-2026-163973 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability...",
+      "summary": "CVE ID :CVE-2026-163973 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:21+00:00"
     },
     {
       "title": "CVE-2026-163962 - TrailSnap before 0.23.1 Security Answer Brute Force via /auth/reset-password",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163962",
-      "summary": "CVE ID :CVE-2026-163962 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts...",
+      "summary": "CVE ID :CVE-2026-163962 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:19+00:00"
     },
     {
       "title": "CVE-2026-163957 - rumdl 0.1.12 before 0.5.0 Command Execution via Repository-Defined Code Block Tools",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163957",
-      "summary": "CVE ID :CVE-2026-163957 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted...",
+      "summary": "CVE ID :CVE-2026-163957 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:18+00:00"
     },
     {
       "title": "CVE-2026-163955 - Sozoro Bridge before 1.162.2 API Key Disclosure via Unauthenticated Gallery",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163955",
-      "summary": "CVE ID :CVE-2026-163955 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery...",
+      "summary": "CVE ID :CVE-2026-163955 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:18+00:00"
     },
     {
       "title": "CVE-2026-163954 - Sozoro Bridge before 1.163.1 Denial of Service via Malformed WebSocket Upgrade",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163954",
-      "summary": "CVE ID :CVE-2026-163954 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows...",
+      "summary": "CVE ID :CVE-2026-163954 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:17+00:00"
     },
     {
       "title": "CVE-2026-163953 - Sozoro Bridge 1.58.0 before 1.163.1 Missing Authentication via Managed Codex WebSocket",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163953",
-      "summary": "CVE ID :CVE-2026-163953 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in...",
+      "summary": "CVE ID :CVE-2026-163953 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:17+00:00"
     },
     {
       "title": "CVE-2026-163952 - Sozoro Bridge before 1.163.1 Command Execution via .gtrconfig Worktree Hooks",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163952",
-      "summary": "CVE ID :CVE-2026-163952 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to run...",
+      "summary": "CVE ID :CVE-2026-163952 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:17+00:00"
     },
     {
       "title": "CVE-2026-163951 - HomeTube before 2.16.0 Path Traversal via Video Name Input",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163951",
-      "summary": "CVE ID :CVE-2026-163951 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows...",
+      "summary": "CVE ID :CVE-2026-163951 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:17+00:00"
     },
     {
       "title": "CVE-2026-163946 - ArchiSteamFarm before 6.3.10.4 Denial of Service via Whitespace Chat Command",
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-163946",
-      "summary": "CVE ID :CVE-2026-163946 Published : Jan. 1, 2027, 6:19 p.m. | 6 hours, 19 minutes ago Description :ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in...",
+      "summary": "CVE ID :CVE-2026-163946 Published : Jan. 1, 2027, 6:19 p.m. | 14 hours, 51 minutes ago Description :ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in...",
       "source": "CVE Feed",
       "published": "2027-01-01T18:19:16+00:00"
     },
     {
       "title": "CVE-2027-26756 - Jellyfin-MonWUI-Plugin through 3.7.0 Missing Authentication via JMSFusion Configuration and /slider",
       "link": "https://cvefeed.io/vuln/detail/CVE-2027-26756",
-      "summary": "CVE ID :CVE-2027-26756 Published : Jan. 1, 2027, 5:17 p.m. | 7 hours, 21 minutes ago Description :Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in...",
+      "summary": "CVE ID :CVE-2027-26756 Published : Jan. 1, 2027, 5:17 p.m. | 15 hours, 52 minutes ago Description :Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in...",
       "source": "CVE Feed",
       "published": "2027-01-01T17:17:42+00:00"
-    },
-    {
-      "title": "CVE-2027-26730 - Cozy-Nest through 2.4.4 Missing Authentication File Read and Deletion via /cozy-nest/image",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2027-26730",
-      "summary": "CVE ID :CVE-2027-26730 Published : Jan. 1, 2027, 5:17 p.m. | 7 hours, 21 minutes ago Description :Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T17:17:41+00:00"
-    },
-    {
-      "title": "CVE-2027-1983 - Asset uploads can write files with disallowed extensions",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2027-1983",
-      "summary": "CVE ID :CVE-2027-1983 Published : Jan. 1, 2027, 5:17 p.m. | 7 hours, 21 minutes ago Description :Craft CMS let request params set an asset's stored filename when saving it through...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T17:17:41+00:00"
-    },
-    {
-      "title": "CVE-2026-163938 - Cloud Commander before 19.25.3 Stored XSS via Inline HTML and SVG Files",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163938",
-      "summary": "CVE ID :CVE-2026-163938 Published : Jan. 1, 2027, 5:17 p.m. | 7 hours, 21 minutes ago Description :Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T17:17:41+00:00"
-    },
-    {
-      "title": "CVE-2026-163937 - Cloud Commander before 19.25.2 Authentication Rate Limit Bypass via X-Forwarded-For",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163937",
-      "summary": "CVE ID :CVE-2026-163937 Published : Jan. 1, 2027, 5:17 p.m. | 7 hours, 21 minutes ago Description :Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T17:17:40+00:00"
-    },
-    {
-      "title": "CVE-2026-163935 - @cloudcmd/fileop before 9.1.3 Path Traversal via Socket File Operations",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163935",
-      "summary": "CVE ID :CVE-2026-163935 Published : Jan. 1, 2027, 5:17 p.m. | 7 hours, 21 minutes ago Description :@cloudcmd/fileop before 9.1.3 contains a path traversal vulnerability in socket.io copy, move...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T17:17:40+00:00"
-    },
-    {
-      "title": "CVE-2026-163934 - qword before 1.1.26 Path Traversal via Static File Route",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163934",
-      "summary": "CVE ID :CVE-2026-163934 Published : Jan. 1, 2027, 5:17 p.m. | 7 hours, 21 minutes ago Description :qword before 1.1.26 contains a path traversal vulnerability in staticFn() in server/index.js that...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T17:17:40+00:00"
-    },
-    {
-      "title": "CVE-2026-163933 - Deepword before 11.0.4 Path Traversal via staticFn() Static File Route",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163933",
-      "summary": "CVE ID :CVE-2026-163933 Published : Jan. 1, 2027, 5:17 p.m. | 7 hours, 21 minutes ago Description :Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/index.js that...",
-      "source": "CVE Feed",
-      "published": "2027-01-01T17:17:40+00:00"
     },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -221,15 +235,15 @@
     {
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
       "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on...",
-      "source": "The Hacker News",
+      "summary": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively...",
+      "source": "CVE Newsroom",
       "published": "2027-01-01T05:47:13+00:00"
     },
     {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build...",
-      "source": "The Hacker News",
+      "summary": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support...",
+      "source": "CVE Newsroom",
       "published": "2027-01-01T02:03:26+00:00"
     },
     {
@@ -361,8 +375,8 @@
     {
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
       "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known...",
-      "source": "The Hacker News",
+      "summary": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting...",
+      "source": "CVE Newsroom",
       "published": "2026-12-31T08:48:35+00:00"
     },
     {
@@ -403,8 +417,8 @@
     {
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
       "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an...",
-      "source": "The Hacker News",
+      "summary": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA...",
+      "source": "CVE Newsroom",
       "published": "2026-12-31T01:14:13+00:00"
     },
     {
@@ -459,15 +473,15 @@
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
       "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which...",
-      "source": "The Hacker News",
+      "summary": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched...",
+      "source": "CVE Newsroom",
       "published": "2026-12-30T15:18:58+00:00"
     },
     {
       "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
       "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of...",
-      "source": "The Hacker News",
+      "summary": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls Ravie LakshmananDec 30, 2026Vulnerability / Network Security UniFi has released security updates to...",
+      "source": "CVE Newsroom",
       "published": "2026-12-30T15:07:26+00:00"
     },
     {
@@ -480,7 +494,7 @@
     {
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "source": "BleepingComputer",
       "published": "2026-12-30T13:58:29+00:00"
     },
@@ -578,15 +592,15 @@
     {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known...",
-      "source": "The Hacker News",
+      "summary": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities...",
+      "source": "CVE Newsroom",
       "published": "2026-12-30T05:18:45+00:00"
     },
     {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
       "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way...",
-      "source": "The Hacker News",
+      "summary": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the...",
+      "source": "CVE Newsroom",
       "published": "2026-12-30T02:38:42+00:00"
     },
     {
@@ -641,8 +655,8 @@
     {
       "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
       "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them...",
-      "source": "The Hacker News",
+      "summary": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T16:07:53+00:00"
     },
     {
@@ -669,8 +683,8 @@
     {
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated...",
-      "source": "The Hacker News",
+      "summary": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T12:46:39+00:00"
     },
     {
@@ -688,10 +702,10 @@
       "published": "2026-12-29T12:15:11+00:00"
     },
     {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series...",
-      "source": "The Hacker News",
+      "summary": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T12:03:05+00:00"
     },
     {
@@ -718,8 +732,8 @@
     {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...",
-      "source": "The Hacker News",
+      "summary": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T07:50:25+00:00"
     },
     {
@@ -739,15 +753,15 @@
     {
       "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
       "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft...",
-      "source": "The Hacker News",
+      "summary": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T03:48:40+00:00"
     },
     {
       "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
       "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company...",
-      "source": "The Hacker News",
+      "summary": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution PaperCut has released security updates for its NG and MF print management software after attackers chained...",
+      "source": "CVE Newsroom",
       "published": "2026-12-29T03:36:54+00:00"
     },
     {
@@ -882,13 +896,6 @@
       "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime...",
       "source": "The Hacker News",
       "published": "2026-12-25T22:10:54+00:00"
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target...",
-      "source": "The Hacker News",
-      "published": "2026-12-25T18:28:52+00:00"
     },
     {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1393,13 +1400,6 @@
       "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital...",
       "source": "Krebs on Security",
       "published": "2026-12-02T15:17:48+00:00"
-    },
-    {
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been...",
-      "source": "Krebs on Security",
-      "published": "2026-11-21T00:36:39+00:00"
     }
   ]
 }
